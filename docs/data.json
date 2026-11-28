@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T01:04:20Z",
+ "generated_at": "2026-11-28T15:54:38Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -66,7 +66,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.8978,
-     "odds": 1.106
+     "odds": 1.108
     },
     {
      "sport": "futbol",
@@ -1030,7 +1030,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.7865,
-     "odds": 1.424
+     "odds": 1.415
     },
     {
      "sport": "futbol",
@@ -1800,7 +1800,7 @@
      "pick": "Gana Houston",
      "key": "ml:H",
      "p": 0.7197,
-     "odds": 1.301
+     "odds": 1.299
     },
     {
      "sport": "futbol",
@@ -1850,7 +1850,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.7134,
-     "odds": 1.175
+     "odds": 1.181
     },
     {
      "sport": "futbol",
@@ -1996,7 +1996,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6782,
-     "odds": 1.291
+     "odds": 1.29
     },
     {
      "sport": "nfl",
@@ -2010,7 +2010,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6739,
-     "odds": 1.84
+     "odds": 1.826
     },
     {
      "sport": "nfl",
@@ -2024,7 +2024,7 @@
      "pick": "Miami +5.5",
      "key": "sp:H:5.5",
      "p": 0.6581,
-     "odds": 1.885
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -2066,7 +2066,7 @@
      "pick": "Indianapolis +5.5",
      "key": "sp:H:5.5",
      "p": 0.6061,
-     "odds": 1.935
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -2986,7 +2986,7 @@
      "pick": "Gana Houston",
      "key": "ml:H",
      "p": 0.7197,
-     "odds": 1.301
+     "odds": 1.299
     },
     {
      "sport": "futbol",
@@ -3084,7 +3084,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.7134,
-     "odds": 1.175
+     "odds": 1.181
     },
     {
      "sport": "futbol",
@@ -3458,7 +3458,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6782,
-     "odds": 1.291
+     "odds": 1.29
     },
     {
      "sport": "nfl",
@@ -3510,7 +3510,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6739,
-     "odds": 1.84
+     "odds": 1.826
     },
     {
      "sport": "futbol",
@@ -3632,7 +3632,7 @@
      "pick": "Miami +5.5",
      "key": "sp:H:5.5",
      "p": 0.6581,
-     "odds": 1.885
+     "odds": 1.917
     },
     {
      "sport": "futbol",
@@ -3914,7 +3914,7 @@
      "pick": "Indianapolis +5.5",
      "key": "sp:H:5.5",
      "p": 0.6061,
-     "odds": 1.935
+     "odds": 1.893
     },
     {
      "sport": "futbol",
@@ -7963,7 +7963,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.8978,
-     "odds": 1.106
+     "odds": 1.108
     },
     {
      "sport": "nfl",
@@ -7991,7 +7991,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.7865,
-     "odds": 1.424
+     "odds": 1.415
     },
     {
      "sport": "nfl",
@@ -8005,7 +8005,7 @@
      "pick": "Gana Houston",
      "key": "ml:H",
      "p": 0.7197,
-     "odds": 1.301
+     "odds": 1.299
     },
     {
      "sport": "nfl",
@@ -8019,7 +8019,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.7134,
-     "odds": 1.175
+     "odds": 1.181
     },
     {
      "sport": "nfl",
@@ -8033,7 +8033,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6782,
-     "odds": 1.291
+     "odds": 1.29
     },
     {
      "sport": "nfl",
@@ -8047,7 +8047,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6739,
-     "odds": 1.84
+     "odds": 1.826
     },
     {
      "sport": "nfl",
@@ -8061,7 +8061,7 @@
      "pick": "Miami +5.5",
      "key": "sp:H:5.5",
      "p": 0.6581,
-     "odds": 1.885
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -8103,7 +8103,7 @@
      "pick": "Indianapolis +5.5",
      "key": "sp:H:5.5",
      "p": 0.6061,
-     "odds": 1.935
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -8147,7 +8147,7 @@
      "pick": "Gana Houston",
      "key": "ml:H",
      "p": 0.7197,
-     "odds": 1.301
+     "odds": 1.299
     },
     {
      "sport": "nfl",
@@ -8161,7 +8161,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.7134,
-     "odds": 1.175
+     "odds": 1.181
     },
     {
      "sport": "nfl",
@@ -8175,7 +8175,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6782,
-     "odds": 1.291
+     "odds": 1.29
     },
     {
      "sport": "nfl",
@@ -8203,7 +8203,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6739,
-     "odds": 1.84
+     "odds": 1.826
     },
     {
      "sport": "nfl",
@@ -8217,7 +8217,7 @@
      "pick": "Miami +5.5",
      "key": "sp:H:5.5",
      "p": 0.6581,
-     "odds": 1.885
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -8259,7 +8259,7 @@
      "pick": "Indianapolis +5.5",
      "key": "sp:H:5.5",
      "p": 0.6061,
-     "odds": 1.935
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -18921,7 +18921,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -18977,6 +18980,155 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": 2.846,
+   "value": true,
+   "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-11-28",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-11-28",
+     "kickoff": "2026-11-28T19:45:00Z",
+     "league": "Ligue 1",
+     "home": "Paris SG",
+     "away": "Lorient",
+     "pick": "Paris SG o empate",
+     "key": "1X",
+     "p": 0.8683,
+     "odds": 1.014,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-11-28",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-11-29",
+     "kickoff": "2026-11-29T11:15:00Z",
+     "league": "Eredivisie",
+     "home": "Den Haag",
+     "away": "Utrecht",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8623,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_top",
+   "made": "2026-11-28",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-11-28",
+     "kickoff": "2026-11-28T17:45:00Z",
+     "league": "Eredivisie",
+     "home": "PSV Eindhoven",
+     "away": "Go Ahead Eagles",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9251,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-11-28",
+     "kickoff": "2026-11-28T20:00:00Z",
+     "league": "Eredivisie",
+     "home": "Cambuur",
+     "away": "Sparta Rotterdam",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9115,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-11-29",
+     "kickoff": "2026-11-29T16:00:00Z",
+     "league": "Turquía",
+     "home": "Fenerbahce",
+     "away": "Erzurumspor",
+     "pick": "Fenerbahce o empate",
+     "key": "1X",
+     "p": 0.8938,
+     "odds": 1.01,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "todas",
+   "type": "parlay_top",
+   "made": "2026-11-28",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-11-28",
+     "kickoff": "2026-11-28T17:45:00Z",
+     "league": "Eredivisie",
+     "home": "PSV Eindhoven",
+     "away": "Go Ahead Eagles",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9251,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-11-28",
+     "kickoff": "2026-11-28T20:00:00Z",
+     "league": "Eredivisie",
+     "home": "Cambuur",
+     "away": "Sparta Rotterdam",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9115,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_12_TEN_JAX",
+     "date": "2026-11-29",
+     "kickoff": "2026-11-29T18:00:00Z",
+     "league": "NFL",
+     "home": "Jacksonville",
+     "away": "Tennessee",
+     "note": "QB: Trevor Lawrence vs Cam Ward",
+     "pick": "Gana Jacksonville",
+     "key": "ml:H",
+     "p": 0.8978,
+     "odds": 1.108,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
@@ -18985,7 +19137,7 @@
    "singles": {
     "ganado": 132,
     "perdido": 26,
-    "pendiente": 25,
+    "pendiente": 27,
     "bets": 83,
     "profit": 3.26,
     "value_bets": 19,
@@ -18994,7 +19146,7 @@
    "parlays": {
     "ganado": 42,
     "perdido": 44,
-    "pendiente": 22,
+    "pendiente": 24,
     "bets": 38,
     "profit": 1.5,
     "value_bets": 30,
@@ -19005,7 +19157,7 @@
    "singles": {
     "ganado": 91,
     "perdido": 11,
-    "pendiente": 14,
+    "pendiente": 16,
     "bets": 45,
     "profit": 1.05,
     "value_bets": 0,
@@ -19014,7 +19166,7 @@
    "parlays": {
     "ganado": 27,
     "perdido": 8,
-    "pendiente": 4,
+    "pendiente": 5,
     "bets": 5,
     "profit": 0.99,
     "value_bets": 0,

@@ -10619,7 +10619,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -10671,6 +10674,155 @@
     "key": "ml:H",
     "p": 0.7134,
     "odds": 1.175,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 2.846,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-11-28",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-11-28",
+    "kickoff": "2026-11-28T19:45:00Z",
+    "league": "Ligue 1",
+    "home": "Paris SG",
+    "away": "Lorient",
+    "pick": "Paris SG o empate",
+    "key": "1X",
+    "p": 0.8683,
+    "odds": 1.014,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-11-28",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-11-29",
+    "kickoff": "2026-11-29T11:15:00Z",
+    "league": "Eredivisie",
+    "home": "Den Haag",
+    "away": "Utrecht",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8623,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-11-28",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-11-28",
+    "kickoff": "2026-11-28T17:45:00Z",
+    "league": "Eredivisie",
+    "home": "PSV Eindhoven",
+    "away": "Go Ahead Eagles",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9251,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-11-28",
+    "kickoff": "2026-11-28T20:00:00Z",
+    "league": "Eredivisie",
+    "home": "Cambuur",
+    "away": "Sparta Rotterdam",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9115,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-11-29",
+    "kickoff": "2026-11-29T16:00:00Z",
+    "league": "Turquía",
+    "home": "Fenerbahce",
+    "away": "Erzurumspor",
+    "pick": "Fenerbahce o empate",
+    "key": "1X",
+    "p": 0.8938,
+    "odds": 1.01,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2026-11-28",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-11-28",
+    "kickoff": "2026-11-28T17:45:00Z",
+    "league": "Eredivisie",
+    "home": "PSV Eindhoven",
+    "away": "Go Ahead Eagles",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9251,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-11-28",
+    "kickoff": "2026-11-28T20:00:00Z",
+    "league": "Eredivisie",
+    "home": "Cambuur",
+    "away": "Sparta Rotterdam",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9115,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_12_TEN_JAX",
+    "date": "2026-11-29",
+    "kickoff": "2026-11-29T18:00:00Z",
+    "league": "NFL",
+    "home": "Jacksonville",
+    "away": "Tennessee",
+    "note": "QB: Trevor Lawrence vs Cam Ward",
+    "pick": "Gana Jacksonville",
+    "key": "ml:H",
+    "p": 0.8978,
+    "odds": 1.108,
     "status": "pendiente",
     "score": null
    }
