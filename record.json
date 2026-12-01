@@ -12384,7 +12384,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.336,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -12434,7 +12437,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -12458,7 +12464,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.368,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -12514,7 +12523,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 2.008,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -12570,7 +12582,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 2.25,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -12618,6 +12633,322 @@
     "key": "X2",
     "p": 0.8015,
     "odds": 1.075,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 1.158,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915284",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Bayern Munich",
+    "away": "Slavia Prague",
+    "pick": "Bayern Munich o empate",
+    "key": "1X",
+    "p": 0.9832,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915285",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9519,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915290",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T17:45:00Z",
+    "league": "Champions League",
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9407,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915371",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "pick": "Manchester United o empate",
+    "key": "1X",
+    "p": 0.888,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915287",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Napoli",
+    "away": "Club Brugge",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8745,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915372",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T17:45:00Z",
+    "league": "Champions League",
+    "home": "Villarreal",
+    "away": "Sabah FK",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8362,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915289",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AEK Athens",
+    "away": "Galatasaray",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8268,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915286",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Aston Villa",
+    "away": "Paris Saint-Germain",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7971,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915288",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting CP",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7676,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "parlay_top",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915284",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Bayern Munich",
+    "away": "Slavia Prague",
+    "pick": "Bayern Munich o empate",
+    "key": "1X",
+    "p": 0.9832,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915285",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9519,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915290",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T17:45:00Z",
+    "league": "Champions League",
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9407,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "parlay_mid",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915288",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting CP",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7467,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915290",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T17:45:00Z",
+    "league": "Champions League",
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "pick": "Ambos anotan",
+    "key": "btts",
+    "p": 0.7437,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915371",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "pick": "Gana Manchester United",
+    "key": "1",
+    "p": 0.7369,
+    "odds": null,
     "status": "pendiente",
     "score": null
    }

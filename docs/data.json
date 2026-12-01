@@ -1,46 +1,101 @@
 {
- "generated_at": "2026-11-30T19:52:07Z",
+ "generated_at": "2026-12-01T01:06:50Z",
  "legs": 3,
  "sports": {
   "todas": {
    "name": "Recomendaciones",
-   "matches": 24,
+   "matches": 23,
    "top": [
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T18:00:00Z",
-     "league": "Turquía",
-     "home": "Besiktas",
+     "sport": "champions",
+     "id": "401915284",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "pick": "Bayern Munich o empate",
+     "key": "1X",
+     "p": 0.9832,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915285",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9519,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915290",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Viking FK",
+     "away": "Feyenoord Rotterdam",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9407,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915371",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Manchester United",
+     "away": "RB Leipzig",
+     "pick": "Manchester United o empate",
+     "key": "1X",
+     "p": 0.888,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915287",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8745,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915372",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Villarreal",
+     "away": "Sabah FK",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8362,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915289",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AEK Athens",
      "away": "Galatasaray",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.851,
+     "p": 0.8268,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Oviedo",
-     "away": "Celta B",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8395,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Famalicao",
-     "pick": "Benfica o empate",
-     "key": "1X",
-     "p": 0.8201,
-     "odds": 1.001
     },
     {
      "sport": "nfl",
@@ -53,32 +108,21 @@
      "note": "QB: Bo Nix vs Kyle McCord",
      "pick": "Gana Denver",
      "key": "ml:H",
-     "p": 0.8121,
-     "odds": 1.076
+     "p": 0.812,
+     "odds": 1.072
     },
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T16:00:00Z",
-     "league": "Turquía",
-     "home": "Goztep",
-     "away": "Trabzonspor",
+     "sport": "champions",
+     "id": "401915286",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Aston Villa",
+     "away": "Paris Saint-Germain",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.805,
+     "p": 0.7971,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Casa Pia",
-     "away": "Sp Braga",
-     "pick": "Sp Braga o empate",
-     "key": "X2",
-     "p": 0.8015,
-     "odds": 1.075
     },
     {
      "sport": "nfl",
@@ -91,44 +135,21 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Gana Detroit",
      "key": "ml:A",
-     "p": 0.7831,
-     "odds": 1.395
+     "p": 0.783,
+     "odds": 1.377
     },
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "Serie B",
-     "home": "Catanzaro",
-     "away": "Avellino",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7777,
+     "sport": "champions",
+     "id": "401915288",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AS Roma",
+     "away": "Sporting CP",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7676,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T17:30:00Z",
-     "league": "Serie A",
-     "home": "Lecce",
-     "away": "Atalanta",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7635,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Getafe",
-     "pick": "Espanol o empate",
-     "key": "1X",
-     "p": 0.7631,
-     "odds": 1.242
     },
     {
      "sport": "nfl",
@@ -141,20 +162,22 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.7585,
-     "odds": 1.338
+     "p": 0.7583,
+     "odds": 1.326
     },
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:45:00Z",
-     "league": "Serie A",
-     "home": "Cagliari",
-     "away": "Milan",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7457,
-     "odds": 1.251
+     "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
+     "pick": "Gana Tampa Bay",
+     "key": "ml:H",
+     "p": 0.7553,
+     "odds": 1.292
     },
     {
      "sport": "nfl",
@@ -167,22 +190,8 @@
      "note": "QB: Carson Beck vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7244,
-     "odds": 1.459
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_CIN_CLE",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Cleveland",
-     "away": "Cincinnati",
-     "note": "QB: Deshaun Watson vs Joe Burrow",
-     "pick": "Gana Cincinnati",
-     "key": "ml:A",
-     "p": 0.7119,
-     "odds": 1.295
+     "p": 0.7243,
+     "odds": 1.45
     },
     {
      "sport": "nfl",
@@ -195,8 +204,22 @@
      "note": "QB: Drake Maye vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7055,
-     "odds": 1.191
+     "p": 0.7054,
+     "odds": 1.19
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_CIN_CLE",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Cleveland",
+     "away": "Cincinnati",
+     "note": "QB: Shedeur Sanders vs Joe Burrow",
+     "pick": "Gana Cincinnati",
+     "key": "ml:A",
+     "p": 0.6858,
+     "odds": 1.292
     },
     {
      "sport": "nfl",
@@ -209,22 +232,8 @@
      "note": "QB: Tyler Shough vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6832,
-     "odds": 1.332
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs Justin Herbert",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6808,
-     "odds": 1.292
+     "p": 0.6831,
+     "odds": 1.304
     },
     {
      "sport": "nfl",
@@ -237,8 +246,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6724,
-     "odds": 1.362
+     "p": 0.6723,
+     "odds": 1.353
     },
     {
      "sport": "nfl",
@@ -251,8 +260,8 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6657,
-     "odds": 1.368
+     "p": 0.6656,
+     "odds": 1.372
     },
     {
      "sport": "nfl",
@@ -270,20 +279,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_12_CAR_TB",
-     "date": "2026-11-30",
-     "kickoff": "2026-12-01T01:15:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "Carolina",
-     "note": "QB: Baker Mayfield vs Bryce Young",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6459,
-     "odds": 1.529
-    },
-    {
-     "sport": "nfl",
      "id": "2026_13_DAL_SEA",
      "date": "2026-12-07",
      "kickoff": "2026-12-08T01:15:00Z",
@@ -293,8 +288,8 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6311,
-     "odds": 1.325
+     "p": 0.631,
+     "odds": 1.332
     },
     {
      "sport": "nfl",
@@ -327,40 +322,43 @@
    ],
    "mid": [
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:45:00Z",
-     "league": "Serie A",
-     "home": "Cagliari",
-     "away": "Milan",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7457,
-     "odds": 1.251
+     "sport": "champions",
+     "id": "401915288",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AS Roma",
+     "away": "Sporting CP",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7467,
+     "odds": null
     },
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T17:30:00Z",
-     "league": "Serie A",
-     "home": "Lecce",
-     "away": "Atalanta",
-     "pick": "Atalanta o empate",
-     "key": "X2",
-     "p": 0.7376,
-     "odds": 1.239
+     "sport": "champions",
+     "id": "401915290",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Viking FK",
+     "away": "Feyenoord Rotterdam",
+     "pick": "Ambos anotan",
+     "key": "btts",
+     "p": 0.7437,
+     "odds": null
     },
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "Serie B",
-     "home": "Catanzaro",
-     "away": "Avellino",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7345,
-     "odds": 1.284
+     "sport": "champions",
+     "id": "401915371",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Manchester United",
+     "away": "RB Leipzig",
+     "pick": "Gana Manchester United",
+     "key": "1",
+     "p": 0.7369,
+     "odds": null
     },
     {
      "sport": "nfl",
@@ -373,22 +371,60 @@
      "note": "QB: Carson Beck vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7244,
-     "odds": 1.459
+     "p": 0.7243,
+     "odds": 1.45
     },
     {
-     "sport": "nfl",
-     "id": "2026_13_CIN_CLE",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Cleveland",
-     "away": "Cincinnati",
-     "note": "QB: Deshaun Watson vs Joe Burrow",
-     "pick": "Gana Cincinnati",
-     "key": "ml:A",
-     "p": 0.7119,
-     "odds": 1.295
+     "sport": "champions",
+     "id": "401915372",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Villarreal",
+     "away": "Sabah FK",
+     "pick": "Villarreal o empate",
+     "key": "1X",
+     "p": 0.7185,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915289",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AEK Athens",
+     "away": "Galatasaray",
+     "pick": "AEK Athens o empate",
+     "key": "1X",
+     "p": 0.7129,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915285",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "pick": "Gana Barcelona",
+     "key": "1",
+     "p": 0.7111,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915287",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "pick": "Más de 2.5 goles",
+     "key": "o2.5",
+     "p": 0.7055,
+     "odds": null
     },
     {
      "sport": "nfl",
@@ -401,32 +437,22 @@
      "note": "QB: Drake Maye vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7055,
-     "odds": 1.191
+     "p": 0.7054,
+     "odds": 1.19
     },
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Casa Pia",
-     "away": "Sp Braga",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.6894,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Getafe",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.6876,
-     "odds": 1.338
+     "sport": "nfl",
+     "id": "2026_13_CIN_CLE",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Cleveland",
+     "away": "Cincinnati",
+     "note": "QB: Shedeur Sanders vs Joe Burrow",
+     "pick": "Gana Cincinnati",
+     "key": "ml:A",
+     "p": 0.6858,
+     "odds": 1.292
     },
     {
      "sport": "nfl",
@@ -439,22 +465,8 @@
      "note": "QB: Tyler Shough vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6832,
-     "odds": 1.332
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs Justin Herbert",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6808,
-     "odds": 1.292
+     "p": 0.6831,
+     "odds": 1.304
     },
     {
      "sport": "nfl",
@@ -467,8 +479,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6724,
-     "odds": 1.362
+     "p": 0.6723,
+     "odds": 1.353
     },
     {
      "sport": "nfl",
@@ -481,20 +493,8 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6657,
-     "odds": 1.368
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T18:00:00Z",
-     "league": "Turquía",
-     "home": "Besiktas",
-     "away": "Galatasaray",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.6646,
-     "odds": null
+     "p": 0.6656,
+     "odds": 1.372
     },
     {
      "sport": "nfl",
@@ -512,20 +512,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_12_CAR_TB",
-     "date": "2026-11-30",
-     "kickoff": "2026-12-01T01:15:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "Carolina",
-     "note": "QB: Baker Mayfield vs Bryce Young",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6459,
-     "odds": 1.529
-    },
-    {
-     "sport": "nfl",
      "id": "2026_13_DET_ATL",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T18:00:00Z",
@@ -535,32 +521,21 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Detroit -5.5",
      "key": "sp:A:-5.5",
-     "p": 0.6451,
+     "p": 0.6449,
      "odds": 1.935
     },
     {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Oviedo",
-     "away": "Celta B",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.6374,
-     "odds": 1.62
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T16:00:00Z",
-     "league": "Turquía",
-     "home": "Goztep",
-     "away": "Trabzonspor",
-     "pick": "Trabzonspor o empate",
+     "sport": "champions",
+     "id": "401915286",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Aston Villa",
+     "away": "Paris Saint-Germain",
+     "pick": "Paris Saint-Germain o empate",
      "key": "X2",
-     "p": 0.6327,
-     "odds": 1.295
+     "p": 0.6339,
+     "odds": null
     },
     {
      "sport": "nfl",
@@ -573,8 +548,8 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6311,
-     "odds": 1.325
+     "p": 0.631,
+     "odds": 1.332
     },
     {
      "sport": "nfl",
@@ -589,18 +564,6 @@
      "key": "sp:H:3",
      "p": 0.6243,
      "odds": 1.87
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Famalicao",
-     "pick": "Gana Benfica",
-     "key": "1",
-     "p": 0.6129,
-     "odds": 1.17
     },
     {
      "sport": "nfl",
@@ -618,6 +581,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
+     "pick": "Menos de 40.5 puntos",
+     "key": "ou:u:40.5",
+     "p": 0.5991,
+     "odds": 1.917
+    },
+    {
+     "sport": "nfl",
      "id": "2026_13_CAR_MIN",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T21:25:00Z",
@@ -627,8 +604,8 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Minnesota -6.5",
      "key": "sp:H:-6.5",
-     "p": 0.5855,
-     "odds": 1.935
+     "p": 0.5853,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -641,247 +618,278 @@
      "note": "QB: Bo Nix vs Kyle McCord",
      "pick": "Miami +14.5",
      "key": "sp:A:14.5",
-     "p": 0.5782,
+     "p": 0.5783,
      "odds": 1.943
+    },
+    {
+     "sport": "champions",
+     "id": "401915284",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "pick": "No anotan ambos",
+     "key": "nobtts",
+     "p": 0.5718,
+     "odds": null
     }
    ],
    "status": null
   },
   "futbol": {
    "name": "Fútbol",
-   "matches": 9,
-   "top": [
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T18:00:00Z",
-     "league": "Turquía",
-     "home": "Besiktas",
-     "away": "Galatasaray",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.851,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Oviedo",
-     "away": "Celta B",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8395,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Famalicao",
-     "pick": "Benfica o empate",
-     "key": "1X",
-     "p": 0.8201,
-     "odds": 1.001
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T16:00:00Z",
-     "league": "Turquía",
-     "home": "Goztep",
-     "away": "Trabzonspor",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.805,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Casa Pia",
-     "away": "Sp Braga",
-     "pick": "Sp Braga o empate",
-     "key": "X2",
-     "p": 0.8015,
-     "odds": 1.075
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "Serie B",
-     "home": "Catanzaro",
-     "away": "Avellino",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7777,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T17:30:00Z",
-     "league": "Serie A",
-     "home": "Lecce",
-     "away": "Atalanta",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7635,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Getafe",
-     "pick": "Espanol o empate",
-     "key": "1X",
-     "p": 0.7631,
-     "odds": 1.242
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:45:00Z",
-     "league": "Serie A",
-     "home": "Cagliari",
-     "away": "Milan",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7457,
-     "odds": 1.251
-    }
-   ],
-   "mid": [
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:45:00Z",
-     "league": "Serie A",
-     "home": "Cagliari",
-     "away": "Milan",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7457,
-     "odds": 1.251
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T17:30:00Z",
-     "league": "Serie A",
-     "home": "Lecce",
-     "away": "Atalanta",
-     "pick": "Atalanta o empate",
-     "key": "X2",
-     "p": 0.7376,
-     "odds": 1.239
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "Serie B",
-     "home": "Catanzaro",
-     "away": "Avellino",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7345,
-     "odds": 1.284
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Casa Pia",
-     "away": "Sp Braga",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.6894,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Getafe",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.6876,
-     "odds": 1.338
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T18:00:00Z",
-     "league": "Turquía",
-     "home": "Besiktas",
-     "away": "Galatasaray",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.6646,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Oviedo",
-     "away": "Celta B",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.6374,
-     "odds": 1.62
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T16:00:00Z",
-     "league": "Turquía",
-     "home": "Goztep",
-     "away": "Trabzonspor",
-     "pick": "Trabzonspor o empate",
-     "key": "X2",
-     "p": 0.6327,
-     "odds": 1.295
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-11-30",
-     "kickoff": "2026-11-30T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Famalicao",
-     "pick": "Gana Benfica",
-     "key": "1",
-     "p": 0.6129,
-     "odds": 1.17
-    }
-   ],
+   "matches": 0,
+   "top": [],
+   "mid": [],
    "status": null
   },
   "champions": {
    "name": "Champions",
-   "matches": 0,
-   "top": [],
-   "mid": [],
-   "status": "No hay partidos esta semana. Próxima jornada: 08/12/2026."
+   "matches": 9,
+   "top": [
+    {
+     "sport": "champions",
+     "id": "401915284",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "pick": "Bayern Munich o empate",
+     "key": "1X",
+     "p": 0.9832,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915285",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9519,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915290",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Viking FK",
+     "away": "Feyenoord Rotterdam",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9407,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915371",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Manchester United",
+     "away": "RB Leipzig",
+     "pick": "Manchester United o empate",
+     "key": "1X",
+     "p": 0.888,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915287",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8745,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915372",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Villarreal",
+     "away": "Sabah FK",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8362,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915289",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AEK Athens",
+     "away": "Galatasaray",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8268,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915286",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Aston Villa",
+     "away": "Paris Saint-Germain",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7971,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915288",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AS Roma",
+     "away": "Sporting CP",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7676,
+     "odds": null
+    }
+   ],
+   "mid": [
+    {
+     "sport": "champions",
+     "id": "401915288",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AS Roma",
+     "away": "Sporting CP",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7467,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915290",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Viking FK",
+     "away": "Feyenoord Rotterdam",
+     "pick": "Ambos anotan",
+     "key": "btts",
+     "p": 0.7437,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915371",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Manchester United",
+     "away": "RB Leipzig",
+     "pick": "Gana Manchester United",
+     "key": "1",
+     "p": 0.7369,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915372",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Villarreal",
+     "away": "Sabah FK",
+     "pick": "Villarreal o empate",
+     "key": "1X",
+     "p": 0.7185,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915289",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AEK Athens",
+     "away": "Galatasaray",
+     "pick": "AEK Athens o empate",
+     "key": "1X",
+     "p": 0.7129,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915285",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "pick": "Gana Barcelona",
+     "key": "1",
+     "p": 0.7111,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915287",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "pick": "Más de 2.5 goles",
+     "key": "o2.5",
+     "p": 0.7055,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915286",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Aston Villa",
+     "away": "Paris Saint-Germain",
+     "pick": "Paris Saint-Germain o empate",
+     "key": "X2",
+     "p": 0.6339,
+     "odds": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915284",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "pick": "No anotan ambos",
+     "key": "nobtts",
+     "p": 0.5718,
+     "odds": null
+    }
+   ],
+   "status": null
   },
   "nfl": {
    "name": "NFL",
-   "matches": 15,
+   "matches": 14,
    "top": [
     {
      "sport": "nfl",
@@ -894,8 +902,8 @@
      "note": "QB: Bo Nix vs Kyle McCord",
      "pick": "Gana Denver",
      "key": "ml:H",
-     "p": 0.8121,
-     "odds": 1.076
+     "p": 0.812,
+     "odds": 1.072
     },
     {
      "sport": "nfl",
@@ -908,8 +916,8 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Gana Detroit",
      "key": "ml:A",
-     "p": 0.7831,
-     "odds": 1.395
+     "p": 0.783,
+     "odds": 1.377
     },
     {
      "sport": "nfl",
@@ -922,8 +930,22 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.7585,
-     "odds": 1.338
+     "p": 0.7583,
+     "odds": 1.326
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
+     "pick": "Gana Tampa Bay",
+     "key": "ml:H",
+     "p": 0.7553,
+     "odds": 1.292
     },
     {
      "sport": "nfl",
@@ -936,22 +958,8 @@
      "note": "QB: Carson Beck vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7244,
-     "odds": 1.459
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_CIN_CLE",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Cleveland",
-     "away": "Cincinnati",
-     "note": "QB: Deshaun Watson vs Joe Burrow",
-     "pick": "Gana Cincinnati",
-     "key": "ml:A",
-     "p": 0.7119,
-     "odds": 1.295
+     "p": 0.7243,
+     "odds": 1.45
     },
     {
      "sport": "nfl",
@@ -964,8 +972,22 @@
      "note": "QB: Drake Maye vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7055,
-     "odds": 1.191
+     "p": 0.7054,
+     "odds": 1.19
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_CIN_CLE",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Cleveland",
+     "away": "Cincinnati",
+     "note": "QB: Shedeur Sanders vs Joe Burrow",
+     "pick": "Gana Cincinnati",
+     "key": "ml:A",
+     "p": 0.6858,
+     "odds": 1.292
     },
     {
      "sport": "nfl",
@@ -978,22 +1000,8 @@
      "note": "QB: Tyler Shough vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6832,
-     "odds": 1.332
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs Justin Herbert",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6808,
-     "odds": 1.292
+     "p": 0.6831,
+     "odds": 1.304
     },
     {
      "sport": "nfl",
@@ -1006,8 +1014,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6724,
-     "odds": 1.362
+     "p": 0.6723,
+     "odds": 1.353
     },
     {
      "sport": "nfl",
@@ -1020,8 +1028,8 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6657,
-     "odds": 1.368
+     "p": 0.6656,
+     "odds": 1.372
     },
     {
      "sport": "nfl",
@@ -1039,20 +1047,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_12_CAR_TB",
-     "date": "2026-11-30",
-     "kickoff": "2026-12-01T01:15:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "Carolina",
-     "note": "QB: Baker Mayfield vs Bryce Young",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6459,
-     "odds": 1.529
-    },
-    {
-     "sport": "nfl",
      "id": "2026_13_DAL_SEA",
      "date": "2026-12-07",
      "kickoff": "2026-12-08T01:15:00Z",
@@ -1062,8 +1056,8 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6311,
-     "odds": 1.325
+     "p": 0.631,
+     "odds": 1.332
     },
     {
      "sport": "nfl",
@@ -1106,22 +1100,8 @@
      "note": "QB: Carson Beck vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7244,
-     "odds": 1.459
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_CIN_CLE",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Cleveland",
-     "away": "Cincinnati",
-     "note": "QB: Deshaun Watson vs Joe Burrow",
-     "pick": "Gana Cincinnati",
-     "key": "ml:A",
-     "p": 0.7119,
-     "odds": 1.295
+     "p": 0.7243,
+     "odds": 1.45
     },
     {
      "sport": "nfl",
@@ -1134,8 +1114,22 @@
      "note": "QB: Drake Maye vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7055,
-     "odds": 1.191
+     "p": 0.7054,
+     "odds": 1.19
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_CIN_CLE",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Cleveland",
+     "away": "Cincinnati",
+     "note": "QB: Shedeur Sanders vs Joe Burrow",
+     "pick": "Gana Cincinnati",
+     "key": "ml:A",
+     "p": 0.6858,
+     "odds": 1.292
     },
     {
      "sport": "nfl",
@@ -1148,22 +1142,8 @@
      "note": "QB: Tyler Shough vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6832,
-     "odds": 1.332
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs Justin Herbert",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6808,
-     "odds": 1.292
+     "p": 0.6831,
+     "odds": 1.304
     },
     {
      "sport": "nfl",
@@ -1176,8 +1156,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6724,
-     "odds": 1.362
+     "p": 0.6723,
+     "odds": 1.353
     },
     {
      "sport": "nfl",
@@ -1190,8 +1170,8 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6657,
-     "odds": 1.368
+     "p": 0.6656,
+     "odds": 1.372
     },
     {
      "sport": "nfl",
@@ -1209,20 +1189,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_12_CAR_TB",
-     "date": "2026-11-30",
-     "kickoff": "2026-12-01T01:15:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "Carolina",
-     "note": "QB: Baker Mayfield vs Bryce Young",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.6459,
-     "odds": 1.529
-    },
-    {
-     "sport": "nfl",
      "id": "2026_13_DET_ATL",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T18:00:00Z",
@@ -1232,7 +1198,7 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Detroit -5.5",
      "key": "sp:A:-5.5",
-     "p": 0.6451,
+     "p": 0.6449,
      "odds": 1.935
     },
     {
@@ -1246,8 +1212,8 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6311,
-     "odds": 1.325
+     "p": 0.631,
+     "odds": 1.332
     },
     {
      "sport": "nfl",
@@ -1279,6 +1245,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
+     "pick": "Menos de 40.5 puntos",
+     "key": "ou:u:40.5",
+     "p": 0.5991,
+     "odds": 1.917
+    },
+    {
+     "sport": "nfl",
      "id": "2026_13_CAR_MIN",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T21:25:00Z",
@@ -1288,8 +1268,8 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Minnesota -6.5",
      "key": "sp:H:-6.5",
-     "p": 0.5855,
-     "odds": 1.935
+     "p": 0.5853,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -1302,7 +1282,7 @@
      "note": "QB: Bo Nix vs Kyle McCord",
      "pick": "Miami +14.5",
      "key": "sp:A:14.5",
-     "p": 0.5782,
+     "p": 0.5783,
      "odds": 1.943
     }
    ],
@@ -13702,7 +13682,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.336,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -13752,7 +13735,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -13776,7 +13762,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.368,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -13832,7 +13821,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 2.008,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -13888,7 +13880,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 2.25,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "todas",
@@ -13940,6 +13935,322 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": 1.158,
+   "value": false,
+   "pnl": null
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915284",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "pick": "Bayern Munich o empate",
+     "key": "1X",
+     "p": 0.9832,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915285",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9519,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915290",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Viking FK",
+     "away": "Feyenoord Rotterdam",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9407,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915371",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Manchester United",
+     "away": "RB Leipzig",
+     "pick": "Manchester United o empate",
+     "key": "1X",
+     "p": 0.888,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915287",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8745,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915372",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Villarreal",
+     "away": "Sabah FK",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8362,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915289",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AEK Athens",
+     "away": "Galatasaray",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8268,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915286",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Aston Villa",
+     "away": "Paris Saint-Germain",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7971,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915288",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AS Roma",
+     "away": "Sporting CP",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7676,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "parlay_top",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915284",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "pick": "Bayern Munich o empate",
+     "key": "1X",
+     "p": 0.9832,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915285",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9519,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915290",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Viking FK",
+     "away": "Feyenoord Rotterdam",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9407,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "parlay_mid",
+   "made": "2026-12-01",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915288",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "AS Roma",
+     "away": "Sporting CP",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7467,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915290",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T17:45:00Z",
+     "league": "Champions League",
+     "home": "Viking FK",
+     "away": "Feyenoord Rotterdam",
+     "pick": "Ambos anotan",
+     "key": "btts",
+     "p": 0.7437,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915371",
+     "date": "2026-12-08",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "league": "Champions League",
+     "home": "Manchester United",
+     "away": "RB Leipzig",
+     "pick": "Gana Manchester United",
+     "key": "1",
+     "p": 0.7369,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
@@ -13948,7 +14259,7 @@
    "singles": {
     "ganado": 158,
     "perdido": 34,
-    "pendiente": 20,
+    "pendiente": 29,
     "bets": 98,
     "profit": 1.72,
     "value_bets": 27,
@@ -13957,7 +14268,7 @@
    "parlays": {
     "ganado": 64,
     "perdido": 54,
-    "pendiente": 12,
+    "pendiente": 14,
     "bets": 57,
     "profit": 9.51,
     "value_bets": 47,
@@ -13988,7 +14299,7 @@
    "singles": {
     "ganado": 13,
     "perdido": 5,
-    "pendiente": 0,
+    "pendiente": 9,
     "bets": 0,
     "profit": 0,
     "value_bets": 0,
@@ -13997,7 +14308,7 @@
    "parlays": {
     "ganado": 1,
     "perdido": 6,
-    "pendiente": 0,
+    "pendiente": 2,
     "bets": 0,
     "profit": 0,
     "value_bets": 0,
