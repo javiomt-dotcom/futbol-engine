@@ -8289,14 +8289,14 @@
     "key": "ml:H",
     "p": 0.6425,
     "odds": 1.645,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "20-38"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": 1.645,
   "value": true,
-  "pnl": null
+  "pnl": -1.0
  },
  {
   "sport": "nfl",
@@ -12663,7 +12663,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12686,7 +12689,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12709,7 +12715,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12732,7 +12741,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12755,7 +12767,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12778,7 +12793,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12801,7 +12819,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12824,7 +12845,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12847,7 +12871,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12900,7 +12927,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "champions",
@@ -12949,6 +12979,121 @@
     "key": "1",
     "p": 0.7369,
     "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_top",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_13_MIA_DEN",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T21:05:00Z",
+    "league": "NFL",
+    "home": "Denver",
+    "away": "Miami",
+    "note": "QB: Bo Nix vs Kyle McCord",
+    "pick": "Gana Denver",
+    "key": "ml:H",
+    "p": 0.8122,
+    "odds": 1.075,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_13_DET_ATL",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T18:00:00Z",
+    "league": "NFL",
+    "home": "Atlanta",
+    "away": "Detroit",
+    "note": "QB: Michael Penix Jr. vs Jared Goff",
+    "pick": "Gana Detroit",
+    "key": "ml:A",
+    "p": 0.7853,
+    "odds": 1.388,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_13_PHI_ARI",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "Filadelfia",
+    "note": "QB: Carson Beck vs Joe Milton III",
+    "pick": "Gana Filadelfia",
+    "key": "ml:A",
+    "p": 0.729,
+    "odds": 1.45,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-01",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_13_PHI_ARI",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "Filadelfia",
+    "note": "QB: Carson Beck vs Joe Milton III",
+    "pick": "Gana Filadelfia",
+    "key": "ml:A",
+    "p": 0.729,
+    "odds": 1.45,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_13_CAR_MIN",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T21:25:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Carolina",
+    "note": "QB: Kirk Cousins vs Bryce Young",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7214,
+    "odds": 1.344,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_13_LAC_TB",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T18:00:00Z",
+    "league": "NFL",
+    "home": "Tampa Bay",
+    "away": "LA Chargers",
+    "note": "QB: Baker Mayfield vs DJ Uiagalelei",
+    "pick": "Gana Tampa Bay",
+    "key": "ml:H",
+    "p": 0.7178,
+    "odds": 1.269,
     "status": "pendiente",
     "score": null
    }
