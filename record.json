@@ -11065,11 +11065,11 @@
     "key": "o1.5",
     "p": 0.8521,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -11251,11 +11251,11 @@
     "key": "o1.5",
     "p": 0.841,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-2"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -11326,14 +11326,14 @@
     "key": "1X",
     "p": 0.8201,
     "odds": 1.001,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.001,
   "value": false,
-  "pnl": null
+  "pnl": 0.001
  },
  {
   "sport": "futbol",
@@ -11682,11 +11682,11 @@
     "key": "o1.5",
     "p": 0.8079,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "0-1"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -11707,14 +11707,14 @@
     "key": "X2",
     "p": 0.8019,
     "odds": 1.075,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.075,
   "value": false,
-  "pnl": null
+  "pnl": 0.075
  },
  {
   "sport": "futbol",
@@ -11757,11 +11757,11 @@
     "key": "o1.5",
     "p": 0.7793,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -11782,14 +11782,14 @@
     "key": "1X",
     "p": 0.7692,
     "odds": 1.242,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-0"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.242,
   "value": false,
-  "pnl": null
+  "pnl": 0.242
  },
  {
   "sport": "futbol",
@@ -11807,14 +11807,14 @@
     "key": "12",
     "p": 0.7637,
     "odds": 1.245,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-2"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.245,
   "value": false,
-  "pnl": null
+  "pnl": 0.245
  },
  {
   "sport": "futbol",
@@ -11832,8 +11832,8 @@
     "key": "o1.5",
     "p": 0.8521,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    },
    {
     "sport": "futbol",
@@ -11846,8 +11846,8 @@
     "key": "o1.5",
     "p": 0.841,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-2"
    },
    {
     "sport": "futbol",
@@ -11860,11 +11860,11 @@
     "key": "1X",
     "p": 0.8201,
     "odds": 1.001,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -11885,8 +11885,8 @@
     "key": "X2",
     "p": 0.7448,
     "odds": 1.171,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-1"
    },
    {
     "sport": "futbol",
@@ -11913,11 +11913,11 @@
     "key": "X2",
     "p": 0.741,
     "odds": 1.239,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-2"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -12051,8 +12051,8 @@
     "key": "o1.5",
     "p": 0.8521,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    },
    {
     "sport": "futbol",
@@ -12065,8 +12065,8 @@
     "key": "o1.5",
     "p": 0.841,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-2"
    },
    {
     "sport": "nfl",
@@ -12085,7 +12085,7 @@
     "score": "10-35"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -12106,14 +12106,14 @@
     "key": "12",
     "p": 0.7519,
     "odds": 1.251,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.251,
   "value": false,
-  "pnl": null
+  "pnl": 0.251
  },
  {
   "sport": "futbol",
@@ -12131,8 +12131,8 @@
     "key": "X2",
     "p": 0.7448,
     "odds": 1.171,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-1"
    },
    {
     "sport": "futbol",
@@ -12145,8 +12145,8 @@
     "key": "X2",
     "p": 0.741,
     "odds": 1.239,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-2"
    },
    {
     "sport": "futbol",
@@ -12159,14 +12159,14 @@
     "key": "12",
     "p": 0.7321,
     "odds": 1.284,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.863,
   "value": false,
-  "pnl": null
+  "pnl": 0.863
  },
  {
   "sport": "nfl",
@@ -12297,8 +12297,8 @@
     "key": "X2",
     "p": 0.7448,
     "odds": 1.171,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-1"
    },
    {
     "sport": "futbol",
@@ -12311,8 +12311,8 @@
     "key": "X2",
     "p": 0.741,
     "odds": 1.239,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-2"
    },
    {
     "sport": "nfl",
@@ -12352,8 +12352,8 @@
     "key": "1X",
     "p": 0.8201,
     "odds": 1.001,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    },
    {
     "sport": "futbol",
@@ -12366,8 +12366,8 @@
     "key": "X2",
     "p": 0.8015,
     "odds": 1.075,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    },
    {
     "sport": "futbol",
@@ -12380,14 +12380,14 @@
     "key": "1X",
     "p": 0.7631,
     "odds": 1.242,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-0"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.336,
   "value": false,
-  "pnl": null
+  "pnl": 0.336
  },
  {
   "sport": "futbol",
@@ -12405,8 +12405,8 @@
     "key": "o1.5",
     "p": 0.6894,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    },
    {
     "sport": "futbol",
@@ -12419,8 +12419,8 @@
     "key": "12",
     "p": 0.6876,
     "odds": 1.338,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "0-0"
    },
    {
     "sport": "futbol",
@@ -12433,11 +12433,11 @@
     "key": "1",
     "p": 0.6129,
     "odds": 1.17,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -12603,8 +12603,8 @@
     "key": "1X",
     "p": 0.8201,
     "odds": 1.001,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    },
    {
     "sport": "nfl",
@@ -12633,8 +12633,8 @@
     "key": "X2",
     "p": 0.8015,
     "odds": 1.075,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    }
   ],
   "status": "pendiente",
@@ -13042,7 +13042,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 2.164,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -13094,6 +13097,549 @@
     "key": "ml:H",
     "p": 0.7178,
     "odds": 1.269,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 2.473,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:45:00Z",
+    "league": "Escocia",
+    "home": "Rangers",
+    "away": "Dundee United",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8785,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T20:30:00Z",
+    "league": "LaLiga",
+    "home": "Barcelona",
+    "away": "Ath Madrid",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8709,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T18:00:00Z",
+    "league": "LaLiga",
+    "home": "Sociedad",
+    "away": "Real Madrid",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8657,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:30:00Z",
+    "league": "Premier League",
+    "home": "Chelsea",
+    "away": "Crystal Palace",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8639,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:45:00Z",
+    "league": "Escocia",
+    "home": "Dundee",
+    "away": "Celtic",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8499,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T20:15:00Z",
+    "league": "Premier League",
+    "home": "Newcastle",
+    "away": "Man United",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8496,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:45:00Z",
+    "league": "Escocia",
+    "home": "Hearts",
+    "away": "Aberdeen",
+    "pick": "Hearts o empate",
+    "key": "1X",
+    "p": 0.8374,
+    "odds": 1.146,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:30:00Z",
+    "league": "Premier League",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "pick": "Liverpool o empate",
+    "key": "1X",
+    "p": 0.836,
+    "odds": 1.052,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:45:00Z",
+    "league": "Escocia",
+    "home": "Kilmarnock",
+    "away": "Hibernian",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7867,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:30:00Z",
+    "league": "Premier League",
+    "home": "Man City",
+    "away": "Leeds",
+    "pick": "Man City o empate",
+    "key": "1X",
+    "p": 0.7814,
+    "odds": 1.17,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:45:00Z",
+    "league": "Escocia",
+    "home": "Rangers",
+    "away": "Dundee United",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8785,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T20:30:00Z",
+    "league": "LaLiga",
+    "home": "Barcelona",
+    "away": "Ath Madrid",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8709,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T18:00:00Z",
+    "league": "LaLiga",
+    "home": "Sociedad",
+    "away": "Real Madrid",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8657,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:30:00Z",
+    "league": "Premier League",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7446,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T20:15:00Z",
+    "league": "Premier League",
+    "home": "Aston Villa",
+    "away": "Everton",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7384,
+    "odds": 1.264,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T20:15:00Z",
+    "league": "Premier League",
+    "home": "Bournemouth",
+    "away": "Brighton",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7342,
+    "odds": 1.269,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915370",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Champions League",
+    "home": "Lens",
+    "away": "Bodo/Glimt",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9099,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915283",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T17:45:00Z",
+    "league": "Champions League",
+    "home": "Real Betis",
+    "away": "Como",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8793,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915369",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Champions League",
+    "home": "Liverpool",
+    "away": "FC Porto",
+    "pick": "Liverpool o empate",
+    "key": "1X",
+    "p": 0.8665,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915366",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Champions League",
+    "home": "PSV Eindhoven",
+    "away": "Atlético Madrid",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8619,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "single",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915367",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Champions League",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "pick": "Arsenal o empate",
+    "key": "1X",
+    "p": 0.8502,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "parlay_mid",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915288",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting CP",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7467,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915290",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T17:45:00Z",
+    "league": "Champions League",
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "pick": "Ambos anotan",
+    "key": "btts",
+    "p": 0.7437,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915365",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Champions League",
+    "home": "VfB Stuttgart",
+    "away": "Lille",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.739,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-02",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915288",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting CP",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7467,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-02",
+    "kickoff": "2026-12-02T19:30:00Z",
+    "league": "Premier League",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7446,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915290",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T17:45:00Z",
+    "league": "Champions League",
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "pick": "Ambos anotan",
+    "key": "btts",
+    "p": 0.7437,
+    "odds": null,
     "status": "pendiente",
     "score": null
    }

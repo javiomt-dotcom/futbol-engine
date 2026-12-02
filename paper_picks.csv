@@ -76,7 +76,7 @@ date,league,home,away,market,pick,odds,p,ev,stake,status,pnl
 2026-11-29,I1,Sassuolo,Napoli,ou,Menos de 2.5,2.38,0.4384,0.0434,0.0079,ganado,1.380
 2026-11-29,I1,Roma,Monza,ou,Más de 2.5,1.33,0.7716,0.0263,0.01,ganado,0.330
 2026-11-29,I1,Como,Juventus,ou,Menos de 2.5,1.97,0.6131,0.2079,0.01,perdido,-1.000
-2026-11-30,I1,Lecce,Atalanta,ou,Menos de 2.5,2.25,0.495,0.1137,0.01,pendiente,
+2026-11-30,I1,Lecce,Atalanta,ou,Menos de 2.5,2.25,0.495,0.1137,0.01,perdido,-1.000
 2026-11-27,SP1,Levante,Santander,ou,Más de 2.5,1.39,0.7546,0.0489,0.01,ganado,0.390
 2026-11-28,SP1,Betis,Vallecano,ou,Menos de 2.5,2.39,0.4875,0.1652,0.01,ganado,1.390
 2026-11-28,SP1,Malaga,Ath Bilbao,ou,Menos de 2.5,1.94,0.6083,0.1802,0.01,perdido,-1.000
@@ -85,4 +85,14 @@ date,league,home,away,market,pick,odds,p,ev,stake,status,pnl
 2026-11-29,SP1,La Coruna,Barcelona,ou,Menos de 2.5,3.91,0.286,0.1182,0.01,perdido,-1.000
 2026-11-29,SP1,Celta,Villarreal,ou,Menos de 2.5,2.03,0.528,0.0719,0.01,perdido,-1.000
 2026-11-29,SP1,Sociedad,Sevilla,ou,Más de 2.5,1.75,0.6497,0.137,0.01,ganado,0.750
-2026-11-30,SP1,Espanol,Getafe,ou,Menos de 2.5,1.52,0.7377,0.1213,0.01,pendiente,
+2026-11-30,SP1,Espanol,Getafe,ou,Menos de 2.5,1.52,0.7377,0.1213,0.01,ganado,0.520
+2026-12-02,E0,Chelsea,Crystal Palace,ou,Más de 2.5,1.47,0.7049,0.0362,0.01,pendiente,
+2026-12-02,E0,Hull,Nott'm Forest,1x2,Local,3.8,0.2955,0.123,0.01,pendiente,
+2026-12-02,E0,Hull,Nott'm Forest,ou,Menos de 2.5,1.85,0.5829,0.0784,0.01,pendiente,
+2026-12-02,E0,Liverpool,Sunderland,ou,Menos de 2.5,2.37,0.5157,0.2221,0.01,pendiente,
+2026-12-02,E0,Man City,Leeds,ou,Menos de 2.5,2.34,0.4962,0.1612,0.01,pendiente,
+2026-12-02,E0,Aston Villa,Everton,ou,Menos de 2.5,2.1,0.5109,0.0729,0.01,pendiente,
+2026-12-02,E0,Bournemouth,Brighton,ou,Menos de 2.5,2.13,0.4843,0.0315,0.007,pendiente,
+2026-12-02,E0,Brentford,Arsenal,ou,Menos de 2.5,2.0,0.5559,0.1118,0.01,pendiente,
+2026-12-03,E0,Tottenham,Fulham,ou,Menos de 2.5,2.03,0.6193,0.2572,0.01,pendiente,
+2026-12-02,SP1,Sociedad,Real Madrid,ou,Menos de 2.5,3.38,0.3072,0.0385,0.004,pendiente,
