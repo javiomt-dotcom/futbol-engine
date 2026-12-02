@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:50:08Z",
+ "generated_at": "2026-12-02T10:08:38Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -322,7 +322,7 @@
      "pick": "Gana Detroit",
      "key": "ml:A",
      "p": 0.7852,
-     "odds": 1.379
+     "odds": 1.385
     },
     {
      "sport": "futbol",
@@ -460,7 +460,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.474
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -474,7 +474,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7212,
-     "odds": 1.36
+     "odds": 1.37
     },
     {
      "sport": "nfl",
@@ -488,7 +488,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7177,
-     "odds": 1.264
+     "odds": 1.274
     },
     {
      "sport": "futbol",
@@ -526,7 +526,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7146,
-     "odds": 1.199
+     "odds": 1.206
     },
     {
      "sport": "nfl",
@@ -540,7 +540,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6867,
-     "odds": 1.331
+     "odds": 1.326
     },
     {
      "sport": "nfl",
@@ -554,7 +554,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6835,
-     "odds": 1.318
+     "odds": 1.33
     },
     {
      "sport": "nfl",
@@ -582,7 +582,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6686,
-     "odds": 1.424
+     "odds": 1.45
     },
     {
      "sport": "nfl",
@@ -610,7 +610,7 @@
      "pick": "Más de 46.5 puntos",
      "key": "ou:o:46.5",
      "p": 0.6302,
-     "odds": 1.855
+     "odds": 1.943
     },
     {
      "sport": "nfl",
@@ -767,7 +767,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.474
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -781,7 +781,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7212,
-     "odds": 1.36
+     "odds": 1.37
     },
     {
      "sport": "champions",
@@ -808,7 +808,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7177,
-     "odds": 1.264
+     "odds": 1.274
     },
     {
      "sport": "futbol",
@@ -859,7 +859,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7146,
-     "odds": 1.199
+     "odds": 1.206
     },
     {
      "sport": "champions",
@@ -962,7 +962,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6867,
-     "odds": 1.331
+     "odds": 1.326
     },
     {
      "sport": "futbol",
@@ -988,7 +988,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6835,
-     "odds": 1.318
+     "odds": 1.33
     },
     {
      "sport": "champions",
@@ -1079,7 +1079,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6686,
-     "odds": 1.424
+     "odds": 1.45
     },
     {
      "sport": "champions",
@@ -1195,7 +1195,7 @@
      "pick": "Más de 46.5 puntos",
      "key": "ou:o:46.5",
      "p": 0.6302,
-     "odds": 1.855
+     "odds": 1.943
     },
     {
      "sport": "nfl",
@@ -2153,7 +2153,7 @@
      "pick": "Gana Detroit",
      "key": "ml:A",
      "p": 0.7852,
-     "odds": 1.379
+     "odds": 1.385
     },
     {
      "sport": "nfl",
@@ -2167,7 +2167,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.474
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -2181,7 +2181,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7212,
-     "odds": 1.36
+     "odds": 1.37
     },
     {
      "sport": "nfl",
@@ -2195,7 +2195,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7177,
-     "odds": 1.264
+     "odds": 1.274
     },
     {
      "sport": "nfl",
@@ -2209,7 +2209,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7146,
-     "odds": 1.199
+     "odds": 1.206
     },
     {
      "sport": "nfl",
@@ -2223,7 +2223,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6867,
-     "odds": 1.331
+     "odds": 1.326
     },
     {
      "sport": "nfl",
@@ -2237,7 +2237,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6835,
-     "odds": 1.318
+     "odds": 1.33
     },
     {
      "sport": "nfl",
@@ -2265,7 +2265,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6686,
-     "odds": 1.424
+     "odds": 1.45
     },
     {
      "sport": "nfl",
@@ -2293,7 +2293,7 @@
      "pick": "Más de 46.5 puntos",
      "key": "ou:o:46.5",
      "p": 0.6302,
-     "odds": 1.855
+     "odds": 1.943
     },
     {
      "sport": "nfl",
@@ -2337,7 +2337,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.474
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -2351,7 +2351,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7212,
-     "odds": 1.36
+     "odds": 1.37
     },
     {
      "sport": "nfl",
@@ -2365,7 +2365,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7177,
-     "odds": 1.264
+     "odds": 1.274
     },
     {
      "sport": "nfl",
@@ -2379,7 +2379,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7146,
-     "odds": 1.199
+     "odds": 1.206
     },
     {
      "sport": "nfl",
@@ -2393,7 +2393,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6867,
-     "odds": 1.331
+     "odds": 1.326
     },
     {
      "sport": "nfl",
@@ -2407,7 +2407,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6835,
-     "odds": 1.318
+     "odds": 1.33
     },
     {
      "sport": "nfl",
@@ -2449,7 +2449,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6686,
-     "odds": 1.424
+     "odds": 1.45
     },
     {
      "sport": "nfl",
@@ -2491,7 +2491,7 @@
      "pick": "Más de 46.5 puntos",
      "key": "ou:o:46.5",
      "p": 0.6302,
-     "odds": 1.855
+     "odds": 1.943
     },
     {
      "sport": "nfl",
@@ -15660,7 +15660,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15682,7 +15685,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15704,7 +15710,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15726,7 +15735,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15748,7 +15760,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15770,7 +15785,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15792,7 +15810,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.146,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15814,7 +15835,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.052,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15836,7 +15860,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15858,7 +15885,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.17,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15908,7 +15938,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -15958,7 +15991,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -15981,7 +16017,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -16004,7 +16043,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -16027,7 +16069,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -16050,7 +16095,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -16073,7 +16121,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -16126,7 +16177,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "todas",
@@ -16178,7 +16232,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   }
  ],
  "record_summary": {
