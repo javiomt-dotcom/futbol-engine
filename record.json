@@ -13727,5 +13727,29 @@
   "odds": 1.178,
   "value": false,
   "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-03",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_13_JAX_CHI",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T18:00:00Z",
+    "league": "NFL",
+    "home": "Chicago",
+    "away": "Jacksonville",
+    "note": "QB: Caleb Williams vs Trevor Lawrence",
+    "pick": "Más de 44.5 puntos",
+    "key": "ou:o:44.5",
+    "p": 0.6831,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]

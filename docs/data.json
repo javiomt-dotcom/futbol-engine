@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:30:26Z",
+ "generated_at": "2026-12-03T19:19:50Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -174,7 +174,7 @@
      "pick": "Gana Denver",
      "key": "ml:H",
      "p": 0.8123,
-     "odds": 1.075
+     "odds": 1.072
     },
     {
      "sport": "champions",
@@ -214,7 +214,7 @@
      "pick": "Gana Detroit",
      "key": "ml:A",
      "p": 0.7853,
-     "odds": 1.413
+     "odds": 1.408
     },
     {
      "sport": "champions",
@@ -280,7 +280,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.455
+     "odds": 1.457
     },
     {
      "sport": "futbol",
@@ -306,7 +306,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7209,
-     "odds": 1.311
+     "odds": 1.314
     },
     {
      "sport": "nfl",
@@ -320,7 +320,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7179,
-     "odds": 1.325
+     "odds": 1.337
     },
     {
      "sport": "nfl",
@@ -334,7 +334,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.191
+     "odds": 1.208
     },
     {
      "sport": "nfl",
@@ -348,7 +348,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.315
+     "odds": 1.282
     },
     {
      "sport": "nfl",
@@ -362,7 +362,21 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.36
+     "odds": 1.358
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_JAX_CHI",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 44.5 puntos",
+     "key": "ou:o:44.5",
+     "p": 0.6831,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -376,7 +390,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.338
+     "odds": 1.322
     },
     {
      "sport": "nfl",
@@ -390,21 +404,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.49
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 45.5 puntos",
-     "key": "ou:o:45.5",
-     "p": 0.6569,
-     "odds": 1.917
+     "odds": 1.5
     },
     {
      "sport": "nfl",
@@ -541,7 +541,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.455
+     "odds": 1.457
     },
     {
      "sport": "futbol",
@@ -567,7 +567,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7209,
-     "odds": 1.311
+     "odds": 1.314
     },
     {
      "sport": "champions",
@@ -594,7 +594,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7179,
-     "odds": 1.325
+     "odds": 1.337
     },
     {
      "sport": "champions",
@@ -634,7 +634,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.191
+     "odds": 1.208
     },
     {
      "sport": "champions",
@@ -700,7 +700,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.315
+     "odds": 1.282
     },
     {
      "sport": "nfl",
@@ -714,7 +714,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.36
+     "odds": 1.358
     },
     {
      "sport": "champions",
@@ -731,17 +731,17 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_13_DET_ATL",
+     "id": "2026_13_JAX_CHI",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T18:00:00Z",
      "league": "NFL",
-     "home": "Atlanta",
-     "away": "Detroit",
-     "note": "QB: Michael Penix Jr. vs Jared Goff",
-     "pick": "Detroit -4.5",
-     "key": "sp:A:-4.5",
-     "p": 0.6751,
-     "odds": 1.833
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 44.5 puntos",
+     "key": "ou:o:44.5",
+     "p": 0.6831,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -755,7 +755,21 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.338
+     "odds": 1.322
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_DET_ATL",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Atlanta",
+     "away": "Detroit",
+     "note": "QB: Michael Penix Jr. vs Jared Goff",
+     "pick": "Menos de 54.5 puntos",
+     "key": "ou:u:54.5",
+     "p": 0.669,
+     "odds": 1.952
     },
     {
      "sport": "nfl",
@@ -769,7 +783,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.49
+     "odds": 1.5
     },
     {
      "sport": "champions",
@@ -783,20 +797,6 @@
      "key": "1",
      "p": 0.6642,
      "odds": null
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 45.5 puntos",
-     "key": "ou:o:45.5",
-     "p": 0.6569,
-     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -1423,7 +1423,7 @@
      "pick": "Gana Denver",
      "key": "ml:H",
      "p": 0.8123,
-     "odds": 1.075
+     "odds": 1.072
     },
     {
      "sport": "nfl",
@@ -1437,7 +1437,7 @@
      "pick": "Gana Detroit",
      "key": "ml:A",
      "p": 0.7853,
-     "odds": 1.413
+     "odds": 1.408
     },
     {
      "sport": "nfl",
@@ -1451,7 +1451,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.455
+     "odds": 1.457
     },
     {
      "sport": "nfl",
@@ -1465,7 +1465,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7209,
-     "odds": 1.311
+     "odds": 1.314
     },
     {
      "sport": "nfl",
@@ -1479,7 +1479,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7179,
-     "odds": 1.325
+     "odds": 1.337
     },
     {
      "sport": "nfl",
@@ -1493,7 +1493,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.191
+     "odds": 1.208
     },
     {
      "sport": "nfl",
@@ -1507,7 +1507,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.315
+     "odds": 1.282
     },
     {
      "sport": "nfl",
@@ -1521,7 +1521,21 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.36
+     "odds": 1.358
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_JAX_CHI",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 44.5 puntos",
+     "key": "ou:o:44.5",
+     "p": 0.6831,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -1535,7 +1549,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.338
+     "odds": 1.322
     },
     {
      "sport": "nfl",
@@ -1549,21 +1563,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.49
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 45.5 puntos",
-     "key": "ou:o:45.5",
-     "p": 0.6569,
-     "odds": 1.917
+     "odds": 1.5
     },
     {
      "sport": "nfl",
@@ -1635,7 +1635,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.455
+     "odds": 1.457
     },
     {
      "sport": "nfl",
@@ -1649,7 +1649,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7209,
-     "odds": 1.311
+     "odds": 1.314
     },
     {
      "sport": "nfl",
@@ -1663,7 +1663,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7179,
-     "odds": 1.325
+     "odds": 1.337
     },
     {
      "sport": "nfl",
@@ -1677,7 +1677,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.191
+     "odds": 1.208
     },
     {
      "sport": "nfl",
@@ -1691,7 +1691,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.315
+     "odds": 1.282
     },
     {
      "sport": "nfl",
@@ -1705,21 +1705,21 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.36
+     "odds": 1.358
     },
     {
      "sport": "nfl",
-     "id": "2026_13_DET_ATL",
+     "id": "2026_13_JAX_CHI",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T18:00:00Z",
      "league": "NFL",
-     "home": "Atlanta",
-     "away": "Detroit",
-     "note": "QB: Michael Penix Jr. vs Jared Goff",
-     "pick": "Detroit -4.5",
-     "key": "sp:A:-4.5",
-     "p": 0.6751,
-     "odds": 1.833
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 44.5 puntos",
+     "key": "ou:o:44.5",
+     "p": 0.6831,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -1733,7 +1733,21 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.338
+     "odds": 1.322
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_DET_ATL",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Atlanta",
+     "away": "Detroit",
+     "note": "QB: Michael Penix Jr. vs Jared Goff",
+     "pick": "Menos de 54.5 puntos",
+     "key": "ou:u:54.5",
+     "p": 0.669,
+     "odds": 1.952
     },
     {
      "sport": "nfl",
@@ -1747,21 +1761,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.49
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 45.5 puntos",
-     "key": "ou:o:45.5",
-     "p": 0.6569,
-     "odds": 1.917
+     "odds": 1.5
     },
     {
      "sport": "nfl",
@@ -15573,6 +15573,30 @@
    "odds": 1.178,
    "value": false,
    "pnl": null
+  },
+  {
+   "sport": "nfl",
+   "type": "single",
+   "made": "2026-12-03",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_13_JAX_CHI",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 44.5 puntos",
+     "key": "ou:o:44.5",
+     "p": 0.6831,
+     "odds": 1.909,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
   }
  ],
  "record_summary": {
@@ -15580,7 +15604,7 @@
    "singles": {
     "ganado": 176,
     "perdido": 36,
-    "pendiente": 25,
+    "pendiente": 26,
     "bets": 107,
     "profit": 1.9,
     "value_bets": 28,
@@ -15640,7 +15664,7 @@
    "singles": {
     "ganado": 34,
     "perdido": 15,
-    "pendiente": 10,
+    "pendiente": 11,
     "bets": 49,
     "profit": 0.59,
     "value_bets": 28,
