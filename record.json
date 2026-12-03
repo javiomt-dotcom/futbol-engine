@@ -13702,5 +13702,27 @@
   "odds": null,
   "value": null,
   "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-03",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-03",
+    "kickoff": "2026-12-03T20:00:00Z",
+    "league": "Premier League",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "pick": "Tottenham o empate",
+    "key": "1X",
+    "p": 0.7167,
+    "odds": 1.178,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
