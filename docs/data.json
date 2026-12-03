@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:33:13Z",
+ "generated_at": "2026-12-03T14:30:26Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -280,7 +280,19 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.452
+     "odds": 1.455
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-03",
+     "kickoff": "2026-12-03T20:00:00Z",
+     "league": "Premier League",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "pick": "Tottenham o empate",
+     "key": "1X",
+     "p": 0.723,
+     "odds": 1.178
     },
     {
      "sport": "nfl",
@@ -311,18 +323,6 @@
      "odds": 1.325
     },
     {
-     "sport": "futbol",
-     "date": "2026-12-03",
-     "kickoff": "2026-12-03T20:00:00Z",
-     "league": "Premier League",
-     "home": "Tottenham",
-     "away": "Fulham",
-     "pick": "Tottenham o empate",
-     "key": "1X",
-     "p": 0.7167,
-     "odds": 1.178
-    },
-    {
      "sport": "nfl",
      "id": "2026_13_BUF_NE",
      "date": "2026-12-06",
@@ -334,7 +334,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.194
+     "odds": 1.191
     },
     {
      "sport": "nfl",
@@ -348,7 +348,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.3
+     "odds": 1.315
     },
     {
      "sport": "nfl",
@@ -362,7 +362,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.358
+     "odds": 1.36
     },
     {
      "sport": "nfl",
@@ -376,7 +376,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.337
+     "odds": 1.338
     },
     {
      "sport": "nfl",
@@ -390,7 +390,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.478
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -404,7 +404,7 @@
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
      "p": 0.6569,
-     "odds": 1.877
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -418,7 +418,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6289,
-     "odds": 1.345
+     "odds": 1.346
     },
     {
      "sport": "nfl",
@@ -432,7 +432,7 @@
      "pick": "LA Rams +1.5",
      "key": "sp:H:1.5",
      "p": 0.6213,
-     "odds": 1.901
+     "odds": 1.862
     },
     {
      "sport": "nfl",
@@ -541,7 +541,19 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.452
+     "odds": 1.455
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-03",
+     "kickoff": "2026-12-03T20:00:00Z",
+     "league": "Premier League",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "pick": "Tottenham o empate",
+     "key": "1X",
+     "p": 0.723,
+     "odds": 1.178
     },
     {
      "sport": "nfl",
@@ -598,18 +610,6 @@
      "odds": null
     },
     {
-     "sport": "futbol",
-     "date": "2026-12-03",
-     "kickoff": "2026-12-03T20:00:00Z",
-     "league": "Premier League",
-     "home": "Tottenham",
-     "away": "Fulham",
-     "pick": "Tottenham o empate",
-     "key": "1X",
-     "p": 0.7167,
-     "odds": 1.178
-    },
-    {
      "sport": "champions",
      "id": "401915283",
      "date": "2026-12-09",
@@ -634,7 +634,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.194
+     "odds": 1.191
     },
     {
      "sport": "champions",
@@ -700,7 +700,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.3
+     "odds": 1.315
     },
     {
      "sport": "nfl",
@@ -714,7 +714,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.358
+     "odds": 1.36
     },
     {
      "sport": "champions",
@@ -741,7 +741,7 @@
      "pick": "Detroit -4.5",
      "key": "sp:A:-4.5",
      "p": 0.6751,
-     "odds": 1.877
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -755,7 +755,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.337
+     "odds": 1.338
     },
     {
      "sport": "nfl",
@@ -769,7 +769,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.478
+     "odds": 1.49
     },
     {
      "sport": "champions",
@@ -796,7 +796,7 @@
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
      "p": 0.6569,
-     "odds": 1.877
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -810,7 +810,7 @@
      "pick": "Miami +16.5",
      "key": "sp:A:16.5",
      "p": 0.6353,
-     "odds": 1.909
+     "odds": 1.935
     },
     {
      "sport": "champions",
@@ -837,7 +837,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6289,
-     "odds": 1.345
+     "odds": 1.346
     },
     {
      "sport": "nfl",
@@ -851,7 +851,7 @@
      "pick": "LA Rams +1.5",
      "key": "sp:H:1.5",
      "p": 0.6213,
-     "odds": 1.901
+     "odds": 1.862
     },
     {
      "sport": "nfl",
@@ -923,7 +923,7 @@
      "away": "Fulham",
      "pick": "Tottenham o empate",
      "key": "1X",
-     "p": 0.7167,
+     "p": 0.723,
      "odds": 1.178
     }
    ],
@@ -937,7 +937,7 @@
      "away": "Fulham",
      "pick": "Tottenham o empate",
      "key": "1X",
-     "p": 0.7167,
+     "p": 0.723,
      "odds": 1.178
     }
    ],
@@ -1451,7 +1451,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.452
+     "odds": 1.455
     },
     {
      "sport": "nfl",
@@ -1493,7 +1493,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.194
+     "odds": 1.191
     },
     {
      "sport": "nfl",
@@ -1507,7 +1507,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.3
+     "odds": 1.315
     },
     {
      "sport": "nfl",
@@ -1521,7 +1521,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.358
+     "odds": 1.36
     },
     {
      "sport": "nfl",
@@ -1535,7 +1535,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.337
+     "odds": 1.338
     },
     {
      "sport": "nfl",
@@ -1549,7 +1549,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.478
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -1563,7 +1563,7 @@
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
      "p": 0.6569,
-     "odds": 1.877
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -1577,7 +1577,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6289,
-     "odds": 1.345
+     "odds": 1.346
     },
     {
      "sport": "nfl",
@@ -1591,7 +1591,7 @@
      "pick": "LA Rams +1.5",
      "key": "sp:H:1.5",
      "p": 0.6213,
-     "odds": 1.901
+     "odds": 1.862
     },
     {
      "sport": "nfl",
@@ -1635,7 +1635,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7288,
-     "odds": 1.452
+     "odds": 1.455
     },
     {
      "sport": "nfl",
@@ -1677,7 +1677,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.714,
-     "odds": 1.194
+     "odds": 1.191
     },
     {
      "sport": "nfl",
@@ -1691,7 +1691,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.3
+     "odds": 1.315
     },
     {
      "sport": "nfl",
@@ -1705,7 +1705,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6834,
-     "odds": 1.358
+     "odds": 1.36
     },
     {
      "sport": "nfl",
@@ -1719,7 +1719,7 @@
      "pick": "Detroit -4.5",
      "key": "sp:A:-4.5",
      "p": 0.6751,
-     "odds": 1.877
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -1733,7 +1733,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6744,
-     "odds": 1.337
+     "odds": 1.338
     },
     {
      "sport": "nfl",
@@ -1747,7 +1747,7 @@
      "pick": "Gana Washington",
      "key": "ml:A",
      "p": 0.6683,
-     "odds": 1.478
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -1761,7 +1761,7 @@
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
      "p": 0.6569,
-     "odds": 1.877
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -1775,7 +1775,7 @@
      "pick": "Miami +16.5",
      "key": "sp:A:16.5",
      "p": 0.6353,
-     "odds": 1.909
+     "odds": 1.935
     },
     {
      "sport": "nfl",
@@ -1789,7 +1789,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6289,
-     "odds": 1.345
+     "odds": 1.346
     },
     {
      "sport": "nfl",
@@ -1803,7 +1803,7 @@
      "pick": "LA Rams +1.5",
      "key": "sp:H:1.5",
      "p": 0.6213,
-     "odds": 1.901
+     "odds": 1.862
     },
     {
      "sport": "nfl",
@@ -14968,11 +14968,11 @@
      "key": "o1.5",
      "p": 0.8785,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -14993,11 +14993,11 @@
      "key": "o1.5",
      "p": 0.8709,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15018,11 +15018,11 @@
      "key": "o1.5",
      "p": 0.8657,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-4"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15043,11 +15043,11 @@
      "key": "o1.5",
      "p": 0.8639,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15068,11 +15068,11 @@
      "key": "o1.5",
      "p": 0.8499,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-3"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15093,11 +15093,11 @@
      "key": "o1.5",
      "p": 0.8496,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15118,14 +15118,14 @@
      "key": "1X",
      "p": 0.8374,
      "odds": 1.146,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.146,
    "value": false,
-   "pnl": null
+   "pnl": 0.146
   },
   {
    "sport": "futbol",
@@ -15143,14 +15143,14 @@
      "key": "1X",
      "p": 0.836,
      "odds": 1.052,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.052,
    "value": false,
-   "pnl": null
+   "pnl": 0.052
   },
   {
    "sport": "futbol",
@@ -15168,11 +15168,11 @@
      "key": "o1.5",
      "p": 0.7867,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15193,14 +15193,14 @@
      "key": "1X",
      "p": 0.7814,
      "odds": 1.17,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.17,
    "value": false,
-   "pnl": null
+   "pnl": 0.17
   },
   {
    "sport": "futbol",
@@ -15218,8 +15218,8 @@
      "key": "o1.5",
      "p": 0.8785,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-0"
     },
     {
      "sport": "futbol",
@@ -15232,8 +15232,8 @@
      "key": "o1.5",
      "p": 0.8709,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     },
     {
      "sport": "futbol",
@@ -15246,11 +15246,11 @@
      "key": "o1.5",
      "p": 0.8657,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-4"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15271,8 +15271,8 @@
      "key": "o1.5",
      "p": 0.7446,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     },
     {
      "sport": "futbol",
@@ -15285,8 +15285,8 @@
      "key": "12",
      "p": 0.7384,
      "odds": 1.264,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     },
     {
      "sport": "futbol",
@@ -15299,11 +15299,11 @@
      "key": "12",
      "p": 0.7342,
      "odds": 1.269,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -15525,8 +15525,8 @@
      "key": "o1.5",
      "p": 0.7446,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     },
     {
      "sport": "champions",
@@ -15569,24 +15569,27 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.178,
+   "value": false,
+   "pnl": null
   }
  ],
  "record_summary": {
   "todas": {
    "singles": {
-    "ganado": 166,
+    "ganado": 176,
     "perdido": 36,
-    "pendiente": 35,
-    "bets": 104,
-    "profit": 1.53,
+    "pendiente": 25,
+    "bets": 107,
+    "profit": 1.9,
     "value_bets": 28,
     "value_profit": -2.52
    },
    "parlays": {
-    "ganado": 69,
-    "perdido": 55,
-    "pendiente": 14,
+    "ganado": 70,
+    "perdido": 56,
+    "pendiente": 12,
     "bets": 59,
     "profit": 10.71,
     "value_bets": 47,
@@ -15595,18 +15598,18 @@
   },
   "futbol": {
    "singles": {
-    "ganado": 119,
+    "ganado": 129,
     "perdido": 16,
-    "pendiente": 11,
-    "bets": 55,
-    "profit": 0.94,
+    "pendiente": 1,
+    "bets": 58,
+    "profit": 1.3,
     "value_bets": 0,
     "value_profit": 0
    },
    "parlays": {
-    "ganado": 39,
-    "perdido": 10,
-    "pendiente": 2,
+    "ganado": 40,
+    "perdido": 11,
+    "pendiente": 0,
     "bets": 9,
     "profit": 2.04,
     "value_bets": 0,
