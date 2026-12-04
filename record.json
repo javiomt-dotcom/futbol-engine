@@ -13775,7 +13775,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.019,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13797,7 +13800,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 0.995,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13819,7 +13825,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 0.997,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13841,7 +13850,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13863,7 +13875,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.013,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13885,7 +13900,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13907,7 +13925,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13929,7 +13950,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.013,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13951,7 +13975,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -13973,7 +14000,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14023,7 +14053,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.011,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14069,6 +14102,103 @@
     "key": "1X",
     "p": 0.7496,
     "odds": 1.155,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 1.71,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-04",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T13:00:00Z",
+    "league": "LaLiga",
+    "home": "Santander",
+    "away": "La Coruna",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8861,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-04",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T13:30:00Z",
+    "league": "Eredivisie",
+    "home": "Ajax",
+    "away": "Utrecht",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8842,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-04",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T17:30:00Z",
+    "league": "Grecia",
+    "home": "PAOK",
+    "away": "Volos NFC",
+    "pick": "PAOK o empate",
+    "key": "1X",
+    "p": 0.9232,
+    "odds": 0.997,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T17:00:00Z",
+    "league": "Serie A",
+    "home": "Frosinone",
+    "away": "Inter",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9202,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T15:30:00Z",
+    "league": "Eredivisie",
+    "home": "Willem II",
+    "away": "Feyenoord",
+    "pick": "Feyenoord o empate",
+    "key": "X2",
+    "p": 0.9126,
+    "odds": 1.013,
     "status": "pendiente",
     "score": null
    }
