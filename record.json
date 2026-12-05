@@ -14440,7 +14440,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14462,7 +14465,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14484,7 +14490,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14534,7 +14543,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14580,6 +14592,81 @@
     "key": "12",
     "p": 0.7485,
     "odds": 1.132,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 1.698,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T13:30:00Z",
+    "league": "Eredivisie",
+    "home": "Go Ahead Eagles",
+    "away": "Twente",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8464,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T17:30:00Z",
+    "league": "Grecia",
+    "home": "PAOK",
+    "away": "Volos NFC",
+    "pick": "PAOK o empate",
+    "key": "1X",
+    "p": 0.9231,
+    "odds": 0.997,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T12:30:00Z",
+    "league": "Bundesliga 2",
+    "home": "Wolfsburg",
+    "away": "Magdeburg",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8994,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T11:15:00Z",
+    "league": "Eredivisie",
+    "home": "Heerenveen",
+    "away": "Cambuur",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8915,
+    "odds": null,
     "status": "pendiente",
     "score": null
    }
