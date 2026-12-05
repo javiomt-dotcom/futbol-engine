@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:01:53Z",
+ "generated_at": "2026-12-05T19:53:56Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -1720,7 +1720,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7295,
-     "odds": 1.543
+     "odds": 1.508
     },
     {
      "sport": "futbol",
@@ -1822,20 +1822,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.7163,
-     "odds": 1.336
-    },
-    {
-     "sport": "nfl",
      "id": "2026_13_BUF_NE",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T21:25:00Z",
@@ -1846,7 +1832,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7148,
-     "odds": 1.199
+     "odds": 1.196
     },
     {
      "sport": "futbol",
@@ -1958,7 +1944,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6881,
-     "odds": 1.281
+     "odds": 1.308
     },
     {
      "sport": "nfl",
@@ -1972,7 +1958,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6827,
-     "odds": 1.365
+     "odds": 1.366
     },
     {
      "sport": "futbol",
@@ -1988,6 +1974,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_13_WAS_TEN",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Washington",
+     "note": "QB: Cam Ward vs Jayden Daniels",
+     "pick": "Más de 42.5 puntos",
+     "key": "ou:o:42.5",
+     "p": 0.68,
+     "odds": 1.909
+    },
+    {
+     "sport": "nfl",
      "id": "2026_13_SF_NYG",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T18:00:00Z",
@@ -1998,21 +1998,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6751,
-     "odds": 1.324
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_WAS_TEN",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Washington",
-     "note": "QB: Cam Ward vs Jayden Daniels",
-     "pick": "Gana Washington",
-     "key": "ml:A",
-     "p": 0.668,
-     "odds": 1.495
+     "odds": 1.326
     },
     {
      "sport": "nfl",
@@ -2026,7 +2012,21 @@
      "pick": "Más de 36.5 puntos",
      "key": "ou:o:36.5",
      "p": 0.6421,
-     "odds": 1.885
+     "odds": 1.893
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs Justin Herbert",
+     "pick": "Gana Tampa Bay",
+     "key": "ml:H",
+     "p": 0.6374,
+     "odds": 1.34
     },
     {
      "sport": "nfl",
@@ -2040,7 +2040,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6288,
-     "odds": 1.34
+     "odds": 1.302
     },
     {
      "sport": "nfl",
@@ -2759,7 +2759,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7295,
-     "odds": 1.543
+     "odds": 1.508
     },
     {
      "sport": "futbol",
@@ -2982,20 +2982,6 @@
      "odds": null
     },
     {
-     "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.7163,
-     "odds": 1.336
-    },
-    {
      "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T16:00:00Z",
@@ -3019,7 +3005,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7148,
-     "odds": 1.199
+     "odds": 1.196
     },
     {
      "sport": "champions",
@@ -3388,7 +3374,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6881,
-     "odds": 1.281
+     "odds": 1.308
     },
     {
      "sport": "futbol",
@@ -3439,7 +3425,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6827,
-     "odds": 1.365
+     "odds": 1.366
     },
     {
      "sport": "futbol",
@@ -3464,6 +3450,20 @@
      "key": "X2",
      "p": 0.6804,
      "odds": 1.419
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_WAS_TEN",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Washington",
+     "note": "QB: Cam Ward vs Jayden Daniels",
+     "pick": "Más de 42.5 puntos",
+     "key": "ou:o:42.5",
+     "p": 0.68,
+     "odds": 1.909
     },
     {
      "sport": "futbol",
@@ -3561,7 +3561,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6751,
-     "odds": 1.324
+     "odds": 1.326
     },
     {
      "sport": "futbol",
@@ -3574,20 +3574,6 @@
      "key": "o2.5",
      "p": 0.6692,
      "odds": 1.51
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_WAS_TEN",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Washington",
-     "note": "QB: Cam Ward vs Jayden Daniels",
-     "pick": "Gana Washington",
-     "key": "ml:A",
-     "p": 0.668,
-     "odds": 1.495
     },
     {
      "sport": "futbol",
@@ -3734,7 +3720,7 @@
      "pick": "Más de 36.5 puntos",
      "key": "ou:o:36.5",
      "p": 0.6421,
-     "odds": 1.885
+     "odds": 1.893
     },
     {
      "sport": "futbol",
@@ -3771,6 +3757,20 @@
      "key": "X2",
      "p": 0.6403,
      "odds": 1.599
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs Justin Herbert",
+     "pick": "Gana Tampa Bay",
+     "key": "ml:H",
+     "p": 0.6374,
+     "odds": 1.34
     },
     {
      "sport": "nfl",
@@ -3837,7 +3837,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6288,
-     "odds": 1.34
+     "odds": 1.302
     },
     {
      "sport": "futbol",
@@ -7807,7 +7807,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7295,
-     "odds": 1.543
+     "odds": 1.508
     },
     {
      "sport": "nfl",
@@ -7825,20 +7825,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.7163,
-     "odds": 1.336
-    },
-    {
-     "sport": "nfl",
      "id": "2026_13_BUF_NE",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T21:25:00Z",
@@ -7849,7 +7835,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7148,
-     "odds": 1.199
+     "odds": 1.196
     },
     {
      "sport": "nfl",
@@ -7877,7 +7863,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6881,
-     "odds": 1.281
+     "odds": 1.308
     },
     {
      "sport": "nfl",
@@ -7891,7 +7877,21 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6827,
-     "odds": 1.365
+     "odds": 1.366
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_WAS_TEN",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Washington",
+     "note": "QB: Cam Ward vs Jayden Daniels",
+     "pick": "Más de 42.5 puntos",
+     "key": "ou:o:42.5",
+     "p": 0.68,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -7905,21 +7905,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6751,
-     "odds": 1.324
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_WAS_TEN",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Washington",
-     "note": "QB: Cam Ward vs Jayden Daniels",
-     "pick": "Gana Washington",
-     "key": "ml:A",
-     "p": 0.668,
-     "odds": 1.495
+     "odds": 1.326
     },
     {
      "sport": "nfl",
@@ -7933,7 +7919,21 @@
      "pick": "Más de 36.5 puntos",
      "key": "ou:o:36.5",
      "p": 0.6421,
-     "odds": 1.885
+     "odds": 1.893
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs Justin Herbert",
+     "pick": "Gana Tampa Bay",
+     "key": "ml:H",
+     "p": 0.6374,
+     "odds": 1.34
     },
     {
      "sport": "nfl",
@@ -7947,7 +7947,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6288,
-     "odds": 1.34
+     "odds": 1.302
     },
     {
      "sport": "nfl",
@@ -7977,7 +7977,7 @@
      "pick": "Gana Filadelfia",
      "key": "ml:A",
      "p": 0.7295,
-     "odds": 1.543
+     "odds": 1.508
     },
     {
      "sport": "nfl",
@@ -7995,20 +7995,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_13_LAC_TB",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tampa Bay",
-     "away": "LA Chargers",
-     "note": "QB: Baker Mayfield vs DJ Uiagalelei",
-     "pick": "Gana Tampa Bay",
-     "key": "ml:H",
-     "p": 0.7163,
-     "odds": 1.336
-    },
-    {
-     "sport": "nfl",
      "id": "2026_13_BUF_NE",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T21:25:00Z",
@@ -8019,7 +8005,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.7148,
-     "odds": 1.199
+     "odds": 1.196
     },
     {
      "sport": "nfl",
@@ -8047,7 +8033,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.6881,
-     "odds": 1.281
+     "odds": 1.308
     },
     {
      "sport": "nfl",
@@ -8061,7 +8047,21 @@
      "pick": "Gana Green Bay",
      "key": "ml:A",
      "p": 0.6827,
-     "odds": 1.365
+     "odds": 1.366
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_WAS_TEN",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Washington",
+     "note": "QB: Cam Ward vs Jayden Daniels",
+     "pick": "Más de 42.5 puntos",
+     "key": "ou:o:42.5",
+     "p": 0.68,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -8075,21 +8075,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6751,
-     "odds": 1.324
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_WAS_TEN",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Washington",
-     "note": "QB: Cam Ward vs Jayden Daniels",
-     "pick": "Gana Washington",
-     "key": "ml:A",
-     "p": 0.668,
-     "odds": 1.495
+     "odds": 1.326
     },
     {
      "sport": "nfl",
@@ -8103,7 +8089,21 @@
      "pick": "Más de 36.5 puntos",
      "key": "ou:o:36.5",
      "p": 0.6421,
-     "odds": 1.885
+     "odds": 1.893
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_LAC_TB",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Tampa Bay",
+     "away": "LA Chargers",
+     "note": "QB: Baker Mayfield vs Justin Herbert",
+     "pick": "Gana Tampa Bay",
+     "key": "ml:H",
+     "p": 0.6374,
+     "odds": 1.34
     },
     {
      "sport": "nfl",
@@ -8145,7 +8145,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6288,
-     "odds": 1.34
+     "odds": 1.302
     },
     {
      "sport": "nfl",
@@ -22408,7 +22408,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.051,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -22430,7 +22433,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -22452,7 +22458,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -22474,7 +22483,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.033,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -22524,7 +22536,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -22574,6 +22589,175 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": 1.785,
+   "value": false,
+   "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-05",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T16:00:00Z",
+     "league": "Turquía",
+     "home": "Trabzonspor",
+     "away": "Corum",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8731,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-05",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T19:45:00Z",
+     "league": "Ligue 1",
+     "home": "Marseille",
+     "away": "Nice",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8557,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-05",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T12:30:00Z",
+     "league": "Bundesliga 2",
+     "home": "St Pauli",
+     "away": "Heidenheim",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8478,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_top",
+   "made": "2026-12-05",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T17:30:00Z",
+     "league": "Grecia",
+     "home": "PAOK",
+     "away": "Volos NFC",
+     "pick": "PAOK o empate",
+     "key": "1X",
+     "p": 0.9231,
+     "odds": 0.997,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T20:00:00Z",
+     "league": "LaLiga",
+     "home": "Barcelona",
+     "away": "Celta",
+     "pick": "Barcelona o empate",
+     "key": "1X",
+     "p": 0.9034,
+     "odds": 1.013,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T12:30:00Z",
+     "league": "Bundesliga 2",
+     "home": "Wolfsburg",
+     "away": "Magdeburg",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8994,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_mid",
+   "made": "2026-12-05",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T20:00:00Z",
+     "league": "LaLiga 2",
+     "home": "Girona",
+     "away": "Valladolid",
+     "pick": "Girona o empate",
+     "key": "1X",
+     "p": 0.7496,
+     "odds": 1.155,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T20:30:00Z",
+     "league": "Portugal",
+     "home": "Famalicao",
+     "away": "Academico Viseu",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7488,
+     "odds": 1.299,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T15:30:00Z",
+     "league": "Grecia",
+     "home": "Panathinaikos",
+     "away": "Aris",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7485,
+     "odds": 1.132,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
@@ -22582,7 +22766,7 @@
    "singles": {
     "ganado": 177,
     "perdido": 36,
-    "pendiente": 41,
+    "pendiente": 44,
     "bets": 108,
     "profit": 2.08,
     "value_bets": 28,
@@ -22591,7 +22775,7 @@
    "parlays": {
     "ganado": 70,
     "perdido": 56,
-    "pendiente": 17,
+    "pendiente": 19,
     "bets": 59,
     "profit": 10.71,
     "value_bets": 47,
@@ -22602,7 +22786,7 @@
    "singles": {
     "ganado": 130,
     "perdido": 16,
-    "pendiente": 16,
+    "pendiente": 19,
     "bets": 59,
     "profit": 1.48,
     "value_bets": 0,
@@ -22611,7 +22795,7 @@
    "parlays": {
     "ganado": 40,
     "perdido": 11,
-    "pendiente": 5,
+    "pendiente": 7,
     "bets": 9,
     "profit": 2.04,
     "value_bets": 0,
