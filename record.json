@@ -14213,5 +14213,193 @@
   "odds": null,
   "value": null,
   "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T15:30:00Z",
+    "league": "Grecia",
+    "home": "Panathinaikos",
+    "away": "Aris",
+    "pick": "Panathinaikos o empate",
+    "key": "1X",
+    "p": 0.8809,
+    "odds": 1.051,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T16:30:00Z",
+    "league": "Bundesliga",
+    "home": "Elversberg",
+    "away": "Stuttgart",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8788,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T19:00:00Z",
+    "league": "Eredivisie",
+    "home": "AZ Alkmaar",
+    "away": "PSV Eindhoven",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8769,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T19:45:00Z",
+    "league": "Ligue 1",
+    "home": "Monaco",
+    "away": "Angers",
+    "pick": "Monaco o empate",
+    "key": "1X",
+    "p": 0.8753,
+    "odds": 1.033,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T17:30:00Z",
+    "league": "Grecia",
+    "home": "PAOK",
+    "away": "Volos NFC",
+    "pick": "PAOK o empate",
+    "key": "1X",
+    "p": 0.9231,
+    "odds": 0.997,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T17:00:00Z",
+    "league": "Serie A",
+    "home": "Frosinone",
+    "away": "Inter",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9201,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Barcelona",
+    "away": "Celta",
+    "pick": "Barcelona o empate",
+    "key": "1X",
+    "p": 0.9034,
+    "odds": 1.013,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-05",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-05",
+    "kickoff": "2026-12-05T16:15:00Z",
+    "league": "Ligue 1",
+    "home": "Lille",
+    "away": "Auxerre",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7497,
+    "odds": 1.19,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:00:00Z",
+    "league": "LaLiga 2",
+    "home": "Girona",
+    "away": "Valladolid",
+    "pick": "Girona o empate",
+    "key": "1X",
+    "p": 0.7496,
+    "odds": 1.155,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:30:00Z",
+    "league": "Portugal",
+    "home": "Famalicao",
+    "away": "Academico Viseu",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7488,
+    "odds": 1.299,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
