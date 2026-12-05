@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T20:20:14Z",
+ "generated_at": "2026-12-05T00:38:14Z",
  "legs": 3,
  "sports": {
   "todas": {
    "name": "Recomendaciones",
-   "matches": 196,
+   "matches": 176,
    "top": [
     {
      "sport": "champions",
@@ -47,30 +47,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Bundesliga",
-     "home": "Bayern Munich",
-     "away": "Paderborn",
-     "pick": "Bayern Munich o empate",
-     "key": "1X",
-     "p": 0.9299,
-     "odds": 1.019
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:15:00Z",
-     "league": "Portugal",
-     "home": "Sp Lisbon",
-     "away": "Maritimo",
-     "pick": "Sp Lisbon o empate",
-     "key": "1X",
-     "p": 0.9296,
-     "odds": 0.995
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T17:30:00Z",
      "league": "Grecia",
@@ -78,7 +54,7 @@
      "away": "Volos NFC",
      "pick": "PAOK o empate",
      "key": "1X",
-     "p": 0.9232,
+     "p": 0.9231,
      "odds": 0.997
     },
     {
@@ -90,7 +66,7 @@
      "away": "Inter",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.9202,
+     "p": 0.9201,
      "odds": null
     },
     {
@@ -102,7 +78,7 @@
      "away": "Feyenoord",
      "pick": "Feyenoord o empate",
      "key": "X2",
-     "p": 0.9126,
+     "p": 0.9125,
      "odds": 1.013
     },
     {
@@ -127,7 +103,7 @@
      "away": "M'gladbach",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.9094,
+     "p": 0.9093,
      "odds": null
     },
     {
@@ -163,7 +139,7 @@
      "away": "Magdeburg",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8995,
+     "p": 0.8994,
      "odds": null
     },
     {
@@ -200,7 +176,7 @@
      "away": "La Coruna",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8861,
+     "p": 0.886,
      "odds": null
     },
     {
@@ -224,7 +200,7 @@
      "away": "St Johnstone",
      "pick": "Celtic o empate",
      "key": "1X",
-     "p": 0.8816,
+     "p": 0.8815,
      "odds": 1.013
     },
     {
@@ -297,7 +273,7 @@
      "away": "Arezzo",
      "pick": "Modena o empate",
      "key": "1X",
-     "p": 0.8753,
+     "p": 0.8752,
      "odds": 1.054
     },
     {
@@ -309,7 +285,7 @@
      "away": "Boston Utd",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8752,
+     "p": 0.8751,
      "odds": null
     },
     {
@@ -323,18 +299,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.8745,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Eredivisie",
-     "home": "Telstar",
-     "away": "Groningen",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8735,
      "odds": null
     },
     {
@@ -362,18 +326,6 @@
      "odds": null
     },
     {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:00:00Z",
-     "league": "Turquía",
-     "home": "Galatasaray",
-     "away": "Rizespor",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8693,
-     "odds": null
-    },
-    {
      "sport": "champions",
      "id": "401915369",
      "date": "2026-12-09",
@@ -383,7 +335,7 @@
      "away": "FC Porto",
      "pick": "Liverpool o empate",
      "key": "1X",
-     "p": 0.8665,
+     "p": 0.8664,
      "odds": null
     },
     {
@@ -395,7 +347,7 @@
      "away": "Coventry",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8638,
+     "p": 0.8637,
      "odds": null
     },
     {
@@ -420,7 +372,7 @@
      "away": "Le Havre",
      "pick": "Lens o empate",
      "key": "1X",
-     "p": 0.8606,
+     "p": 0.8605,
      "odds": 1.055
     },
     {
@@ -432,7 +384,7 @@
      "away": "Fenerbahce",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8598,
+     "p": 0.8597,
      "odds": null
     },
     {
@@ -497,18 +449,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-05",
-     "kickoff": "2026-12-05T15:30:00Z",
-     "league": "Portugal",
-     "home": "Nacional",
-     "away": "Benfica",
-     "pick": "Benfica o empate",
-     "key": "X2",
-     "p": 0.8558,
-     "odds": 0.995
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T19:45:00Z",
      "league": "Ligue 1",
@@ -518,6 +458,18 @@
      "key": "o1.5",
      "p": 0.8557,
      "odds": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T15:30:00Z",
+     "league": "Portugal",
+     "home": "Nacional",
+     "away": "Benfica",
+     "pick": "Benfica o empate",
+     "key": "X2",
+     "p": 0.8557,
+     "odds": 0.995
     },
     {
      "sport": "futbol",
@@ -565,7 +517,7 @@
      "away": "Liverpool",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8467,
+     "p": 0.8466,
      "odds": null
     },
     {
@@ -589,7 +541,7 @@
      "away": "Samsunspor",
      "pick": "Besiktas o empate",
      "key": "1X",
-     "p": 0.8442,
+     "p": 0.8441,
      "odds": 1.014
     },
     {
@@ -625,7 +577,7 @@
      "away": "Lincoln",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8409,
+     "p": 0.8408,
      "odds": null
     },
     {
@@ -637,7 +589,7 @@
      "away": "Crystal Palace",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8386,
+     "p": 0.8385,
      "odds": null
     },
     {
@@ -649,7 +601,7 @@
      "away": "Alanyaspor",
      "pick": "Amedspor o empate",
      "key": "1X",
-     "p": 0.8375,
+     "p": 0.8374,
      "odds": 1.098
     },
     {
@@ -663,18 +615,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.8362,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "Championship",
-     "home": "Sheffield United",
-     "away": "West Ham",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8324,
      "odds": null
     },
     {
@@ -710,7 +650,7 @@
      "away": "Dortmund",
      "pick": "Dortmund o empate",
      "key": "X2",
-     "p": 0.8302,
+     "p": 0.8301,
      "odds": 1.163
     },
     {
@@ -735,7 +675,7 @@
      "away": "Udinese",
      "pick": "Juventus o empate",
      "key": "1X",
-     "p": 0.8252,
+     "p": 0.8251,
      "odds": 1.079
     },
     {
@@ -747,7 +687,7 @@
      "away": "Ipswich",
      "pick": "Leeds o empate",
      "key": "1X",
-     "p": 0.8246,
+     "p": 0.8245,
      "odds": 1.098
     },
     {
@@ -759,7 +699,7 @@
      "away": "Malaga",
      "pick": "Sevilla o empate",
      "key": "1X",
-     "p": 0.824,
+     "p": 0.8239,
      "odds": 1.08
     },
     {
@@ -783,20 +723,8 @@
      "away": "Como",
      "pick": "Como o empate",
      "key": "X2",
-     "p": 0.8209,
+     "p": 0.8208,
      "odds": 1.084
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "National League",
-     "home": "Wealdstone",
-     "away": "Woking",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8202,
-     "odds": null
     },
     {
      "sport": "futbol",
@@ -807,7 +735,7 @@
      "away": "Auxerre",
      "pick": "Lille o empate",
      "key": "1X",
-     "p": 0.8185,
+     "p": 0.8184,
      "odds": 1.086
     },
     {
@@ -859,18 +787,6 @@
      "odds": null
     },
     {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Ligue 1",
-     "home": "Toulouse",
-     "away": "Paris SG",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8123,
-     "odds": null
-    },
-    {
      "sport": "nfl",
      "id": "2026_13_MIA_DEN",
      "date": "2026-12-06",
@@ -882,7 +798,7 @@
      "pick": "Gana Denver",
      "key": "ml:H",
      "p": 0.8113,
-     "odds": 1.064
+     "odds": 1.065
     },
     {
      "sport": "futbol",
@@ -917,7 +833,7 @@
      "away": "Las Palmas",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.807,
+     "p": 0.8069,
      "odds": null
     },
     {
@@ -941,7 +857,7 @@
      "away": "Dundee United",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8039,
+     "p": 0.804,
      "odds": null
     },
     {
@@ -953,7 +869,7 @@
      "away": "Inverness C",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.802,
+     "p": 0.8019,
      "odds": null
     },
     {
@@ -965,7 +881,7 @@
      "away": "Reims",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8018,
+     "p": 0.8016,
      "odds": null
     },
     {
@@ -1001,7 +917,7 @@
      "away": "Man City",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7983,
+     "p": 0.7982,
      "odds": null
     },
     {
@@ -1014,18 +930,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.7982,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Bielefeld",
-     "away": "Dresden",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.798,
      "odds": null
     },
     {
@@ -1086,19 +990,7 @@
      "away": "Rangers",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7946,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Cottbus",
-     "away": "Osnabruck",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7944,
+     "p": 0.7947,
      "odds": null
     },
     {
@@ -1110,7 +1002,7 @@
      "away": "Hull",
      "pick": "Bournemouth o empate",
      "key": "1X",
-     "p": 0.7942,
+     "p": 0.7941,
      "odds": 1.078
     },
     {
@@ -1146,7 +1038,7 @@
      "away": "Porto",
      "pick": "Porto o empate",
      "key": "X2",
-     "p": 0.7898,
+     "p": 0.7897,
      "odds": 1.064
     },
     {
@@ -1257,7 +1149,7 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Gana Detroit",
      "key": "ml:A",
-     "p": 0.7843,
+     "p": 0.7842,
      "odds": 1.315
     },
     {
@@ -1269,7 +1161,7 @@
      "away": "Falkirk",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7838,
+     "p": 0.7839,
      "odds": null
     },
     {
@@ -1293,7 +1185,7 @@
      "away": "Cadiz",
      "pick": "Burgos o empate",
      "key": "1X",
-     "p": 0.7797,
+     "p": 0.7796,
      "odds": 1.165
     },
     {
@@ -1354,20 +1246,8 @@
      "away": "Nancy",
      "pick": "St Etienne o empate",
      "key": "1X",
-     "p": 0.7746,
+     "p": 0.7749,
      "odds": 1.16
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Dijon",
-     "away": "Sochaux",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7743,
-     "odds": null
     },
     {
      "sport": "futbol",
@@ -1380,18 +1260,6 @@
      "key": "o1.5",
      "p": 0.7733,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Serie B",
-     "home": "Pisa",
-     "away": "Sampdoria",
-     "pick": "Pisa o empate",
-     "key": "1X",
-     "p": 0.7719,
-     "odds": 1.206
     },
     {
      "sport": "futbol",
@@ -1444,18 +1312,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Alaves",
-     "away": "Espanol",
-     "pick": "Alaves o empate",
-     "key": "1X",
-     "p": 0.7669,
-     "odds": 1.229
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T14:00:00Z",
      "league": "Premier League",
@@ -1463,7 +1319,7 @@
      "away": "Sunderland",
      "pick": "Newcastle o empate",
      "key": "1X",
-     "p": 0.7661,
+     "p": 0.766,
      "odds": 1.197
     },
     {
@@ -1499,7 +1355,7 @@
      "away": "Braunschweig",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7653,
+     "p": 0.7654,
      "odds": null
     },
     {
@@ -1511,20 +1367,8 @@
      "away": "Sassuolo",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.765,
+     "p": 0.7651,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Escocia 2",
-     "home": "Livingston",
-     "away": "Raith Rvs",
-     "pick": "Livingston o empate",
-     "key": "1X",
-     "p": 0.7641,
-     "odds": 1.195
     },
     {
      "sport": "futbol",
@@ -1571,19 +1415,7 @@
      "away": "Lorient",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7608,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Clermont",
-     "away": "Metz",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7608,
+     "p": 0.7609,
      "odds": null
     },
     {
@@ -1597,18 +1429,6 @@
      "key": "o1.5",
      "p": 0.7603,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Annecy",
-     "away": "Laval",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7591,
-     "odds": 1.263
     },
     {
      "sport": "futbol",
@@ -1643,7 +1463,7 @@
      "away": "Red Star",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7566,
+     "p": 0.7562,
      "odds": null
     },
     {
@@ -1655,7 +1475,7 @@
      "away": "Goztep",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7556,
+     "p": 0.7557,
      "odds": null
     },
     {
@@ -1680,20 +1500,8 @@
      "away": "Arouca",
      "pick": "Sp Braga o empate",
      "key": "1X",
-     "p": 0.7542,
+     "p": 0.7541,
      "odds": 1.11
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Serie A",
-     "home": "Bologna",
-     "away": "Roma",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7529,
-     "odds": 1.264
     },
     {
      "sport": "champions",
@@ -1719,18 +1527,6 @@
      "key": "o1.5",
      "p": 0.7513,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Grenoble",
-     "away": "Guingamp",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7506,
-     "odds": 1.265
     },
     {
      "sport": "futbol",
@@ -1861,7 +1657,7 @@
      "away": "Lyon",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7363,
+     "p": 0.7364,
      "odds": null
     },
     {
@@ -1873,7 +1669,7 @@
      "away": "Gaziantep",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7334,
+     "p": 0.7335,
      "odds": 1.248
     },
     {
@@ -1885,7 +1681,7 @@
      "away": "Mallorca",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.733,
+     "p": 0.7331,
      "odds": 1.225
     },
     {
@@ -1897,32 +1693,8 @@
      "away": "Kifisia",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7315,
+     "p": 0.7316,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Montpellier",
-     "away": "Nantes",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7312,
-     "odds": 1.28
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Boulogne",
-     "away": "Pau FC",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7303,
-     "odds": 1.302
     },
     {
      "sport": "futbol",
@@ -1933,7 +1705,7 @@
      "away": "Brighton",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7301,
+     "p": 0.73,
      "odds": null
     },
     {
@@ -1947,8 +1719,8 @@
      "note": "QB: Kedon Slovis vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7296,
-     "odds": 1.472
+     "p": 0.7295,
+     "odds": 1.538
     },
     {
      "sport": "futbol",
@@ -1995,7 +1767,7 @@
      "away": "Kocaelispor",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.7259,
+     "p": 0.7257,
      "odds": 1.54
     },
     {
@@ -2007,7 +1779,7 @@
      "away": "Valencia",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.7257,
+     "p": 0.7256,
      "odds": 1.44
     },
     {
@@ -2045,8 +1817,8 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.7196,
-     "odds": 1.317
+     "p": 0.7194,
+     "odds": 1.304
     },
     {
      "sport": "nfl",
@@ -2060,7 +1832,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7163,
-     "odds": 1.329
+     "odds": 1.336
     },
     {
      "sport": "nfl",
@@ -2073,8 +1845,8 @@
      "note": "QB: Tommy DeVito vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7149,
-     "odds": 1.192
+     "p": 0.7148,
+     "odds": 1.187
     },
     {
      "sport": "futbol",
@@ -2109,8 +1881,22 @@
      "away": "Carrarese",
      "pick": "Cesena o empate",
      "key": "1X",
-     "p": 0.7088,
+     "p": 0.7087,
      "odds": 1.318
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_JAX_CHI",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 43.5 puntos",
+     "key": "ou:o:43.5",
+     "p": 0.7074,
+     "odds": 1.893
     },
     {
      "sport": "futbol",
@@ -2145,7 +1931,7 @@
      "away": "Eibar",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.696,
+     "p": 0.6959,
      "odds": 1.62
     },
     {
@@ -2171,8 +1957,8 @@
      "note": "QB: Shedeur Sanders vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.6882,
-     "odds": 1.277
+     "p": 0.6881,
+     "odds": 1.293
     },
     {
      "sport": "nfl",
@@ -2185,22 +1971,8 @@
      "note": "QB: Spencer Rattler vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6828,
-     "odds": 1.37
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6822,
-     "odds": 1.952
+     "p": 0.6827,
+     "odds": 1.362
     },
     {
      "sport": "futbol",
@@ -2225,8 +1997,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6753,
-     "odds": 1.309
+     "p": 0.6751,
+     "odds": 1.345
     },
     {
      "sport": "nfl",
@@ -2239,8 +2011,22 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6682,
+     "p": 0.668,
      "odds": 1.495
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_HOU_PIT",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-07T01:20:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Houston",
+     "note": "QB: Mason Rudolph vs C.J. Stroud",
+     "pick": "Más de 36.5 puntos",
+     "key": "ou:o:36.5",
+     "p": 0.6421,
+     "odds": 1.847
     },
     {
      "sport": "nfl",
@@ -2253,22 +2039,8 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6289,
+     "p": 0.6288,
      "odds": 1.341
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_HOU_PIT",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-07T01:20:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Houston",
-     "note": "QB: Mason Rudolph vs C.J. Stroud",
-     "pick": "Más de 37.5 puntos",
-     "key": "ou:o:37.5",
-     "p": 0.6148,
-     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -2281,8 +2053,8 @@
      "note": "QB: Tommy DeVito vs Kirk Cousins",
      "pick": "New England +6",
      "key": "sp:H:6",
-     "p": 0.6055,
-     "odds": 1.909
+     "p": 0.6057,
+     "odds": 1.917
     }
    ],
    "mid": [
@@ -2324,15 +2096,15 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Annecy",
-     "away": "Laval",
-     "pick": "Annecy o empate",
-     "key": "1X",
-     "p": 0.7492,
-     "odds": 1.325
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T20:30:00Z",
+     "league": "Portugal",
+     "home": "Famalicao",
+     "away": "Academico Viseu",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7488,
+     "odds": 1.299
     },
     {
      "sport": "futbol",
@@ -2345,18 +2117,6 @@
      "key": "12",
      "p": 0.7488,
      "odds": 1.242
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T20:30:00Z",
-     "league": "Portugal",
-     "home": "Famalicao",
-     "away": "Academico Viseu",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7488,
-     "odds": 1.299
     },
     {
      "sport": "futbol",
@@ -2396,18 +2156,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Bielefeld",
-     "away": "Dresden",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7473,
-     "odds": 1.228
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T15:00:00Z",
      "league": "Premier League",
@@ -2415,7 +2163,7 @@
      "away": "Hull",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7468,
+     "p": 0.7467,
      "odds": 1.16
     },
     {
@@ -2476,7 +2224,7 @@
      "away": "Celta",
      "pick": "Gana Barcelona",
      "key": "1",
-     "p": 0.7461,
+     "p": 0.746,
      "odds": 1.15
     },
     {
@@ -2541,18 +2289,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Grenoble",
-     "away": "Guingamp",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7441,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T12:00:00Z",
      "league": "Championship",
@@ -2602,18 +2338,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:15:00Z",
-     "league": "Portugal",
-     "home": "Sp Lisbon",
-     "away": "Maritimo",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.7423,
-     "odds": 1.45
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T14:00:00Z",
      "league": "Serie B",
@@ -2623,18 +2347,6 @@
      "key": "12",
      "p": 0.7422,
      "odds": 1.238
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Cottbus",
-     "away": "Osnabruck",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7418,
-     "odds": 1.245
     },
     {
      "sport": "futbol",
@@ -2705,7 +2417,7 @@
      "away": "Dortmund",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7393,
+     "p": 0.7394,
      "odds": null
     },
     {
@@ -2820,18 +2532,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Serie B",
-     "home": "Pisa",
-     "away": "Sampdoria",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7363,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T14:00:00Z",
      "league": "Ligue 1",
@@ -2839,7 +2539,7 @@
      "away": "Lyon",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7363,
+     "p": 0.7364,
      "odds": null
     },
     {
@@ -2863,7 +2563,7 @@
      "away": "Sunderland",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7357,
+     "p": 0.7356,
      "odds": null
     },
     {
@@ -2875,7 +2575,7 @@
      "away": "Magdeburg",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.7354,
+     "p": 0.7353,
      "odds": 1.4
     },
     {
@@ -2899,7 +2599,7 @@
      "away": "Gaziantep",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7334,
+     "p": 0.7335,
      "odds": 1.248
     },
     {
@@ -2911,7 +2611,7 @@
      "away": "Mallorca",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.733,
+     "p": 0.7331,
      "odds": 1.225
     },
     {
@@ -2936,7 +2636,7 @@
      "away": "FC Koln",
      "pick": "Augsburg o empate",
      "key": "1X",
-     "p": 0.7327,
+     "p": 0.7326,
      "odds": 1.322
     },
     {
@@ -2948,7 +2648,7 @@
      "away": "Kifisia",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7315,
+     "p": 0.7316,
      "odds": null
     },
     {
@@ -2960,20 +2660,8 @@
      "away": "Volos NFC",
      "pick": "Gana PAOK",
      "key": "1",
-     "p": 0.7313,
-     "odds": 1.18
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Montpellier",
-     "away": "Nantes",
-     "pick": "No hay empate",
-     "key": "12",
      "p": 0.7312,
-     "odds": 1.28
+     "odds": 1.18
     },
     {
      "sport": "futbol",
@@ -3001,18 +2689,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Boulogne",
-     "away": "Pau FC",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7303,
-     "odds": 1.302
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T17:30:00Z",
      "league": "Premier League",
@@ -3020,20 +2696,8 @@
      "away": "Brighton",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7301,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-05",
-     "kickoff": "2026-12-05T15:30:00Z",
-     "league": "Eredivisie",
-     "home": "Willem II",
-     "away": "Feyenoord",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
      "p": 0.73,
-     "odds": 1.3
+     "odds": null
     },
     {
      "sport": "futbol",
@@ -3044,8 +2708,20 @@
      "away": "Hamburg",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7299,
+     "p": 0.73,
      "odds": 1.296
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T15:30:00Z",
+     "league": "Eredivisie",
+     "home": "Willem II",
+     "away": "Feyenoord",
+     "pick": "Más de 2.5 goles",
+     "key": "o2.5",
+     "p": 0.7299,
+     "odds": 1.3
     },
     {
      "sport": "futbol",
@@ -3068,7 +2744,7 @@
      "away": "St Johnstone",
      "pick": "Gana Celtic",
      "key": "1",
-     "p": 0.7296,
+     "p": 0.7295,
      "odds": 1.18
     },
     {
@@ -3082,8 +2758,8 @@
      "note": "QB: Kedon Slovis vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7296,
-     "odds": 1.472
+     "p": 0.7295,
+     "odds": 1.538
     },
     {
      "sport": "futbol",
@@ -3123,18 +2799,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Alaves",
-     "away": "Espanol",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7283,
-     "odds": 1.3
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T11:30:00Z",
      "league": "Serie A",
@@ -3166,20 +2830,8 @@
      "away": "Kocaelispor",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.7259,
-     "odds": 1.54
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T17:30:00Z",
-     "league": "LaLiga",
-     "home": "Getafe",
-     "away": "Valencia",
-     "pick": "Menos de 2.5 goles",
-     "key": "u2.5",
      "p": 0.7257,
-     "odds": 1.44
+     "odds": 1.54
     },
     {
      "sport": "futbol",
@@ -3192,6 +2844,18 @@
      "key": "X2",
      "p": 0.7256,
      "odds": 1.327
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T17:30:00Z",
+     "league": "LaLiga",
+     "home": "Getafe",
+     "away": "Valencia",
+     "pick": "Menos de 2.5 goles",
+     "key": "u2.5",
+     "p": 0.7256,
+     "odds": 1.44
     },
     {
      "sport": "futbol",
@@ -3288,8 +2952,8 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.7196,
-     "odds": 1.317
+     "p": 0.7194,
+     "odds": 1.304
     },
     {
      "sport": "champions",
@@ -3329,7 +2993,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7163,
-     "odds": 1.329
+     "odds": 1.336
     },
     {
      "sport": "futbol",
@@ -3344,18 +3008,6 @@
      "odds": 1.206
     },
     {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Serie A",
-     "home": "Bologna",
-     "away": "Roma",
-     "pick": "Roma o empate",
-     "key": "X2",
-     "p": 0.7155,
-     "odds": 1.188
-    },
-    {
      "sport": "nfl",
      "id": "2026_13_BUF_NE",
      "date": "2026-12-06",
@@ -3366,8 +3018,8 @@
      "note": "QB: Tommy DeVito vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7149,
-     "odds": 1.192
+     "p": 0.7148,
+     "odds": 1.187
     },
     {
      "sport": "champions",
@@ -3453,7 +3105,7 @@
      "away": "Carrarese",
      "pick": "Cesena o empate",
      "key": "1X",
-     "p": 0.7088,
+     "p": 0.7087,
      "odds": 1.318
     },
     {
@@ -3477,8 +3129,22 @@
      "away": "M'gladbach",
      "pick": "Gana Leverkusen",
      "key": "1",
-     "p": 0.7075,
+     "p": 0.7074,
      "odds": 1.29
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_JAX_CHI",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 43.5 puntos",
+     "key": "ou:o:43.5",
+     "p": 0.7074,
+     "odds": 1.893
     },
     {
      "sport": "futbol",
@@ -3489,7 +3155,7 @@
      "away": "Boston Utd",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.7063,
+     "p": 0.7062,
      "odds": 1.42
     },
     {
@@ -3550,7 +3216,7 @@
      "away": "Arsenal",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7027,
+     "p": 0.7026,
      "odds": 1.288
     },
     {
@@ -3634,7 +3300,7 @@
      "away": "Eibar",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.696,
+     "p": 0.6959,
      "odds": 1.62
     },
     {
@@ -3711,30 +3377,6 @@
      "odds": null
     },
     {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Eredivisie",
-     "home": "Telstar",
-     "away": "Groningen",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.6886,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Escocia 2",
-     "home": "Livingston",
-     "away": "Raith Rvs",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.6885,
-     "odds": null
-    },
-    {
      "sport": "nfl",
      "id": "2026_13_CIN_CLE",
      "date": "2026-12-06",
@@ -3745,20 +3387,8 @@
      "note": "QB: Shedeur Sanders vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.6882,
-     "odds": 1.277
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:00:00Z",
-     "league": "Turquía",
-     "home": "Galatasaray",
-     "away": "Rizespor",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.687,
-     "odds": 1.38
+     "p": 0.6881,
+     "odds": 1.293
     },
     {
      "sport": "futbol",
@@ -3769,7 +3399,7 @@
      "away": "Angers",
      "pick": "Gana Monaco",
      "key": "1",
-     "p": 0.6863,
+     "p": 0.6862,
      "odds": 1.25
     },
     {
@@ -3808,22 +3438,8 @@
      "note": "QB: Spencer Rattler vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6828,
-     "odds": 1.37
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6822,
-     "odds": 1.952
+     "p": 0.6827,
+     "odds": 1.362
     },
     {
      "sport": "futbol",
@@ -3858,8 +3474,20 @@
      "away": "Benfica",
      "pick": "Gana Benfica",
      "key": "2",
-     "p": 0.6794,
+     "p": 0.6793,
      "odds": 1.14
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T12:30:00Z",
+     "league": "Championship",
+     "home": "Bolton",
+     "away": "Blackburn",
+     "pick": "Bolton o empate",
+     "key": "1X",
+     "p": 0.6788,
+     "odds": 1.401
     },
     {
      "sport": "futbol",
@@ -3876,25 +3504,13 @@
     {
      "sport": "futbol",
      "date": "2026-12-05",
-     "kickoff": "2026-12-05T12:30:00Z",
-     "league": "Championship",
-     "home": "Bolton",
-     "away": "Blackburn",
-     "pick": "Bolton o empate",
-     "key": "1X",
-     "p": 0.6788,
-     "odds": 1.401
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-05",
      "kickoff": "2026-12-05T15:00:00Z",
      "league": "National League",
      "home": "Tamworth",
      "away": "Altrincham",
      "pick": "Tamworth o empate",
      "key": "1X",
-     "p": 0.678,
+     "p": 0.6779,
      "odds": 1.405
     },
     {
@@ -3906,7 +3522,7 @@
      "away": "Le Havre",
      "pick": "Gana Lens",
      "key": "1",
-     "p": 0.6772,
+     "p": 0.6771,
      "odds": 1.31
     },
     {
@@ -3930,7 +3546,7 @@
      "away": "Fenerbahce",
      "pick": "Ambos anotan",
      "key": "btts",
-     "p": 0.6756,
+     "p": 0.6755,
      "odds": null
     },
     {
@@ -3944,20 +3560,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6753,
-     "odds": 1.309
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Clermont",
-     "away": "Metz",
-     "pick": "Metz o empate",
-     "key": "X2",
-     "p": 0.6722,
-     "odds": 1.314
+     "p": 0.6751,
+     "odds": 1.345
     },
     {
      "sport": "futbol",
@@ -3982,7 +3586,7 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6682,
+     "p": 0.668,
      "odds": 1.495
     },
     {
@@ -4006,7 +3610,7 @@
      "away": "Coventry",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.666,
+     "p": 0.6659,
      "odds": 1.45
     },
     {
@@ -4043,7 +3647,7 @@
      "away": "Sociedad",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.6611,
+     "p": 0.661,
      "odds": 1.38
     },
     {
@@ -4067,7 +3671,7 @@
      "away": "Nice",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.66,
+     "p": 0.6599,
      "odds": 1.49
     },
     {
@@ -4079,7 +3683,7 @@
      "away": "Liverpool",
      "pick": "Ambos anotan",
      "key": "btts",
-     "p": 0.6564,
+     "p": 0.6563,
      "odds": null
     },
     {
@@ -4091,7 +3695,7 @@
      "away": "Red Star",
      "pick": "Dunkerque o empate",
      "key": "1X",
-     "p": 0.6554,
+     "p": 0.656,
      "odds": 1.489
     },
     {
@@ -4103,20 +3707,8 @@
      "away": "Samsunspor",
      "pick": "Gana Besiktas",
      "key": "1",
-     "p": 0.6546,
+     "p": 0.6545,
      "odds": 1.22
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "Championship",
-     "home": "Sheffield United",
-     "away": "West Ham",
-     "pick": "West Ham o empate",
-     "key": "X2",
-     "p": 0.6473,
-     "odds": 1.378
     },
     {
      "sport": "futbol",
@@ -4131,6 +3723,20 @@
      "odds": 1.4
     },
     {
+     "sport": "nfl",
+     "id": "2026_13_HOU_PIT",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-07T01:20:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Houston",
+     "note": "QB: Mason Rudolph vs C.J. Stroud",
+     "pick": "Más de 36.5 puntos",
+     "key": "ou:o:36.5",
+     "p": 0.6421,
+     "odds": 1.847
+    },
+    {
      "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T13:00:00Z",
@@ -4139,7 +3745,7 @@
      "away": "Alanyaspor",
      "pick": "Gana Amedspor",
      "key": "1",
-     "p": 0.6419,
+     "p": 0.6418,
      "odds": 1.5
     },
     {
@@ -4167,18 +3773,6 @@
      "odds": 1.599
     },
     {
-     "sport": "futbol",
-     "date": "2026-12-05",
-     "kickoff": "2026-12-05T15:00:00Z",
-     "league": "Championship",
-     "home": "Cardiff",
-     "away": "Lincoln",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.6366,
-     "odds": 1.47
-    },
-    {
      "sport": "nfl",
      "id": "2026_13_MIA_DEN",
      "date": "2026-12-06",
@@ -4189,20 +3783,20 @@
      "note": "QB: Bo Nix vs Kyle McCord",
      "pick": "Miami +16.5",
      "key": "sp:A:16.5",
-     "p": 0.6366,
+     "p": 0.6367,
      "odds": 2.02
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "National League",
-     "home": "Wealdstone",
-     "away": "Woking",
-     "pick": "Woking o empate",
-     "key": "X2",
-     "p": 0.6343,
-     "odds": 1.506
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T15:00:00Z",
+     "league": "Championship",
+     "home": "Cardiff",
+     "away": "Lincoln",
+     "pick": "Más de 2.5 goles",
+     "key": "o2.5",
+     "p": 0.6366,
+     "odds": 1.47
     },
     {
      "sport": "champions",
@@ -4228,7 +3822,7 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Menos de 53.5 puntos",
      "key": "ou:u:53.5",
-     "p": 0.6313,
+     "p": 0.6314,
      "odds": 1.943
     },
     {
@@ -4242,7 +3836,7 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6289,
+     "p": 0.6288,
      "odds": 1.341
     },
     {
@@ -4266,7 +3860,7 @@
      "away": "Crystal Palace",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.6234,
+     "p": 0.6232,
      "odds": 1.55
     },
     {
@@ -4278,7 +3872,7 @@
      "away": "Como",
      "pick": "Gana Como",
      "key": "2",
-     "p": 0.6207,
+     "p": 0.6205,
      "odds": 1.39
     },
     {
@@ -4303,22 +3897,8 @@
      "away": "Oxford",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.6159,
+     "p": 0.6158,
      "odds": 1.54
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_HOU_PIT",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-07T01:20:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Houston",
-     "note": "QB: Mason Rudolph vs C.J. Stroud",
-     "pick": "Más de 37.5 puntos",
-     "key": "ou:o:37.5",
-     "p": 0.6148,
-     "odds": 1.893
     },
     {
      "sport": "futbol",
@@ -4341,7 +3921,7 @@
      "away": "Kilmarnock",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.606,
+     "p": 0.6061,
      "odds": 1.52
     },
     {
@@ -4355,8 +3935,8 @@
      "note": "QB: Tommy DeVito vs Kirk Cousins",
      "pick": "New England +6",
      "key": "sp:H:6",
-     "p": 0.6055,
-     "odds": 1.909
+     "p": 0.6057,
+     "odds": 1.917
     },
     {
      "sport": "futbol",
@@ -4367,7 +3947,7 @@
      "away": "Malaga",
      "pick": "Gana Sevilla",
      "key": "1",
-     "p": 0.6035,
+     "p": 0.6033,
      "odds": 1.42
     },
     {
@@ -4391,7 +3971,7 @@
      "away": "Ipswich",
      "pick": "Gana Leeds",
      "key": "1",
-     "p": 0.595,
+     "p": 0.5948,
      "odds": 1.44
     },
     {
@@ -4405,30 +3985,6 @@
      "key": "o2.5",
      "p": 0.5948,
      "odds": 1.5
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Ligue 1",
-     "home": "Toulouse",
-     "away": "Paris SG",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.5918,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Bundesliga",
-     "home": "Bayern Munich",
-     "away": "Paderborn",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.5831,
-     "odds": null
     },
     {
      "sport": "champions",
@@ -4452,7 +4008,7 @@
      "away": "Rangers",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.5707,
+     "p": 0.5708,
      "odds": 1.57
     },
     {
@@ -4464,7 +4020,7 @@
      "away": "Real Madrid",
      "pick": "Ambos anotan",
      "key": "btts",
-     "p": 0.5683,
+     "p": 0.5684,
      "odds": null
     },
     {
@@ -4512,7 +4068,7 @@
      "away": "Crawley Town",
      "pick": "Gana Walsall",
      "key": "1",
-     "p": 0.5513,
+     "p": 0.5512,
      "odds": 1.55
     }
    ],
@@ -4520,32 +4076,8 @@
   },
   "futbol": {
    "name": "Fútbol",
-   "matches": 164,
+   "matches": 144,
    "top": [
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Bundesliga",
-     "home": "Bayern Munich",
-     "away": "Paderborn",
-     "pick": "Bayern Munich o empate",
-     "key": "1X",
-     "p": 0.9299,
-     "odds": 1.019
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:15:00Z",
-     "league": "Portugal",
-     "home": "Sp Lisbon",
-     "away": "Maritimo",
-     "pick": "Sp Lisbon o empate",
-     "key": "1X",
-     "p": 0.9296,
-     "odds": 0.995
-    },
     {
      "sport": "futbol",
      "date": "2026-12-06",
@@ -4555,7 +4087,7 @@
      "away": "Volos NFC",
      "pick": "PAOK o empate",
      "key": "1X",
-     "p": 0.9232,
+     "p": 0.9231,
      "odds": 0.997
     },
     {
@@ -4567,7 +4099,7 @@
      "away": "Inter",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.9202,
+     "p": 0.9201,
      "odds": null
     },
     {
@@ -4579,7 +4111,7 @@
      "away": "Feyenoord",
      "pick": "Feyenoord o empate",
      "key": "X2",
-     "p": 0.9126,
+     "p": 0.9125,
      "odds": 1.013
     },
     {
@@ -4591,7 +4123,7 @@
      "away": "M'gladbach",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.9094,
+     "p": 0.9093,
      "odds": null
     },
     {
@@ -4627,7 +4159,7 @@
      "away": "Magdeburg",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8995,
+     "p": 0.8994,
      "odds": null
     },
     {
@@ -4651,7 +4183,7 @@
      "away": "La Coruna",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8861,
+     "p": 0.886,
      "odds": null
     },
     {
@@ -4675,7 +4207,7 @@
      "away": "St Johnstone",
      "pick": "Celtic o empate",
      "key": "1X",
-     "p": 0.8816,
+     "p": 0.8815,
      "odds": 1.013
     },
     {
@@ -4735,7 +4267,7 @@
      "away": "Arezzo",
      "pick": "Modena o empate",
      "key": "1X",
-     "p": 0.8753,
+     "p": 0.8752,
      "odds": 1.054
     },
     {
@@ -4747,19 +4279,7 @@
      "away": "Boston Utd",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8752,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Eredivisie",
-     "home": "Telstar",
-     "away": "Groningen",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8735,
+     "p": 0.8751,
      "odds": null
     },
     {
@@ -4788,18 +4308,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:00:00Z",
-     "league": "Turquía",
-     "home": "Galatasaray",
-     "away": "Rizespor",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8693,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T15:00:00Z",
      "league": "Premier League",
@@ -4807,7 +4315,7 @@
      "away": "Coventry",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8638,
+     "p": 0.8637,
      "odds": null
     },
     {
@@ -4819,7 +4327,7 @@
      "away": "Le Havre",
      "pick": "Lens o empate",
      "key": "1X",
-     "p": 0.8606,
+     "p": 0.8605,
      "odds": 1.055
     },
     {
@@ -4831,7 +4339,7 @@
      "away": "Fenerbahce",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8598,
+     "p": 0.8597,
      "odds": null
     },
     {
@@ -4896,18 +4404,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-05",
-     "kickoff": "2026-12-05T15:30:00Z",
-     "league": "Portugal",
-     "home": "Nacional",
-     "away": "Benfica",
-     "pick": "Benfica o empate",
-     "key": "X2",
-     "p": 0.8558,
-     "odds": 0.995
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T19:45:00Z",
      "league": "Ligue 1",
@@ -4917,6 +4413,18 @@
      "key": "o1.5",
      "p": 0.8557,
      "odds": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T15:30:00Z",
+     "league": "Portugal",
+     "home": "Nacional",
+     "away": "Benfica",
+     "pick": "Benfica o empate",
+     "key": "X2",
+     "p": 0.8557,
+     "odds": 0.995
     },
     {
      "sport": "futbol",
@@ -4951,7 +4459,7 @@
      "away": "Liverpool",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8467,
+     "p": 0.8466,
      "odds": null
     },
     {
@@ -4975,7 +4483,7 @@
      "away": "Samsunspor",
      "pick": "Besiktas o empate",
      "key": "1X",
-     "p": 0.8442,
+     "p": 0.8441,
      "odds": 1.014
     },
     {
@@ -5011,7 +4519,7 @@
      "away": "Lincoln",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8409,
+     "p": 0.8408,
      "odds": null
     },
     {
@@ -5023,7 +4531,7 @@
      "away": "Crystal Palace",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8386,
+     "p": 0.8385,
      "odds": null
     },
     {
@@ -5035,20 +4543,8 @@
      "away": "Alanyaspor",
      "pick": "Amedspor o empate",
      "key": "1X",
-     "p": 0.8375,
+     "p": 0.8374,
      "odds": 1.098
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "Championship",
-     "home": "Sheffield United",
-     "away": "West Ham",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8324,
-     "odds": null
     },
     {
      "sport": "futbol",
@@ -5083,7 +4579,7 @@
      "away": "Dortmund",
      "pick": "Dortmund o empate",
      "key": "X2",
-     "p": 0.8302,
+     "p": 0.8301,
      "odds": 1.163
     },
     {
@@ -5095,7 +4591,7 @@
      "away": "Udinese",
      "pick": "Juventus o empate",
      "key": "1X",
-     "p": 0.8252,
+     "p": 0.8251,
      "odds": 1.079
     },
     {
@@ -5107,7 +4603,7 @@
      "away": "Ipswich",
      "pick": "Leeds o empate",
      "key": "1X",
-     "p": 0.8246,
+     "p": 0.8245,
      "odds": 1.098
     },
     {
@@ -5119,7 +4615,7 @@
      "away": "Malaga",
      "pick": "Sevilla o empate",
      "key": "1X",
-     "p": 0.824,
+     "p": 0.8239,
      "odds": 1.08
     },
     {
@@ -5143,20 +4639,8 @@
      "away": "Como",
      "pick": "Como o empate",
      "key": "X2",
-     "p": 0.8209,
+     "p": 0.8208,
      "odds": 1.084
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "National League",
-     "home": "Wealdstone",
-     "away": "Woking",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8202,
-     "odds": null
     },
     {
      "sport": "futbol",
@@ -5167,7 +4651,7 @@
      "away": "Auxerre",
      "pick": "Lille o empate",
      "key": "1X",
-     "p": 0.8185,
+     "p": 0.8184,
      "odds": 1.086
     },
     {
@@ -5220,18 +4704,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Ligue 1",
-     "home": "Toulouse",
-     "away": "Paris SG",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8123,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T17:30:00Z",
      "league": "Escocia",
@@ -5263,7 +4735,7 @@
      "away": "Las Palmas",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.807,
+     "p": 0.8069,
      "odds": null
     },
     {
@@ -5287,7 +4759,7 @@
      "away": "Dundee United",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8039,
+     "p": 0.804,
      "odds": null
     },
     {
@@ -5299,7 +4771,7 @@
      "away": "Inverness C",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.802,
+     "p": 0.8019,
      "odds": null
     },
     {
@@ -5311,7 +4783,7 @@
      "away": "Reims",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.8018,
+     "p": 0.8016,
      "odds": null
     },
     {
@@ -5347,7 +4819,7 @@
      "away": "Man City",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7983,
+     "p": 0.7982,
      "odds": null
     },
     {
@@ -5360,18 +4832,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.7982,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Bielefeld",
-     "away": "Dresden",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.798,
      "odds": null
     },
     {
@@ -5419,19 +4879,7 @@
      "away": "Rangers",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7946,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Cottbus",
-     "away": "Osnabruck",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7944,
+     "p": 0.7947,
      "odds": null
     },
     {
@@ -5443,7 +4891,7 @@
      "away": "Hull",
      "pick": "Bournemouth o empate",
      "key": "1X",
-     "p": 0.7942,
+     "p": 0.7941,
      "odds": 1.078
     },
     {
@@ -5479,7 +4927,7 @@
      "away": "Porto",
      "pick": "Porto o empate",
      "key": "X2",
-     "p": 0.7898,
+     "p": 0.7897,
      "odds": 1.064
     },
     {
@@ -5575,7 +5023,7 @@
      "away": "Falkirk",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7838,
+     "p": 0.7839,
      "odds": null
     },
     {
@@ -5599,7 +5047,7 @@
      "away": "Cadiz",
      "pick": "Burgos o empate",
      "key": "1X",
-     "p": 0.7797,
+     "p": 0.7796,
      "odds": 1.165
     },
     {
@@ -5647,20 +5095,8 @@
      "away": "Nancy",
      "pick": "St Etienne o empate",
      "key": "1X",
-     "p": 0.7746,
+     "p": 0.7749,
      "odds": 1.16
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Dijon",
-     "away": "Sochaux",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7743,
-     "odds": null
     },
     {
      "sport": "futbol",
@@ -5673,18 +5109,6 @@
      "key": "o1.5",
      "p": 0.7733,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Serie B",
-     "home": "Pisa",
-     "away": "Sampdoria",
-     "pick": "Pisa o empate",
-     "key": "1X",
-     "p": 0.7719,
-     "odds": 1.206
     },
     {
      "sport": "futbol",
@@ -5724,18 +5148,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Alaves",
-     "away": "Espanol",
-     "pick": "Alaves o empate",
-     "key": "1X",
-     "p": 0.7669,
-     "odds": 1.229
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T14:00:00Z",
      "league": "Premier League",
@@ -5743,7 +5155,7 @@
      "away": "Sunderland",
      "pick": "Newcastle o empate",
      "key": "1X",
-     "p": 0.7661,
+     "p": 0.766,
      "odds": 1.197
     },
     {
@@ -5779,7 +5191,7 @@
      "away": "Braunschweig",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7653,
+     "p": 0.7654,
      "odds": null
     },
     {
@@ -5791,20 +5203,8 @@
      "away": "Sassuolo",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.765,
+     "p": 0.7651,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Escocia 2",
-     "home": "Livingston",
-     "away": "Raith Rvs",
-     "pick": "Livingston o empate",
-     "key": "1X",
-     "p": 0.7641,
-     "odds": 1.195
     },
     {
      "sport": "futbol",
@@ -5851,19 +5251,7 @@
      "away": "Lorient",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7608,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Clermont",
-     "away": "Metz",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7608,
+     "p": 0.7609,
      "odds": null
     },
     {
@@ -5877,18 +5265,6 @@
      "key": "o1.5",
      "p": 0.7603,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Annecy",
-     "away": "Laval",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7591,
-     "odds": 1.263
     },
     {
      "sport": "futbol",
@@ -5923,7 +5299,7 @@
      "away": "Red Star",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7566,
+     "p": 0.7562,
      "odds": null
     },
     {
@@ -5935,7 +5311,7 @@
      "away": "Goztep",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7556,
+     "p": 0.7557,
      "odds": null
     },
     {
@@ -5947,20 +5323,8 @@
      "away": "Arouca",
      "pick": "Sp Braga o empate",
      "key": "1X",
-     "p": 0.7542,
+     "p": 0.7541,
      "odds": 1.11
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Serie A",
-     "home": "Bologna",
-     "away": "Roma",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7529,
-     "odds": 1.264
     },
     {
      "sport": "futbol",
@@ -5973,18 +5337,6 @@
      "key": "o1.5",
      "p": 0.7513,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Grenoble",
-     "away": "Guingamp",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7506,
-     "odds": 1.265
     },
     {
      "sport": "futbol",
@@ -6115,7 +5467,7 @@
      "away": "Lyon",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7363,
+     "p": 0.7364,
      "odds": null
     },
     {
@@ -6127,7 +5479,7 @@
      "away": "Gaziantep",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7334,
+     "p": 0.7335,
      "odds": 1.248
     },
     {
@@ -6139,7 +5491,7 @@
      "away": "Mallorca",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.733,
+     "p": 0.7331,
      "odds": 1.225
     },
     {
@@ -6151,32 +5503,8 @@
      "away": "Kifisia",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7315,
+     "p": 0.7316,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Montpellier",
-     "away": "Nantes",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7312,
-     "odds": 1.28
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Boulogne",
-     "away": "Pau FC",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7303,
-     "odds": 1.302
     },
     {
      "sport": "futbol",
@@ -6187,7 +5515,7 @@
      "away": "Brighton",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7301,
+     "p": 0.73,
      "odds": null
     },
     {
@@ -6235,7 +5563,7 @@
      "away": "Kocaelispor",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.7259,
+     "p": 0.7257,
      "odds": 1.54
     },
     {
@@ -6247,7 +5575,7 @@
      "away": "Valencia",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.7257,
+     "p": 0.7256,
      "odds": 1.44
     },
     {
@@ -6307,7 +5635,7 @@
      "away": "Carrarese",
      "pick": "Cesena o empate",
      "key": "1X",
-     "p": 0.7088,
+     "p": 0.7087,
      "odds": 1.318
     },
     {
@@ -6343,7 +5671,7 @@
      "away": "Eibar",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.696,
+     "p": 0.6959,
      "odds": 1.62
     },
     {
@@ -6410,15 +5738,15 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Annecy",
-     "away": "Laval",
-     "pick": "Annecy o empate",
-     "key": "1X",
-     "p": 0.7492,
-     "odds": 1.325
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T20:30:00Z",
+     "league": "Portugal",
+     "home": "Famalicao",
+     "away": "Academico Viseu",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7488,
+     "odds": 1.299
     },
     {
      "sport": "futbol",
@@ -6431,18 +5759,6 @@
      "key": "12",
      "p": 0.7488,
      "odds": 1.242
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T20:30:00Z",
-     "league": "Portugal",
-     "home": "Famalicao",
-     "away": "Academico Viseu",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7488,
-     "odds": 1.299
     },
     {
      "sport": "futbol",
@@ -6482,18 +5798,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Bielefeld",
-     "away": "Dresden",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7473,
-     "odds": 1.228
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T15:00:00Z",
      "league": "Premier League",
@@ -6501,7 +5805,7 @@
      "away": "Hull",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7468,
+     "p": 0.7467,
      "odds": 1.16
     },
     {
@@ -6549,7 +5853,7 @@
      "away": "Celta",
      "pick": "Gana Barcelona",
      "key": "1",
-     "p": 0.7461,
+     "p": 0.746,
      "odds": 1.15
     },
     {
@@ -6614,18 +5918,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Grenoble",
-     "away": "Guingamp",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7441,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T12:00:00Z",
      "league": "Championship",
@@ -6662,18 +5954,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:15:00Z",
-     "league": "Portugal",
-     "home": "Sp Lisbon",
-     "away": "Maritimo",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.7423,
-     "odds": 1.45
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T14:00:00Z",
      "league": "Serie B",
@@ -6683,18 +5963,6 @@
      "key": "12",
      "p": 0.7422,
      "odds": 1.238
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:30:00Z",
-     "league": "Bundesliga 2",
-     "home": "Cottbus",
-     "away": "Osnabruck",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7418,
-     "odds": 1.245
     },
     {
      "sport": "futbol",
@@ -6765,7 +6033,7 @@
      "away": "Dortmund",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7393,
+     "p": 0.7394,
      "odds": null
     },
     {
@@ -6854,18 +6122,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Serie B",
-     "home": "Pisa",
-     "away": "Sampdoria",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7363,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T14:00:00Z",
      "league": "Ligue 1",
@@ -6873,7 +6129,7 @@
      "away": "Lyon",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7363,
+     "p": 0.7364,
      "odds": null
     },
     {
@@ -6897,7 +6153,7 @@
      "away": "Sunderland",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7357,
+     "p": 0.7356,
      "odds": null
     },
     {
@@ -6909,7 +6165,7 @@
      "away": "Magdeburg",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.7354,
+     "p": 0.7353,
      "odds": 1.4
     },
     {
@@ -6933,7 +6189,7 @@
      "away": "Gaziantep",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7334,
+     "p": 0.7335,
      "odds": 1.248
     },
     {
@@ -6945,7 +6201,7 @@
      "away": "Mallorca",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.733,
+     "p": 0.7331,
      "odds": 1.225
     },
     {
@@ -6957,7 +6213,7 @@
      "away": "FC Koln",
      "pick": "Augsburg o empate",
      "key": "1X",
-     "p": 0.7327,
+     "p": 0.7326,
      "odds": 1.322
     },
     {
@@ -6969,7 +6225,7 @@
      "away": "Kifisia",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7315,
+     "p": 0.7316,
      "odds": null
     },
     {
@@ -6981,20 +6237,8 @@
      "away": "Volos NFC",
      "pick": "Gana PAOK",
      "key": "1",
-     "p": 0.7313,
-     "odds": 1.18
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Montpellier",
-     "away": "Nantes",
-     "pick": "No hay empate",
-     "key": "12",
      "p": 0.7312,
-     "odds": 1.28
+     "odds": 1.18
     },
     {
      "sport": "futbol",
@@ -7022,18 +6266,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Boulogne",
-     "away": "Pau FC",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7303,
-     "odds": 1.302
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T17:30:00Z",
      "league": "Premier League",
@@ -7041,20 +6273,8 @@
      "away": "Brighton",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7301,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-05",
-     "kickoff": "2026-12-05T15:30:00Z",
-     "league": "Eredivisie",
-     "home": "Willem II",
-     "away": "Feyenoord",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
      "p": 0.73,
-     "odds": 1.3
+     "odds": null
     },
     {
      "sport": "futbol",
@@ -7065,8 +6285,20 @@
      "away": "Hamburg",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7299,
+     "p": 0.73,
      "odds": 1.296
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T15:30:00Z",
+     "league": "Eredivisie",
+     "home": "Willem II",
+     "away": "Feyenoord",
+     "pick": "Más de 2.5 goles",
+     "key": "o2.5",
+     "p": 0.7299,
+     "odds": 1.3
     },
     {
      "sport": "futbol",
@@ -7089,7 +6321,7 @@
      "away": "St Johnstone",
      "pick": "Gana Celtic",
      "key": "1",
-     "p": 0.7296,
+     "p": 0.7295,
      "odds": 1.18
     },
     {
@@ -7130,18 +6362,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Alaves",
-     "away": "Espanol",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7283,
-     "odds": 1.3
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-06",
      "kickoff": "2026-12-06T11:30:00Z",
      "league": "Serie A",
@@ -7173,20 +6393,8 @@
      "away": "Kocaelispor",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.7259,
-     "odds": 1.54
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T17:30:00Z",
-     "league": "LaLiga",
-     "home": "Getafe",
-     "away": "Valencia",
-     "pick": "Menos de 2.5 goles",
-     "key": "u2.5",
      "p": 0.7257,
-     "odds": 1.44
+     "odds": 1.54
     },
     {
      "sport": "futbol",
@@ -7199,6 +6407,18 @@
      "key": "X2",
      "p": 0.7256,
      "odds": 1.327
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T17:30:00Z",
+     "league": "LaLiga",
+     "home": "Getafe",
+     "away": "Valencia",
+     "pick": "Menos de 2.5 goles",
+     "key": "u2.5",
+     "p": 0.7256,
+     "odds": 1.44
     },
     {
      "sport": "futbol",
@@ -7298,18 +6518,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Serie A",
-     "home": "Bologna",
-     "away": "Roma",
-     "pick": "Roma o empate",
-     "key": "X2",
-     "p": 0.7155,
-     "odds": 1.188
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T20:00:00Z",
      "league": "LaLiga 2",
@@ -7353,7 +6561,7 @@
      "away": "Carrarese",
      "pick": "Cesena o empate",
      "key": "1X",
-     "p": 0.7088,
+     "p": 0.7087,
      "odds": 1.318
     },
     {
@@ -7377,7 +6585,7 @@
      "away": "M'gladbach",
      "pick": "Gana Leverkusen",
      "key": "1",
-     "p": 0.7075,
+     "p": 0.7074,
      "odds": 1.29
     },
     {
@@ -7389,7 +6597,7 @@
      "away": "Boston Utd",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.7063,
+     "p": 0.7062,
      "odds": 1.42
     },
     {
@@ -7437,7 +6645,7 @@
      "away": "Arsenal",
      "pick": "No hay empate",
      "key": "12",
-     "p": 0.7027,
+     "p": 0.7026,
      "odds": 1.288
     },
     {
@@ -7521,7 +6729,7 @@
      "away": "Eibar",
      "pick": "Menos de 2.5 goles",
      "key": "u2.5",
-     "p": 0.696,
+     "p": 0.6959,
      "odds": 1.62
     },
     {
@@ -7586,42 +6794,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Eredivisie",
-     "home": "Telstar",
-     "away": "Groningen",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.6886,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Escocia 2",
-     "home": "Livingston",
-     "away": "Raith Rvs",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.6885,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T17:00:00Z",
-     "league": "Turquía",
-     "home": "Galatasaray",
-     "away": "Rizespor",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.687,
-     "odds": 1.38
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-05",
      "kickoff": "2026-12-05T19:45:00Z",
      "league": "Ligue 1",
@@ -7629,7 +6801,7 @@
      "away": "Angers",
      "pick": "Gana Monaco",
      "key": "1",
-     "p": 0.6863,
+     "p": 0.6862,
      "odds": 1.25
     },
     {
@@ -7677,8 +6849,20 @@
      "away": "Benfica",
      "pick": "Gana Benfica",
      "key": "2",
-     "p": 0.6794,
+     "p": 0.6793,
      "odds": 1.14
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T12:30:00Z",
+     "league": "Championship",
+     "home": "Bolton",
+     "away": "Blackburn",
+     "pick": "Bolton o empate",
+     "key": "1X",
+     "p": 0.6788,
+     "odds": 1.401
     },
     {
      "sport": "futbol",
@@ -7695,25 +6879,13 @@
     {
      "sport": "futbol",
      "date": "2026-12-05",
-     "kickoff": "2026-12-05T12:30:00Z",
-     "league": "Championship",
-     "home": "Bolton",
-     "away": "Blackburn",
-     "pick": "Bolton o empate",
-     "key": "1X",
-     "p": 0.6788,
-     "odds": 1.401
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-05",
      "kickoff": "2026-12-05T15:00:00Z",
      "league": "National League",
      "home": "Tamworth",
      "away": "Altrincham",
      "pick": "Tamworth o empate",
      "key": "1X",
-     "p": 0.678,
+     "p": 0.6779,
      "odds": 1.405
     },
     {
@@ -7725,7 +6897,7 @@
      "away": "Le Havre",
      "pick": "Gana Lens",
      "key": "1",
-     "p": 0.6772,
+     "p": 0.6771,
      "odds": 1.31
     },
     {
@@ -7749,20 +6921,8 @@
      "away": "Fenerbahce",
      "pick": "Ambos anotan",
      "key": "btts",
-     "p": 0.6756,
+     "p": 0.6755,
      "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:00:00Z",
-     "league": "Ligue 2",
-     "home": "Clermont",
-     "away": "Metz",
-     "pick": "Metz o empate",
-     "key": "X2",
-     "p": 0.6722,
-     "odds": 1.314
     },
     {
      "sport": "futbol",
@@ -7797,7 +6957,7 @@
      "away": "Coventry",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.666,
+     "p": 0.6659,
      "odds": 1.45
     },
     {
@@ -7821,7 +6981,7 @@
      "away": "Sociedad",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.6611,
+     "p": 0.661,
      "odds": 1.38
     },
     {
@@ -7845,7 +7005,7 @@
      "away": "Nice",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.66,
+     "p": 0.6599,
      "odds": 1.49
     },
     {
@@ -7857,7 +7017,7 @@
      "away": "Liverpool",
      "pick": "Ambos anotan",
      "key": "btts",
-     "p": 0.6564,
+     "p": 0.6563,
      "odds": null
     },
     {
@@ -7869,7 +7029,7 @@
      "away": "Red Star",
      "pick": "Dunkerque o empate",
      "key": "1X",
-     "p": 0.6554,
+     "p": 0.656,
      "odds": 1.489
     },
     {
@@ -7881,20 +7041,8 @@
      "away": "Samsunspor",
      "pick": "Gana Besiktas",
      "key": "1",
-     "p": 0.6546,
+     "p": 0.6545,
      "odds": 1.22
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T20:00:00Z",
-     "league": "Championship",
-     "home": "Sheffield United",
-     "away": "West Ham",
-     "pick": "West Ham o empate",
-     "key": "X2",
-     "p": 0.6473,
-     "odds": 1.378
     },
     {
      "sport": "futbol",
@@ -7917,7 +7065,7 @@
      "away": "Alanyaspor",
      "pick": "Gana Amedspor",
      "key": "1",
-     "p": 0.6419,
+     "p": 0.6418,
      "odds": 1.5
     },
     {
@@ -7958,18 +7106,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "National League",
-     "home": "Wealdstone",
-     "away": "Woking",
-     "pick": "Woking o empate",
-     "key": "X2",
-     "p": 0.6343,
-     "odds": 1.506
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-07",
      "kickoff": "2026-12-07T17:30:00Z",
      "league": "Serie A",
@@ -7989,7 +7125,7 @@
      "away": "Crystal Palace",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.6234,
+     "p": 0.6232,
      "odds": 1.55
     },
     {
@@ -8001,7 +7137,7 @@
      "away": "Como",
      "pick": "Gana Como",
      "key": "2",
-     "p": 0.6207,
+     "p": 0.6205,
      "odds": 1.39
     },
     {
@@ -8013,7 +7149,7 @@
      "away": "Oxford",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.6159,
+     "p": 0.6158,
      "odds": 1.54
     },
     {
@@ -8037,7 +7173,7 @@
      "away": "Kilmarnock",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.606,
+     "p": 0.6061,
      "odds": 1.52
     },
     {
@@ -8049,7 +7185,7 @@
      "away": "Malaga",
      "pick": "Gana Sevilla",
      "key": "1",
-     "p": 0.6035,
+     "p": 0.6033,
      "odds": 1.42
     },
     {
@@ -8073,7 +7209,7 @@
      "away": "Ipswich",
      "pick": "Gana Leeds",
      "key": "1",
-     "p": 0.595,
+     "p": 0.5948,
      "odds": 1.44
     },
     {
@@ -8090,30 +7226,6 @@
     },
     {
      "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:45:00Z",
-     "league": "Ligue 1",
-     "home": "Toulouse",
-     "away": "Paris SG",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.5918,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-04",
-     "kickoff": "2026-12-04T19:30:00Z",
-     "league": "Bundesliga",
-     "home": "Bayern Munich",
-     "away": "Paderborn",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.5831,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
      "date": "2026-12-07",
      "kickoff": "2026-12-07T20:00:00Z",
      "league": "Escocia",
@@ -8121,7 +7233,7 @@
      "away": "Rangers",
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
-     "p": 0.5707,
+     "p": 0.5708,
      "odds": 1.57
     },
     {
@@ -8133,7 +7245,7 @@
      "away": "Real Madrid",
      "pick": "Ambos anotan",
      "key": "btts",
-     "p": 0.5683,
+     "p": 0.5684,
      "odds": null
     },
     {
@@ -8181,7 +7293,7 @@
      "away": "Crawley Town",
      "pick": "Gana Walsall",
      "key": "1",
-     "p": 0.5513,
+     "p": 0.5512,
      "odds": 1.55
     }
    ],
@@ -8292,7 +7404,7 @@
      "away": "FC Porto",
      "pick": "Liverpool o empate",
      "key": "1X",
-     "p": 0.8665,
+     "p": 0.8664,
      "odds": null
     },
     {
@@ -8667,7 +7779,7 @@
      "pick": "Gana Denver",
      "key": "ml:H",
      "p": 0.8113,
-     "odds": 1.064
+     "odds": 1.065
     },
     {
      "sport": "nfl",
@@ -8680,7 +7792,7 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Gana Detroit",
      "key": "ml:A",
-     "p": 0.7843,
+     "p": 0.7842,
      "odds": 1.315
     },
     {
@@ -8694,8 +7806,8 @@
      "note": "QB: Kedon Slovis vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7296,
-     "odds": 1.472
+     "p": 0.7295,
+     "odds": 1.538
     },
     {
      "sport": "nfl",
@@ -8708,8 +7820,8 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.7196,
-     "odds": 1.317
+     "p": 0.7194,
+     "odds": 1.304
     },
     {
      "sport": "nfl",
@@ -8723,7 +7835,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7163,
-     "odds": 1.329
+     "odds": 1.336
     },
     {
      "sport": "nfl",
@@ -8736,8 +7848,22 @@
      "note": "QB: Tommy DeVito vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7149,
-     "odds": 1.192
+     "p": 0.7148,
+     "odds": 1.187
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_JAX_CHI",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 43.5 puntos",
+     "key": "ou:o:43.5",
+     "p": 0.7074,
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -8750,8 +7876,8 @@
      "note": "QB: Shedeur Sanders vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.6882,
-     "odds": 1.277
+     "p": 0.6881,
+     "odds": 1.293
     },
     {
      "sport": "nfl",
@@ -8764,22 +7890,8 @@
      "note": "QB: Spencer Rattler vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6828,
-     "odds": 1.37
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6822,
-     "odds": 1.952
+     "p": 0.6827,
+     "odds": 1.362
     },
     {
      "sport": "nfl",
@@ -8792,8 +7904,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6753,
-     "odds": 1.309
+     "p": 0.6751,
+     "odds": 1.345
     },
     {
      "sport": "nfl",
@@ -8806,8 +7918,22 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6682,
+     "p": 0.668,
      "odds": 1.495
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_HOU_PIT",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-07T01:20:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Houston",
+     "note": "QB: Mason Rudolph vs C.J. Stroud",
+     "pick": "Más de 36.5 puntos",
+     "key": "ou:o:36.5",
+     "p": 0.6421,
+     "odds": 1.847
     },
     {
      "sport": "nfl",
@@ -8820,22 +7946,8 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6289,
+     "p": 0.6288,
      "odds": 1.341
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_HOU_PIT",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-07T01:20:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Houston",
-     "note": "QB: Mason Rudolph vs C.J. Stroud",
-     "pick": "Más de 37.5 puntos",
-     "key": "ou:o:37.5",
-     "p": 0.6148,
-     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -8848,8 +7960,8 @@
      "note": "QB: Tommy DeVito vs Kirk Cousins",
      "pick": "New England +6",
      "key": "sp:H:6",
-     "p": 0.6055,
-     "odds": 1.909
+     "p": 0.6057,
+     "odds": 1.917
     }
    ],
    "mid": [
@@ -8864,8 +7976,8 @@
      "note": "QB: Kedon Slovis vs Joe Milton III",
      "pick": "Gana Filadelfia",
      "key": "ml:A",
-     "p": 0.7296,
-     "odds": 1.472
+     "p": 0.7295,
+     "odds": 1.538
     },
     {
      "sport": "nfl",
@@ -8878,8 +7990,8 @@
      "note": "QB: Kirk Cousins vs Bryce Young",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.7196,
-     "odds": 1.317
+     "p": 0.7194,
+     "odds": 1.304
     },
     {
      "sport": "nfl",
@@ -8893,7 +8005,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.7163,
-     "odds": 1.329
+     "odds": 1.336
     },
     {
      "sport": "nfl",
@@ -8906,8 +8018,22 @@
      "note": "QB: Tommy DeVito vs Josh Allen",
      "pick": "Gana Buffalo",
      "key": "ml:A",
-     "p": 0.7149,
-     "odds": 1.192
+     "p": 0.7148,
+     "odds": 1.187
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_JAX_CHI",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "league": "NFL",
+     "home": "Chicago",
+     "away": "Jacksonville",
+     "note": "QB: Caleb Williams vs Trevor Lawrence",
+     "pick": "Más de 43.5 puntos",
+     "key": "ou:o:43.5",
+     "p": 0.7074,
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -8920,8 +8046,8 @@
      "note": "QB: Shedeur Sanders vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.6882,
-     "odds": 1.277
+     "p": 0.6881,
+     "odds": 1.293
     },
     {
      "sport": "nfl",
@@ -8934,22 +8060,8 @@
      "note": "QB: Spencer Rattler vs Jordan Love",
      "pick": "Gana Green Bay",
      "key": "ml:A",
-     "p": 0.6828,
-     "odds": 1.37
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_JAX_CHI",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Jacksonville",
-     "note": "QB: Caleb Williams vs Trevor Lawrence",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6822,
-     "odds": 1.952
+     "p": 0.6827,
+     "odds": 1.362
     },
     {
      "sport": "nfl",
@@ -8962,8 +8074,8 @@
      "note": "QB: J.J. McCarthy vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.6753,
-     "odds": 1.309
+     "p": 0.6751,
+     "odds": 1.345
     },
     {
      "sport": "nfl",
@@ -8976,8 +8088,22 @@
      "note": "QB: Cam Ward vs Jayden Daniels",
      "pick": "Gana Washington",
      "key": "ml:A",
-     "p": 0.6682,
+     "p": 0.668,
      "odds": 1.495
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_13_HOU_PIT",
+     "date": "2026-12-06",
+     "kickoff": "2026-12-07T01:20:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Houston",
+     "note": "QB: Mason Rudolph vs C.J. Stroud",
+     "pick": "Más de 36.5 puntos",
+     "key": "ou:o:36.5",
+     "p": 0.6421,
+     "odds": 1.847
     },
     {
      "sport": "nfl",
@@ -8990,7 +8116,7 @@
      "note": "QB: Bo Nix vs Kyle McCord",
      "pick": "Miami +16.5",
      "key": "sp:A:16.5",
-     "p": 0.6366,
+     "p": 0.6367,
      "odds": 2.02
     },
     {
@@ -9004,7 +8130,7 @@
      "note": "QB: Michael Penix Jr. vs Jared Goff",
      "pick": "Menos de 53.5 puntos",
      "key": "ou:u:53.5",
-     "p": 0.6313,
+     "p": 0.6314,
      "odds": 1.943
     },
     {
@@ -9018,22 +8144,8 @@
      "note": "QB: Sam Darnold vs Dak Prescott",
      "pick": "Gana Seattle",
      "key": "ml:H",
-     "p": 0.6289,
+     "p": 0.6288,
      "odds": 1.341
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_13_HOU_PIT",
-     "date": "2026-12-06",
-     "kickoff": "2026-12-07T01:20:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Houston",
-     "note": "QB: Mason Rudolph vs C.J. Stroud",
-     "pick": "Más de 37.5 puntos",
-     "key": "ou:o:37.5",
-     "p": 0.6148,
-     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -9046,8 +8158,8 @@
      "note": "QB: Tommy DeVito vs Kirk Cousins",
      "pick": "New England +6",
      "key": "sp:H:6",
-     "p": 0.6055,
-     "odds": 1.909
+     "p": 0.6057,
+     "odds": 1.917
     }
    ],
    "status": null
@@ -23193,7 +22305,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -23215,7 +22330,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -23265,7 +22383,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   }
  ],
  "record_summary": {
