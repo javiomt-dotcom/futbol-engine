@@ -14621,7 +14621,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14666,6 +14669,474 @@
     "pick": "Más de 1.5 goles",
     "key": "o1.5",
     "p": 0.8915,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T16:15:00Z",
+    "league": "Ligue 1",
+    "home": "Rennes",
+    "away": "Brest",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8433,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T19:45:00Z",
+    "league": "Serie A",
+    "home": "Milan",
+    "away": "Parma",
+    "pick": "Milan o empate",
+    "key": "1X",
+    "p": 0.8422,
+    "odds": 1.021,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T17:00:00Z",
+    "league": "Serie A",
+    "home": "Juventus",
+    "away": "Udinese",
+    "pick": "Juventus o empate",
+    "key": "1X",
+    "p": 0.825,
+    "odds": 1.079,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Sevilla",
+    "away": "Malaga",
+    "pick": "Sevilla o empate",
+    "key": "1X",
+    "p": 0.8238,
+    "odds": 1.08,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Ath Madrid",
+    "away": "Betis",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8167,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T16:15:00Z",
+    "league": "Serie B",
+    "home": "Verona",
+    "away": "Palermo",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8144,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T17:30:00Z",
+    "league": "LaLiga 2",
+    "home": "Cordoba",
+    "away": "Las Palmas",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8069,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T17:30:00Z",
+    "league": "Grecia",
+    "home": "PAOK",
+    "away": "Volos NFC",
+    "pick": "PAOK o empate",
+    "key": "1X",
+    "p": 0.923,
+    "odds": 0.997,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T16:30:00Z",
+    "league": "Bundesliga",
+    "home": "Elversberg",
+    "away": "Stuttgart",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8788,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T19:45:00Z",
+    "league": "Ligue 1",
+    "home": "Marseille",
+    "away": "Nice",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8557,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:00:00Z",
+    "league": "LaLiga 2",
+    "home": "Girona",
+    "away": "Valladolid",
+    "pick": "Girona o empate",
+    "key": "1X",
+    "p": 0.7495,
+    "odds": 1.155,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:30:00Z",
+    "league": "Portugal",
+    "home": "Famalicao",
+    "away": "Academico Viseu",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7488,
+    "odds": 1.299,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T17:30:00Z",
+    "league": "LaLiga 2",
+    "home": "Ceuta",
+    "away": "Albacete",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.746,
+    "odds": 1.252,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_TEN_DET",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Detroit",
+    "away": "Tennessee",
+    "note": "QB: Jared Goff vs Cam Ward",
+    "pick": "Gana Detroit",
+    "key": "ml:H",
+    "p": 0.8482,
+    "odds": 1.122,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_CHI_MIA",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Miami",
+    "away": "Chicago",
+    "note": "QB: Kyle McCord vs Caleb Williams",
+    "pick": "Gana Chicago",
+    "key": "ml:A",
+    "p": 0.8042,
+    "odds": 1.077,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_top",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_TEN_DET",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Detroit",
+    "away": "Tennessee",
+    "note": "QB: Jared Goff vs Cam Ward",
+    "pick": "Gana Detroit",
+    "key": "ml:H",
+    "p": 0.8482,
+    "odds": 1.122,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_13_MIA_DEN",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T21:05:00Z",
+    "league": "NFL",
+    "home": "Denver",
+    "away": "Miami",
+    "note": "QB: Bo Nix vs Kyle McCord",
+    "pick": "Gana Denver",
+    "key": "ml:H",
+    "p": 0.8112,
+    "odds": 1.048,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_14_CHI_MIA",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Miami",
+    "away": "Chicago",
+    "note": "QB: Kyle McCord vs Caleb Williams",
+    "pick": "Gana Chicago",
+    "key": "ml:A",
+    "p": 0.8042,
+    "odds": 1.077,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_13_JAX_CHI",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T18:00:00Z",
+    "league": "NFL",
+    "home": "Chicago",
+    "away": "Jacksonville",
+    "note": "QB: Caleb Williams vs Trevor Lawrence",
+    "pick": "Más de 42.5 puntos",
+    "key": "ou:o:42.5",
+    "p": 0.7317,
+    "odds": 1.901,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_13_PHI_ARI",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "Filadelfia",
+    "note": "QB: Kedon Slovis vs Joe Milton III",
+    "pick": "Gana Filadelfia",
+    "key": "ml:A",
+    "p": 0.7294,
+    "odds": 1.483,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_13_CAR_MIN",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T21:25:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Carolina",
+    "note": "QB: Kirk Cousins vs Bryce Young",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7192,
+    "odds": 1.308,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:00:00Z",
+    "league": "LaLiga 2",
+    "home": "Girona",
+    "away": "Valladolid",
+    "pick": "Girona o empate",
+    "key": "1X",
+    "p": 0.7495,
+    "odds": 1.155,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:30:00Z",
+    "league": "Portugal",
+    "home": "Famalicao",
+    "away": "Academico Viseu",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7488,
+    "odds": 1.299,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915288",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting CP",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7468,
     "odds": null,
     "status": "pendiente",
     "score": null
