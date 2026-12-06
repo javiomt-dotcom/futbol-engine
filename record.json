@@ -14699,7 +14699,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14721,7 +14724,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.021,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14743,7 +14749,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.079,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14765,7 +14774,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.08,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14787,7 +14799,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14809,7 +14824,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14831,7 +14849,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14881,7 +14902,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -14931,7 +14955,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.878,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -14955,7 +14982,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.122,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -14979,7 +15009,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.077,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -15035,7 +15068,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.266,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -15091,7 +15127,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 3.687,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -15138,6 +15177,359 @@
     "key": "o1.5",
     "p": 0.7468,
     "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T19:45:00Z",
+    "league": "Ligue 2",
+    "home": "Rodez",
+    "away": "Reims",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8017,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T20:00:00Z",
+    "league": "Escocia",
+    "home": "Hibernian",
+    "away": "Rangers",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7952,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:00:00Z",
+    "league": "LaLiga 2",
+    "home": "Girona",
+    "away": "Valladolid",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7833,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T15:15:00Z",
+    "league": "LaLiga 2",
+    "home": "Burgos",
+    "away": "Cadiz",
+    "pick": "Burgos o empate",
+    "key": "1X",
+    "p": 0.7796,
+    "odds": 1.165,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T17:30:00Z",
+    "league": "Serie A",
+    "home": "Venezia",
+    "away": "Sassuolo",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7651,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T17:00:00Z",
+    "league": "Turquía",
+    "home": "Kasimpasa",
+    "away": "Goztep",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7557,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:30:00Z",
+    "league": "Portugal",
+    "home": "Famalicao",
+    "away": "Academico Viseu",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7488,
+    "odds": 1.299,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Sevilla",
+    "away": "Malaga",
+    "pick": "Sevilla o empate",
+    "key": "1X",
+    "p": 0.8238,
+    "odds": 1.08,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Ath Madrid",
+    "away": "Betis",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8167,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T17:30:00Z",
+    "league": "LaLiga 2",
+    "home": "Cordoba",
+    "away": "Las Palmas",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8069,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:00:00Z",
+    "league": "LaLiga 2",
+    "home": "Girona",
+    "away": "Valladolid",
+    "pick": "Girona o empate",
+    "key": "1X",
+    "p": 0.7495,
+    "odds": 1.155,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-06T20:30:00Z",
+    "league": "Portugal",
+    "home": "Famalicao",
+    "away": "Academico Viseu",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7488,
+    "odds": 1.299,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-07",
+    "kickoff": "2026-12-07T20:15:00Z",
+    "league": "Portugal",
+    "home": "Alverca",
+    "away": "Moreirense",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7449,
+    "odds": 1.281,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_BUF_GB",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-14T01:20:00Z",
+    "league": "NFL",
+    "home": "Green Bay",
+    "away": "Buffalo",
+    "note": "QB: Jordan Love vs Josh Allen",
+    "pick": "Gana Buffalo",
+    "key": "ml:A",
+    "p": 0.6752,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_NYG_SEA",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T21:25:00Z",
+    "league": "NFL",
+    "home": "Seattle",
+    "away": "NY Giants",
+    "note": "QB: Sam Darnold vs J.J. McCarthy",
+    "pick": "Gana Seattle",
+    "key": "ml:H",
+    "p": 0.6556,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_TB_BAL",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Baltimore",
+    "away": "Tampa Bay",
+    "note": "QB: Jacoby Brissett vs Baker Mayfield",
+    "pick": "Gana Baltimore",
+    "key": "ml:H",
+    "p": 0.6549,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-06",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_13_HOU_PIT",
+    "date": "2026-12-06",
+    "kickoff": "2026-12-07T01:20:00Z",
+    "league": "NFL",
+    "home": "Pittsburgh",
+    "away": "Houston",
+    "note": "QB: Mason Rudolph vs C.J. Stroud",
+    "pick": "Más de 36.5 puntos",
+    "key": "ou:o:36.5",
+    "p": 0.6421,
+    "odds": 1.901,
     "status": "pendiente",
     "score": null
    }
