@@ -16235,5 +16235,482 @@
   "odds": 1.725,
   "value": true,
   "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "National League",
+    "home": "Solihull",
+    "away": "Worthing",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.878,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "Championship",
+    "home": "Swansea",
+    "away": "Bolton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8511,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Championship",
+    "home": "Southampton",
+    "away": "Burnley",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8501,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "National League",
+    "home": "Southend",
+    "away": "Boston Utd",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8395,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "National League",
+    "home": "Harrogate",
+    "away": "Woking",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8373,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T19:45:00Z",
+    "league": "National League",
+    "home": "Scunthorpe",
+    "away": "Fylde",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8315,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Championship",
+    "home": "West Ham",
+    "away": "Middlesbrough",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8286,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "Championship",
+    "home": "West Brom",
+    "away": "Cardiff",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8269,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T19:45:00Z",
+    "league": "National League",
+    "home": "Yeovil",
+    "away": "Wealdstone",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8263,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Championship",
+    "home": "Birmingham",
+    "away": "Watford",
+    "pick": "Birmingham o empate",
+    "key": "1X",
+    "p": 0.8214,
+    "odds": 1.089,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "National League",
+    "home": "Solihull",
+    "away": "Worthing",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.878,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "Championship",
+    "home": "Swansea",
+    "away": "Bolton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8511,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Championship",
+    "home": "Southampton",
+    "away": "Burnley",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8501,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-10",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "league": "League One",
+    "home": "Leicester",
+    "away": "Sheffield Weds",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7455,
+    "odds": 1.202,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "Championship",
+    "home": "Wrexham",
+    "away": "Charlton",
+    "pick": "Wrexham o empate",
+    "key": "1X",
+    "p": 0.7452,
+    "odds": 1.174,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T19:00:00Z",
+    "league": "Serie B",
+    "home": "Catanzaro",
+    "away": "Virtus Entella",
+    "pick": "Catanzaro o empate",
+    "key": "1X",
+    "p": 0.7446,
+    "odds": 1.264,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "parlay_top",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915284",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Bayern Munich",
+    "away": "Slavia Prague",
+    "pick": "Bayern Munich o empate",
+    "key": "1X",
+    "p": 0.9831,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915285",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9518,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915370",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Champions League",
+    "home": "Lens",
+    "away": "Bodo/Glimt",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.91,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "champions",
+  "type": "parlay_mid",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915288",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting CP",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7469,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915365",
+    "date": "2026-12-09",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "league": "Champions League",
+    "home": "VfB Stuttgart",
+    "away": "Lille",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7391,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "champions",
+    "id": "401915371",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "pick": "Gana Manchester United",
+    "key": "1",
+    "p": 0.7369,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-08",
+  "legs": [
+   {
+    "sport": "champions",
+    "id": "401915288",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting CP",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7469,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-10",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "league": "League One",
+    "home": "Leicester",
+    "away": "Sheffield Weds",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7455,
+    "odds": 1.202,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-08",
+    "kickoff": "2026-12-08T19:45:00Z",
+    "league": "Championship",
+    "home": "Wrexham",
+    "away": "Charlton",
+    "pick": "Wrexham o empate",
+    "key": "1X",
+    "p": 0.7452,
+    "odds": 1.174,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
