@@ -1,50 +1,11 @@
 {
- "generated_at": "2026-12-08T19:14:26Z",
+ "generated_at": "2026-12-08T23:07:50Z",
  "legs": 3,
  "sports": {
   "todas": {
    "name": "Recomendaciones",
-   "matches": 71,
+   "matches": 62,
    "top": [
-    {
-     "sport": "champions",
-     "id": "401915284",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Bayern Munich",
-     "away": "Slavia Prague",
-     "pick": "Bayern Munich o empate",
-     "key": "1X",
-     "p": 0.9831,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915285",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Barcelona",
-     "away": "Manchester City",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.9518,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915290",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Viking FK",
-     "away": "Feyenoord Rotterdam",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.9407,
-     "odds": null
-    },
     {
      "sport": "champions",
      "id": "401915370",
@@ -56,19 +17,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.91,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915371",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Manchester United",
-     "away": "RB Leipzig",
-     "pick": "Manchester United o empate",
-     "key": "1X",
-     "p": 0.888,
      "odds": null
     },
     {
@@ -94,19 +42,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.878,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915287",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Napoli",
-     "away": "Club Brugge",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8739,
      "odds": null
     },
     {
@@ -196,20 +131,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.847,
-     "odds": 1.224
-    },
-    {
-     "sport": "champions",
-     "id": "401915372",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Villarreal",
-     "away": "Sabah FK",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8463,
-     "odds": null
+     "odds": 1.231
     },
     {
      "sport": "futbol",
@@ -235,7 +157,7 @@
      "pick": "Gana Chicago",
      "key": "ml:A",
      "p": 0.8387,
-     "odds": 1.04
+     "odds": 1.045
     },
     {
      "sport": "futbol",
@@ -271,19 +193,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.8286,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915289",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AEK Athens",
-     "away": "Galatasaray",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.827,
      "odds": null
     },
     {
@@ -383,19 +292,6 @@
      "odds": null
     },
     {
-     "sport": "champions",
-     "id": "401915286",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Aston Villa",
-     "away": "Paris Saint-Germain",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7968,
-     "odds": null
-    },
-    {
      "sport": "futbol",
      "date": "2026-12-09",
      "kickoff": "2026-12-09T19:00:00Z",
@@ -467,19 +363,6 @@
      "pick": "No hay empate",
      "key": "12",
      "p": 0.7776,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915288",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AS Roma",
-     "away": "Sporting CP",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7676,
      "odds": null
     },
     {
@@ -664,7 +547,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7258,
-     "odds": 1.31
+     "odds": 1.297
     },
     {
      "sport": "futbol",
@@ -750,7 +633,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.386
+     "odds": 1.316
     },
     {
      "sport": "nfl",
@@ -764,7 +647,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6659,
-     "odds": 1.556
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -792,7 +675,7 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6428,
-     "odds": 1.735
+     "odds": 1.73
     },
     {
      "sport": "nfl",
@@ -806,7 +689,7 @@
      "pick": "Indianapolis +3",
      "key": "sp:A:3",
      "p": 0.6338,
-     "odds": 1.893
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -820,7 +703,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6294,
-     "odds": 1.694
+     "odds": 1.699
     },
     {
      "sport": "nfl",
@@ -848,7 +731,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6177,
-     "odds": 1.704
+     "odds": 1.699
     },
     {
      "sport": "nfl",
@@ -862,7 +745,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6121,
-     "odds": 1.442
+     "odds": 1.452
     },
     {
      "sport": "nfl",
@@ -890,7 +773,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5898,
-     "odds": 1.4
+     "odds": 1.392
     },
     {
      "sport": "nfl",
@@ -904,23 +787,10 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.5617,
-     "odds": 1.662
+     "odds": 1.658
     }
    ],
    "mid": [
-    {
-     "sport": "champions",
-     "id": "401915288",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AS Roma",
-     "away": "Sporting CP",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7469,
-     "odds": null
-    },
     {
      "sport": "futbol",
      "date": "2026-12-08",
@@ -968,19 +838,6 @@
      "key": "1X",
      "p": 0.7446,
      "odds": 1.264
-    },
-    {
-     "sport": "champions",
-     "id": "401915290",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Viking FK",
-     "away": "Feyenoord Rotterdam",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.7437,
-     "odds": null
     },
     {
      "sport": "futbol",
@@ -1041,19 +898,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.7391,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915371",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Manchester United",
-     "away": "RB Leipzig",
-     "pick": "Gana Manchester United",
-     "key": "1",
-     "p": 0.7369,
      "odds": null
     },
     {
@@ -1153,20 +997,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7258,
-     "odds": 1.31
-    },
-    {
-     "sport": "champions",
-     "id": "401915372",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Villarreal",
-     "away": "Sabah FK",
-     "pick": "Villarreal o empate",
-     "key": "1X",
-     "p": 0.724,
-     "odds": null
+     "odds": 1.297
     },
     {
      "sport": "futbol",
@@ -1228,32 +1059,6 @@
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
      "p": 0.7141,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915289",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AEK Athens",
-     "away": "Galatasaray",
-     "pick": "AEK Athens o empate",
-     "key": "1X",
-     "p": 0.713,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915285",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Barcelona",
-     "away": "Manchester City",
-     "pick": "Gana Barcelona",
-     "key": "1",
-     "p": 0.7108,
      "odds": null
     },
     {
@@ -1341,19 +1146,6 @@
      "odds": 1.337
     },
     {
-     "sport": "champions",
-     "id": "401915287",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Napoli",
-     "away": "Club Brugge",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.7044,
-     "odds": null
-    },
-    {
      "sport": "futbol",
      "date": "2026-12-08",
      "kickoff": "2026-12-08T20:00:00Z",
@@ -1415,7 +1207,21 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.386
+     "odds": 1.316
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_TEN_DET",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Detroit",
+     "away": "Tennessee",
+     "note": "QB: Jared Goff vs Cam Ward",
+     "pick": "Detroit -7.5",
+     "key": "sp:H:-7.5",
+     "p": 0.6785,
+     "odds": 1.87
     },
     {
      "sport": "futbol",
@@ -1441,7 +1247,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6659,
-     "odds": 1.556
+     "odds": 1.633
     },
     {
      "sport": "champions",
@@ -1467,20 +1273,6 @@
      "key": "1X",
      "p": 0.6535,
      "odds": 1.523
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_TEN_DET",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Detroit",
-     "away": "Tennessee",
-     "note": "QB: Jared Goff vs Cam Ward",
-     "pick": "Detroit -8.5",
-     "key": "sp:H:-8.5",
-     "p": 0.6513,
-     "odds": 1.926
     },
     {
      "sport": "futbol",
@@ -1532,7 +1324,7 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6428,
-     "odds": 1.735
+     "odds": 1.73
     },
     {
      "sport": "futbol",
@@ -1559,19 +1351,6 @@
      "odds": 1.546
     },
     {
-     "sport": "champions",
-     "id": "401915286",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Aston Villa",
-     "away": "Paris Saint-Germain",
-     "pick": "Paris Saint-Germain o empate",
-     "key": "X2",
-     "p": 0.634,
-     "odds": null
-    },
-    {
      "sport": "nfl",
      "id": "2026_14_IND_PHI",
      "date": "2026-12-13",
@@ -1583,7 +1362,7 @@
      "pick": "Indianapolis +3",
      "key": "sp:A:3",
      "p": 0.6338,
-     "odds": 1.893
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -1597,7 +1376,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6294,
-     "odds": 1.694
+     "odds": 1.699
     },
     {
      "sport": "nfl",
@@ -1638,7 +1417,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6177,
-     "odds": 1.704
+     "odds": 1.699
     },
     {
      "sport": "futbol",
@@ -1664,7 +1443,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6121,
-     "odds": 1.442
+     "odds": 1.452
     },
     {
      "sport": "futbol",
@@ -1730,7 +1509,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5898,
-     "odds": 1.4
+     "odds": 1.392
     },
     {
      "sport": "futbol",
@@ -1743,19 +1522,6 @@
      "key": "1",
      "p": 0.5881,
      "odds": 1.43
-    },
-    {
-     "sport": "champions",
-     "id": "401915284",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Bayern Munich",
-     "away": "Slavia Prague",
-     "pick": "No anotan ambos",
-     "key": "nobtts",
-     "p": 0.572,
-     "odds": null
     },
     {
      "sport": "futbol",
@@ -1781,7 +1547,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.5617,
-     "odds": 1.662
+     "odds": 1.658
     },
     {
      "sport": "futbol",
@@ -2721,47 +2487,8 @@
   },
   "champions": {
    "name": "Champions",
-   "matches": 18,
+   "matches": 9,
    "top": [
-    {
-     "sport": "champions",
-     "id": "401915284",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Bayern Munich",
-     "away": "Slavia Prague",
-     "pick": "Bayern Munich o empate",
-     "key": "1X",
-     "p": 0.9831,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915285",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Barcelona",
-     "away": "Manchester City",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.9518,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915290",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Viking FK",
-     "away": "Feyenoord Rotterdam",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.9407,
-     "odds": null
-    },
     {
      "sport": "champions",
      "id": "401915370",
@@ -2777,19 +2504,6 @@
     },
     {
      "sport": "champions",
-     "id": "401915371",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Manchester United",
-     "away": "RB Leipzig",
-     "pick": "Manchester United o empate",
-     "key": "1X",
-     "p": 0.888,
-     "odds": null
-    },
-    {
-     "sport": "champions",
      "id": "401915283",
      "date": "2026-12-09",
      "kickoff": "2026-12-09T17:45:00Z",
@@ -2799,19 +2513,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.8793,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915287",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Napoli",
-     "away": "Club Brugge",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8739,
      "odds": null
     },
     {
@@ -2855,45 +2556,6 @@
     },
     {
      "sport": "champions",
-     "id": "401915372",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Villarreal",
-     "away": "Sabah FK",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8463,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915289",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AEK Athens",
-     "away": "Galatasaray",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.827,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915286",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Aston Villa",
-     "away": "Paris Saint-Germain",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7968,
-     "odds": null
-    },
-    {
-     "sport": "champions",
      "id": "401915281",
      "date": "2026-12-09",
      "kickoff": "2026-12-09T20:00:00Z",
@@ -2916,19 +2578,6 @@
      "pick": "No hay empate",
      "key": "12",
      "p": 0.7776,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915288",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AS Roma",
-     "away": "Sporting CP",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7676,
      "odds": null
     },
     {
@@ -2961,32 +2610,6 @@
    "mid": [
     {
      "sport": "champions",
-     "id": "401915288",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AS Roma",
-     "away": "Sporting CP",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7469,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915290",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Viking FK",
-     "away": "Feyenoord Rotterdam",
-     "pick": "Ambos anotan",
-     "key": "btts",
-     "p": 0.7437,
-     "odds": null
-    },
-    {
-     "sport": "champions",
      "id": "401915365",
      "date": "2026-12-09",
      "kickoff": "2026-12-09T20:00:00Z",
@@ -3000,19 +2623,6 @@
     },
     {
      "sport": "champions",
-     "id": "401915371",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Manchester United",
-     "away": "RB Leipzig",
-     "pick": "Gana Manchester United",
-     "key": "1",
-     "p": 0.7369,
-     "odds": null
-    },
-    {
-     "sport": "champions",
      "id": "401915368",
      "date": "2026-12-09",
      "kickoff": "2026-12-09T20:00:00Z",
@@ -3022,19 +2632,6 @@
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
      "p": 0.7323,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915372",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League",
-     "home": "Villarreal",
-     "away": "Sabah FK",
-     "pick": "Villarreal o empate",
-     "key": "1X",
-     "p": 0.724,
      "odds": null
     },
     {
@@ -3061,45 +2658,6 @@
      "pick": "Más de 2.5 goles",
      "key": "o2.5",
      "p": 0.7141,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915289",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "AEK Athens",
-     "away": "Galatasaray",
-     "pick": "AEK Athens o empate",
-     "key": "1X",
-     "p": 0.713,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915285",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Barcelona",
-     "away": "Manchester City",
-     "pick": "Gana Barcelona",
-     "key": "1",
-     "p": 0.7108,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915287",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Napoli",
-     "away": "Club Brugge",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.7044,
      "odds": null
     },
     {
@@ -3143,19 +2701,6 @@
     },
     {
      "sport": "champions",
-     "id": "401915286",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Aston Villa",
-     "away": "Paris Saint-Germain",
-     "pick": "Paris Saint-Germain o empate",
-     "key": "X2",
-     "p": 0.634,
-     "odds": null
-    },
-    {
-     "sport": "champions",
      "id": "401915370",
      "date": "2026-12-09",
      "kickoff": "2026-12-09T20:00:00Z",
@@ -3165,19 +2710,6 @@
      "pick": "Ambos anotan",
      "key": "btts",
      "p": 0.6203,
-     "odds": null
-    },
-    {
-     "sport": "champions",
-     "id": "401915284",
-     "date": "2026-12-08",
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League",
-     "home": "Bayern Munich",
-     "away": "Slavia Prague",
-     "pick": "No anotan ambos",
-     "key": "nobtts",
-     "p": 0.572,
      "odds": null
     }
    ],
@@ -3199,7 +2731,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.847,
-     "odds": 1.224
+     "odds": 1.231
     },
     {
      "sport": "nfl",
@@ -3213,7 +2745,7 @@
      "pick": "Gana Chicago",
      "key": "ml:A",
      "p": 0.8387,
-     "odds": 1.04
+     "odds": 1.045
     },
     {
      "sport": "nfl",
@@ -3227,7 +2759,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7258,
-     "odds": 1.31
+     "odds": 1.297
     },
     {
      "sport": "nfl",
@@ -3241,7 +2773,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.386
+     "odds": 1.316
     },
     {
      "sport": "nfl",
@@ -3255,7 +2787,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6659,
-     "odds": 1.556
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -3283,7 +2815,7 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6428,
-     "odds": 1.735
+     "odds": 1.73
     },
     {
      "sport": "nfl",
@@ -3297,7 +2829,7 @@
      "pick": "Indianapolis +3",
      "key": "sp:A:3",
      "p": 0.6338,
-     "odds": 1.893
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -3311,7 +2843,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6294,
-     "odds": 1.694
+     "odds": 1.699
     },
     {
      "sport": "nfl",
@@ -3339,7 +2871,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6177,
-     "odds": 1.704
+     "odds": 1.699
     },
     {
      "sport": "nfl",
@@ -3353,7 +2885,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6121,
-     "odds": 1.442
+     "odds": 1.452
     },
     {
      "sport": "nfl",
@@ -3381,7 +2913,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5898,
-     "odds": 1.4
+     "odds": 1.392
     },
     {
      "sport": "nfl",
@@ -3395,7 +2927,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.5617,
-     "odds": 1.662
+     "odds": 1.658
     }
    ],
    "mid": [
@@ -3411,7 +2943,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7258,
-     "odds": 1.31
+     "odds": 1.297
     },
     {
      "sport": "nfl",
@@ -3425,7 +2957,21 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.386
+     "odds": 1.316
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_TEN_DET",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Detroit",
+     "away": "Tennessee",
+     "note": "QB: Jared Goff vs Cam Ward",
+     "pick": "Detroit -7.5",
+     "key": "sp:H:-7.5",
+     "p": 0.6785,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -3439,21 +2985,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6659,
-     "odds": 1.556
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_TEN_DET",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Detroit",
-     "away": "Tennessee",
-     "note": "QB: Jared Goff vs Cam Ward",
-     "pick": "Detroit -8.5",
-     "key": "sp:H:-8.5",
-     "p": 0.6513,
-     "odds": 1.926
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -3481,7 +3013,7 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6428,
-     "odds": 1.735
+     "odds": 1.73
     },
     {
      "sport": "nfl",
@@ -3495,7 +3027,7 @@
      "pick": "Indianapolis +3",
      "key": "sp:A:3",
      "p": 0.6338,
-     "odds": 1.893
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -3509,7 +3041,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6294,
-     "odds": 1.694
+     "odds": 1.699
     },
     {
      "sport": "nfl",
@@ -3537,7 +3069,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6177,
-     "odds": 1.704
+     "odds": 1.699
     },
     {
      "sport": "nfl",
@@ -3551,7 +3083,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6121,
-     "odds": 1.442
+     "odds": 1.452
     },
     {
      "sport": "nfl",
@@ -3593,7 +3125,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5898,
-     "odds": 1.4
+     "odds": 1.392
     },
     {
      "sport": "nfl",
@@ -3607,7 +3139,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.5617,
-     "odds": 1.662
+     "odds": 1.658
     }
    ],
    "status": null
@@ -16281,11 +15813,11 @@
      "key": "1X",
      "p": 0.9832,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "3-5"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16307,11 +15839,11 @@
      "key": "o1.5",
      "p": 0.9519,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16333,11 +15865,11 @@
      "key": "o1.5",
      "p": 0.9407,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16359,11 +15891,11 @@
      "key": "1X",
      "p": 0.888,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16385,11 +15917,11 @@
      "key": "o1.5",
      "p": 0.8745,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16411,11 +15943,11 @@
      "key": "o1.5",
      "p": 0.8362,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16437,11 +15969,11 @@
      "key": "o1.5",
      "p": 0.8268,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-3"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16463,11 +15995,11 @@
      "key": "o1.5",
      "p": 0.7971,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16489,11 +16021,11 @@
      "key": "12",
      "p": 0.7676,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16515,8 +16047,8 @@
      "key": "1X",
      "p": 0.9832,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "3-5"
     },
     {
      "sport": "champions",
@@ -16530,8 +16062,8 @@
      "key": "o1.5",
      "p": 0.9519,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     },
     {
      "sport": "champions",
@@ -16545,11 +16077,11 @@
      "key": "o1.5",
      "p": 0.9407,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -16571,8 +16103,8 @@
      "key": "o1.5",
      "p": 0.7467,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     },
     {
      "sport": "champions",
@@ -16586,8 +16118,8 @@
      "key": "btts",
      "p": 0.7437,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     },
     {
      "sport": "champions",
@@ -16601,11 +16133,11 @@
      "key": "1",
      "p": 0.7369,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -17231,8 +16763,8 @@
      "key": "o1.5",
      "p": 0.7467,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     },
     {
      "sport": "champions",
@@ -17246,8 +16778,8 @@
      "key": "btts",
      "p": 0.7437,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     },
     {
      "sport": "champions",
@@ -17265,7 +16797,7 @@
      "score": null
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -17287,8 +16819,8 @@
      "key": "o1.5",
      "p": 0.7467,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     },
     {
      "sport": "futbol",
@@ -17316,11 +16848,11 @@
      "key": "btts",
      "p": 0.7437,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -18799,11 +18331,11 @@
      "key": "o1.5",
      "p": 0.7468,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19621,8 +19153,8 @@
      "key": "o1.5",
      "p": 0.7468,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     },
     {
      "sport": "futbol",
@@ -19650,11 +19182,11 @@
      "key": "btts",
      "p": 0.7437,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19878,7 +19410,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -19900,7 +19435,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -19922,7 +19460,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -19944,7 +19485,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -19966,7 +19510,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -19988,7 +19535,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -20010,7 +19560,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -20032,7 +19585,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -20054,7 +19610,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -20076,7 +19635,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.089,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -20126,7 +19688,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -20176,7 +19741,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.784,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -20195,8 +19763,8 @@
      "key": "1X",
      "p": 0.9831,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "3-5"
     },
     {
      "sport": "champions",
@@ -20210,8 +19778,8 @@
      "key": "o1.5",
      "p": 0.9518,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     },
     {
      "sport": "champions",
@@ -20229,7 +19797,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "perdido",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "champions",
@@ -20248,8 +19819,8 @@
      "key": "o1.5",
      "p": 0.7469,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     },
     {
      "sport": "champions",
@@ -20278,11 +19849,14 @@
      "key": "1",
      "p": 0.7369,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente"
+   "status": "perdido",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "todas",
@@ -20301,8 +19875,8 @@
      "key": "o1.5",
      "p": 0.7469,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     },
     {
      "sport": "futbol",
@@ -20333,15 +19907,526 @@
      "score": null
     }
    ],
+   "status": "perdido",
+   "odds": null,
+   "value": null,
+   "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-10",
+     "kickoff": "2026-12-10T20:00:00Z",
+     "league": "League One",
+     "home": "Leicester",
+     "away": "Sheffield Weds",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8183,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T19:45:00Z",
+     "league": "National League",
+     "home": "Barrow",
+     "away": "Tamworth",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8135,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T19:45:00Z",
+     "league": "National League",
+     "home": "Gateshead",
+     "away": "Halifax",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8058,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T19:00:00Z",
+     "league": "Serie B",
+     "home": "Palermo",
+     "away": "Cremonese",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7905,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "LaLiga 2",
+     "home": "Castellon",
+     "away": "Eibar",
+     "pick": "Castellon o empate",
+     "key": "1X",
+     "p": 0.7817,
+     "odds": 1.127,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T18:00:00Z",
+     "league": "Serie B",
+     "home": "Verona",
+     "away": "Avellino",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7636,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "LaLiga 2",
+     "home": "Granada",
+     "away": "Tenerife",
+     "pick": "Granada o empate",
+     "key": "1X",
+     "p": 0.7546,
+     "odds": 1.194,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_top",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Championship",
+     "home": "Southampton",
+     "away": "Burnley",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8501,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T19:45:00Z",
+     "league": "National League",
+     "home": "Scunthorpe",
+     "away": "Fylde",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8315,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T19:45:00Z",
+     "league": "National League",
+     "home": "Yeovil",
+     "away": "Wealdstone",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8263,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_mid",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-10",
+     "kickoff": "2026-12-10T20:00:00Z",
+     "league": "League One",
+     "home": "Leicester",
+     "away": "Sheffield Weds",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7455,
+     "odds": 1.202,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T19:00:00Z",
+     "league": "Serie B",
+     "home": "Catanzaro",
+     "away": "Virtus Entella",
+     "pick": "Catanzaro o empate",
+     "key": "1X",
+     "p": 0.7446,
+     "odds": 1.264,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "LaLiga 2",
+     "home": "Castellon",
+     "away": "Eibar",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7427,
+     "odds": 1.181,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915281",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "LASK Linz",
+     "away": "Fenerbahce",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7859,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915282",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T17:45:00Z",
+     "league": "Champions League",
+     "home": "Slovan Bratislava",
+     "away": "Shakhtar Donetsk",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7776,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915365",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "VfB Stuttgart",
+     "away": "Lille",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7549,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "single",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915368",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "Borussia Dortmund",
+     "away": "Internazionale",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7524,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "parlay_top",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915370",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "Lens",
+     "away": "Bodo/Glimt",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.91,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915283",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T17:45:00Z",
+     "league": "Champions League",
+     "home": "Real Betis",
+     "away": "Como",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8793,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915369",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "Liverpool",
+     "away": "FC Porto",
+     "pick": "Liverpool o empate",
+     "key": "1X",
+     "p": 0.8663,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "champions",
+   "type": "parlay_mid",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "champions",
+     "id": "401915365",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "VfB Stuttgart",
+     "away": "Lille",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7391,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915368",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "Borussia Dortmund",
+     "away": "Internazionale",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7323,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "champions",
+     "id": "401915281",
+     "date": "2026-12-09",
+     "kickoff": "2026-12-09T20:00:00Z",
+     "league": "Champions League",
+     "home": "LASK Linz",
+     "away": "Fenerbahce",
+     "pick": "Fenerbahce o empate",
+     "key": "X2",
+     "p": 0.7168,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "nfl",
+   "type": "parlay_mid",
+   "made": "2026-12-08",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_14_NYG_SEA",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T21:25:00Z",
+     "league": "NFL",
+     "home": "Seattle",
+     "away": "NY Giants",
+     "note": "QB: Sam Darnold vs J.J. McCarthy",
+     "pick": "Gana Seattle",
+     "key": "ml:H",
+     "p": 0.7258,
+     "odds": 1.297,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_PIT_JAX",
+     "date": "2026-12-14",
+     "kickoff": "2026-12-15T01:15:00Z",
+     "league": "NFL",
+     "home": "Jacksonville",
+     "away": "Pittsburgh",
+     "note": "QB: Trevor Lawrence vs Mason Rudolph",
+     "pick": "Gana Jacksonville",
+     "key": "ml:H",
+     "p": 0.6811,
+     "odds": 1.316,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_TEN_DET",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Detroit",
+     "away": "Tennessee",
+     "note": "QB: Jared Goff vs Cam Ward",
+     "pick": "Detroit -7.5",
+     "key": "sp:H:-7.5",
+     "p": 0.6785,
+     "odds": 1.87,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
  "record_summary": {
   "todas": {
    "singles": {
-    "ganado": 217,
-    "perdido": 46,
-    "pendiente": 35,
+    "ganado": 224,
+    "perdido": 48,
+    "pendiente": 37,
     "bets": 136,
     "profit": -2.23,
     "value_bets": 33,
@@ -20349,8 +20434,8 @@
    },
    "parlays": {
     "ganado": 81,
-    "perdido": 68,
-    "pendiente": 16,
+    "perdido": 77,
+    "pendiente": 12,
     "bets": 75,
     "profit": 6.39,
     "value_bets": 50,
@@ -20361,7 +20446,7 @@
    "singles": {
     "ganado": 163,
     "perdido": 20,
-    "pendiente": 10,
+    "pendiente": 17,
     "bets": 74,
     "profit": 0.75,
     "value_bets": 0,
@@ -20370,7 +20455,7 @@
    "parlays": {
     "ganado": 47,
     "perdido": 18,
-    "pendiente": 2,
+    "pendiente": 4,
     "bets": 16,
     "profit": -0.33,
     "value_bets": 0,
@@ -20379,9 +20464,9 @@
   },
   "champions": {
    "singles": {
-    "ganado": 13,
-    "perdido": 5,
-    "pendiente": 14,
+    "ganado": 20,
+    "perdido": 7,
+    "pendiente": 9,
     "bets": 0,
     "profit": 0,
     "value_bets": 0,
@@ -20389,8 +20474,8 @@
    },
    "parlays": {
     "ganado": 1,
-    "perdido": 6,
-    "pendiente": 5,
+    "perdido": 11,
+    "pendiente": 2,
     "bets": 0,
     "profit": 0,
     "value_bets": 0,
@@ -20410,7 +20495,7 @@
    "parlays": {
     "ganado": 21,
     "perdido": 30,
-    "pendiente": 5,
+    "pendiente": 6,
     "bets": 51,
     "profit": 3.78,
     "value_bets": 45,
