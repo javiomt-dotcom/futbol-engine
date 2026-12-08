@@ -15828,14 +15828,14 @@
     "key": "ml:H",
     "p": 0.6286,
     "odds": 1.304,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "36-10"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.304,
   "value": false,
-  "pnl": null
+  "pnl": 0.304
  },
  {
   "sport": "nfl",
@@ -16231,6 +16231,9 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.725,
+  "value": true,
+  "pnl": null
  }
 ]
