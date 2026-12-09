@@ -13479,11 +13479,11 @@
     "key": "o1.5",
     "p": 0.9099,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -13505,11 +13505,11 @@
     "key": "o1.5",
     "p": 0.8793,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "0-0"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -13531,11 +13531,11 @@
     "key": "1X",
     "p": 0.8665,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "1-2"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -13557,11 +13557,11 @@
     "key": "o1.5",
     "p": 0.8619,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -13583,11 +13583,11 @@
     "key": "1X",
     "p": 0.8502,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "2-4"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -13639,8 +13639,8 @@
     "key": "o1.5",
     "p": 0.739,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "0-1"
    }
   ],
   "status": "perdido",
@@ -16639,8 +16639,8 @@
     "key": "o1.5",
     "p": 0.91,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    }
   ],
   "status": "perdido",
@@ -16680,8 +16680,8 @@
     "key": "o1.5",
     "p": 0.7391,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "0-1"
    },
    {
     "sport": "champions",
@@ -17056,11 +17056,11 @@
     "key": "o1.5",
     "p": 0.7859,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-2"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -17082,11 +17082,11 @@
     "key": "12",
     "p": 0.7776,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-3"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -17108,11 +17108,11 @@
     "key": "12",
     "p": 0.7549,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -17160,8 +17160,8 @@
     "key": "o1.5",
     "p": 0.91,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "4-0"
    },
    {
     "sport": "champions",
@@ -17175,8 +17175,8 @@
     "key": "o1.5",
     "p": 0.8793,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "0-0"
    },
    {
     "sport": "champions",
@@ -17190,11 +17190,11 @@
     "key": "1X",
     "p": 0.8663,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "1-2"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -17216,8 +17216,8 @@
     "key": "o1.5",
     "p": 0.7391,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "0-1"
    },
    {
     "sport": "champions",
@@ -17246,11 +17246,11 @@
     "key": "X2",
     "p": 0.7168,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-2"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -17313,5 +17313,137 @@
   "odds": 3.192,
   "value": true,
   "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-09",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_ATL_CLE",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Cleveland",
+    "away": "Atlanta",
+    "note": "QB: Shedeur Sanders vs Andy Dalton",
+    "pick": "Gana Cleveland",
+    "key": "ml:H",
+    "p": 0.6281,
+    "odds": 1.571,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2026-12-09",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_14_TEN_DET",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Detroit",
+    "away": "Tennessee",
+    "note": "QB: Jared Goff vs Cam Ward",
+    "pick": "Gana Detroit",
+    "key": "ml:H",
+    "p": 0.8469,
+    "odds": 1.185,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_14_CHI_MIA",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "league": "NFL",
+    "home": "Miami",
+    "away": "Chicago",
+    "note": "QB: Kyle McCord vs Caleb Williams",
+    "pick": "Gana Chicago",
+    "key": "ml:A",
+    "p": 0.8385,
+    "odds": 1.072,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-10",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "league": "League One",
+    "home": "Leicester",
+    "away": "Sheffield Weds",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8185,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-09",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-10",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "league": "League One",
+    "home": "Leicester",
+    "away": "Sheffield Weds",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7456,
+    "odds": 1.202,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_14_NYG_SEA",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T21:25:00Z",
+    "league": "NFL",
+    "home": "Seattle",
+    "away": "NY Giants",
+    "note": "QB: Sam Darnold vs J.J. McCarthy",
+    "pick": "Gana Seattle",
+    "key": "ml:H",
+    "p": 0.7257,
+    "odds": 1.301,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_14_PIT_JAX",
+    "date": "2026-12-14",
+    "kickoff": "2026-12-15T01:15:00Z",
+    "league": "NFL",
+    "home": "Jacksonville",
+    "away": "Pittsburgh",
+    "note": "QB: Trevor Lawrence vs Mason Rudolph",
+    "pick": "Gana Jacksonville",
+    "key": "ml:H",
+    "p": 0.6811,
+    "odds": 1.333,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
