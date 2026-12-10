@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:20:40Z",
+ "generated_at": "2026-12-10T23:41:25Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -18,7 +18,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.8465,
-     "odds": 1.185
+     "odds": 1.171
     },
     {
      "sport": "nfl",
@@ -32,7 +32,7 @@
      "pick": "Gana Chicago",
      "key": "ml:A",
      "p": 0.84,
-     "odds": 1.076
+     "odds": 1.079
     },
     {
      "sport": "futbol",
@@ -72,7 +72,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.275
+     "odds": 1.256
     },
     {
      "sport": "nfl",
@@ -86,7 +86,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.336
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -100,7 +100,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.629
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -128,7 +128,21 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6415,
-     "odds": 1.719
+     "odds": 1.73
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +3",
+     "key": "sp:A:3",
+     "p": 0.6331,
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -142,7 +156,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6299,
-     "odds": 1.699
+     "odds": 1.69
     },
     {
      "sport": "nfl",
@@ -156,7 +170,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.565
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -171,20 +185,6 @@
      "key": "ml:A",
      "p": 0.6254,
      "odds": 1.637
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.619,
-     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -212,7 +212,7 @@
      "pick": "New England +4.5",
      "key": "sp:H:4.5",
      "p": 0.5926,
-     "odds": 1.962
+     "odds": 2.0
     },
     {
      "sport": "nfl",
@@ -226,7 +226,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5895,
-     "odds": 1.407
+     "odds": 1.392
     },
     {
      "sport": "nfl",
@@ -268,7 +268,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.275
+     "odds": 1.256
     },
     {
      "sport": "nfl",
@@ -282,7 +282,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.336
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -296,7 +296,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.629
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -324,7 +324,21 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6415,
-     "odds": 1.719
+     "odds": 1.73
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +3",
+     "key": "sp:A:3",
+     "p": 0.6331,
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -338,7 +352,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6299,
-     "odds": 1.699
+     "odds": 1.69
     },
     {
      "sport": "nfl",
@@ -352,7 +366,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.565
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -381,20 +395,6 @@
      "key": "sp:H:-9.5",
      "p": 0.6224,
      "odds": 1.901
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.619,
-     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -436,7 +436,7 @@
      "pick": "New England +4.5",
      "key": "sp:H:4.5",
      "p": 0.5926,
-     "odds": 1.962
+     "odds": 2.0
     },
     {
      "sport": "nfl",
@@ -450,7 +450,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5895,
-     "odds": 1.407
+     "odds": 1.392
     },
     {
      "sport": "nfl",
@@ -539,7 +539,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.8465,
-     "odds": 1.185
+     "odds": 1.171
     },
     {
      "sport": "nfl",
@@ -553,7 +553,7 @@
      "pick": "Gana Chicago",
      "key": "ml:A",
      "p": 0.84,
-     "odds": 1.076
+     "odds": 1.079
     },
     {
      "sport": "nfl",
@@ -581,7 +581,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.275
+     "odds": 1.256
     },
     {
      "sport": "nfl",
@@ -595,7 +595,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.336
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -609,7 +609,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.629
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -637,7 +637,21 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6415,
-     "odds": 1.719
+     "odds": 1.73
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +3",
+     "key": "sp:A:3",
+     "p": 0.6331,
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -651,7 +665,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6299,
-     "odds": 1.699
+     "odds": 1.69
     },
     {
      "sport": "nfl",
@@ -665,7 +679,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.565
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -680,20 +694,6 @@
      "key": "ml:A",
      "p": 0.6254,
      "odds": 1.637
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.619,
-     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -721,7 +721,7 @@
      "pick": "New England +4.5",
      "key": "sp:H:4.5",
      "p": 0.5926,
-     "odds": 1.962
+     "odds": 2.0
     },
     {
      "sport": "nfl",
@@ -735,7 +735,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5895,
-     "odds": 1.407
+     "odds": 1.392
     },
     {
      "sport": "nfl",
@@ -765,7 +765,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.275
+     "odds": 1.256
     },
     {
      "sport": "nfl",
@@ -779,7 +779,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.336
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -793,7 +793,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.629
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -821,7 +821,21 @@
      "pick": "Gana Baltimore",
      "key": "ml:H",
      "p": 0.6415,
-     "odds": 1.719
+     "odds": 1.73
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +3",
+     "key": "sp:A:3",
+     "p": 0.6331,
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -835,7 +849,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6299,
-     "odds": 1.699
+     "odds": 1.69
     },
     {
      "sport": "nfl",
@@ -849,7 +863,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.565
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -878,20 +892,6 @@
      "key": "sp:H:-9.5",
      "p": 0.6224,
      "odds": 1.901
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.619,
-     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -933,7 +933,7 @@
      "pick": "New England +4.5",
      "key": "sp:H:4.5",
      "p": 0.5926,
-     "odds": 1.962
+     "odds": 2.0
     },
     {
      "sport": "nfl",
@@ -947,7 +947,7 @@
      "pick": "Gana Carolina",
      "key": "ml:H",
      "p": 0.5895,
-     "odds": 1.407
+     "odds": 1.392
     },
     {
      "sport": "nfl",
