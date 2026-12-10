@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:26:11Z",
+ "generated_at": "2026-12-10T07:20:40Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -72,7 +72,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.301
+     "odds": 1.275
     },
     {
      "sport": "nfl",
@@ -86,7 +86,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.334
+     "odds": 1.336
     },
     {
      "sport": "nfl",
@@ -100,7 +100,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.625
+     "odds": 1.629
     },
     {
      "sport": "nfl",
@@ -156,7 +156,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.556
+     "odds": 1.565
     },
     {
      "sport": "nfl",
@@ -268,7 +268,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.301
+     "odds": 1.275
     },
     {
      "sport": "nfl",
@@ -282,7 +282,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.334
+     "odds": 1.336
     },
     {
      "sport": "nfl",
@@ -296,7 +296,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.625
+     "odds": 1.629
     },
     {
      "sport": "nfl",
@@ -352,7 +352,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.556
+     "odds": 1.565
     },
     {
      "sport": "nfl",
@@ -581,7 +581,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.301
+     "odds": 1.275
     },
     {
      "sport": "nfl",
@@ -595,7 +595,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.334
+     "odds": 1.336
     },
     {
      "sport": "nfl",
@@ -609,7 +609,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.625
+     "odds": 1.629
     },
     {
      "sport": "nfl",
@@ -665,7 +665,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.556
+     "odds": 1.565
     },
     {
      "sport": "nfl",
@@ -765,7 +765,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7275,
-     "odds": 1.301
+     "odds": 1.275
     },
     {
      "sport": "nfl",
@@ -779,7 +779,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6805,
-     "odds": 1.334
+     "odds": 1.336
     },
     {
      "sport": "nfl",
@@ -793,7 +793,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.6625,
-     "odds": 1.625
+     "odds": 1.629
     },
     {
      "sport": "nfl",
@@ -849,7 +849,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6279,
-     "odds": 1.556
+     "odds": 1.565
     },
     {
      "sport": "nfl",
@@ -18467,7 +18467,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.094,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -18523,7 +18526,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.395,
+   "value": false,
+   "pnl": null
   }
  ],
  "record_summary": {
