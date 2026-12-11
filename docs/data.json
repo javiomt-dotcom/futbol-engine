@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:19:43Z",
+ "generated_at": "2026-12-11T08:53:14Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -60,7 +60,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7272,
-     "odds": 1.24
+     "odds": 1.239
     },
     {
      "sport": "nfl",
@@ -74,7 +74,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.328
+     "odds": 1.327
     },
     {
      "sport": "nfl",
@@ -230,7 +230,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7272,
-     "odds": 1.24
+     "odds": 1.239
     },
     {
      "sport": "nfl",
@@ -244,7 +244,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.328
+     "odds": 1.327
     },
     {
      "sport": "nfl",
@@ -503,7 +503,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7272,
-     "odds": 1.24
+     "odds": 1.239
     },
     {
      "sport": "nfl",
@@ -517,7 +517,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.328
+     "odds": 1.327
     },
     {
      "sport": "nfl",
@@ -673,7 +673,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7272,
-     "odds": 1.24
+     "odds": 1.239
     },
     {
      "sport": "nfl",
@@ -687,7 +687,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.6811,
-     "odds": 1.328
+     "odds": 1.327
     },
     {
      "sport": "nfl",
