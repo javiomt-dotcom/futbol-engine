@@ -17923,5 +17923,149 @@
   "odds": 1.215,
   "value": false,
   "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-12",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "league": "Serie A",
+    "home": "Inter",
+    "away": "Torino",
+    "pick": "Inter o empate",
+    "key": "1X",
+    "p": 0.8709,
+    "odds": 1.036,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-12",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T18:30:00Z",
+    "league": "Bundesliga",
+    "home": "Werder Bremen",
+    "away": "Leverkusen",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8685,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-12",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T17:00:00Z",
+    "league": "Grecia",
+    "home": "AEK",
+    "away": "Volos NFC",
+    "pick": "AEK o empate",
+    "key": "1X",
+    "p": 0.9502,
+    "odds": 0.975,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T11:15:00Z",
+    "league": "Eredivisie",
+    "home": "PSV Eindhoven",
+    "away": "Telstar",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9257,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T15:00:00Z",
+    "league": "Bélgica",
+    "home": "Club Brugge",
+    "away": "Westerlo",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9042,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-12",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T17:30:00Z",
+    "league": "Bélgica",
+    "home": "Mechelen",
+    "away": "St. Gilloise",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7489,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "league": "Premier League",
+    "home": "Brighton",
+    "away": "Everton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7488,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-13",
+    "kickoff": "2026-12-13T17:30:00Z",
+    "league": "Grecia",
+    "home": "PAOK",
+    "away": "Panathinaikos",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7468,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]

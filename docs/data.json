@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:10:02Z",
+ "generated_at": "2026-12-12T22:51:54Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -378,7 +378,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.8465,
-     "odds": 1.161
+     "odds": 1.174
     },
     {
      "sport": "futbol",
@@ -452,7 +452,7 @@
      "pick": "Gana Chicago",
      "key": "ml:A",
      "p": 0.8381,
-     "odds": 1.063
+     "odds": 1.051
     },
     {
      "sport": "futbol",
@@ -970,7 +970,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7921,
-     "odds": 1.093
+     "odds": 1.094
     },
     {
      "sport": "futbol",
@@ -1512,7 +1512,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.7501,
-     "odds": 1.215
+     "odds": 1.231
     },
     {
      "sport": "futbol",
@@ -1778,7 +1778,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7271,
-     "odds": 1.217
+     "odds": 1.213
     },
     {
      "sport": "futbol",
@@ -1960,7 +1960,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.681,
-     "odds": 1.34
+     "odds": 1.331
     },
     {
      "sport": "nfl",
@@ -1974,7 +1974,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.585
+     "odds": 1.571
     },
     {
      "sport": "nfl",
@@ -1988,7 +1988,7 @@
      "pick": "LA Rams +5.5",
      "key": "sp:A:5.5",
      "p": 0.6483,
-     "odds": 1.962
+     "odds": 1.901
     },
     {
      "sport": "nfl",
@@ -2030,7 +2030,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6258,
-     "odds": 1.581
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -2044,7 +2044,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6248,
-     "odds": 1.694
+     "odds": 1.685
     },
     {
      "sport": "nfl",
@@ -2058,7 +2058,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6242,
-     "odds": 1.625
+     "odds": 1.641
     },
     {
      "sport": "nfl",
@@ -2072,7 +2072,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6172,
-     "odds": 1.69
+     "odds": 1.714
     },
     {
      "sport": "nfl",
@@ -2114,7 +2114,7 @@
      "pick": "Más de 42.5 puntos",
      "key": "ou:o:42.5",
      "p": 0.5624,
-     "odds": 1.862
+     "odds": 1.84
     }
    ],
    "mid": [
@@ -2958,7 +2958,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7271,
-     "odds": 1.217
+     "odds": 1.213
     },
     {
      "sport": "futbol",
@@ -3500,7 +3500,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.681,
-     "odds": 1.34
+     "odds": 1.331
     },
     {
      "sport": "futbol",
@@ -3562,7 +3562,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.585
+     "odds": 1.571
     },
     {
      "sport": "futbol",
@@ -3708,7 +3708,7 @@
      "pick": "LA Rams +5.5",
      "key": "sp:A:5.5",
      "p": 0.6483,
-     "odds": 1.962
+     "odds": 1.901
     },
     {
      "sport": "futbol",
@@ -3810,7 +3810,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6258,
-     "odds": 1.581
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -3824,7 +3824,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6248,
-     "odds": 1.694
+     "odds": 1.685
     },
     {
      "sport": "futbol",
@@ -3850,7 +3850,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6242,
-     "odds": 1.625
+     "odds": 1.641
     },
     {
      "sport": "futbol",
@@ -3914,7 +3914,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6172,
-     "odds": 1.69
+     "odds": 1.714
     },
     {
      "sport": "futbol",
@@ -3952,7 +3952,7 @@
      "pick": "Detroit -10",
      "key": "sp:H:-10",
      "p": 0.6083,
-     "odds": 1.952
+     "odds": 1.935
     },
     {
      "sport": "futbol",
@@ -4028,6 +4028,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_14_CHI_MIA",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Miami",
+     "away": "Chicago",
+     "note": "QB: Kyle McCord vs Caleb Williams",
+     "pick": "Miami +16.5",
+     "key": "sp:H:16.5",
+     "p": 0.5971,
+     "odds": 1.952
+    },
+    {
+     "sport": "nfl",
      "id": "2026_14_NO_CAR",
      "date": "2026-12-13",
      "kickoff": "2026-12-13T18:00:00Z",
@@ -4063,20 +4077,6 @@
      "key": "btts",
      "p": 0.5837,
      "odds": null
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_CHI_MIA",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Miami",
-     "away": "Chicago",
-     "note": "QB: Kyle McCord vs Caleb Williams",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.5771,
-     "odds": 1.885
     },
     {
      "sport": "nfl",
@@ -4140,7 +4140,21 @@
      "pick": "Más de 42.5 puntos",
      "key": "ou:o:42.5",
      "p": 0.5624,
-     "odds": 1.862
+     "odds": 1.84
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_SEA_PHI",
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T22:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Seattle",
+     "note": "QB: Joe Milton III vs Sam Darnold",
+     "pick": "Seattle -7",
+     "key": "sp:A:-7",
+     "p": 0.5604,
+     "odds": 1.901
     },
     {
      "sport": "futbol",
@@ -7897,7 +7911,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.8465,
-     "odds": 1.161
+     "odds": 1.174
     },
     {
      "sport": "nfl",
@@ -7911,7 +7925,7 @@
      "pick": "Gana Chicago",
      "key": "ml:A",
      "p": 0.8381,
-     "odds": 1.063
+     "odds": 1.051
     },
     {
      "sport": "nfl",
@@ -7925,7 +7939,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7921,
-     "odds": 1.093
+     "odds": 1.094
     },
     {
      "sport": "nfl",
@@ -7939,7 +7953,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.7501,
-     "odds": 1.215
+     "odds": 1.231
     },
     {
      "sport": "nfl",
@@ -7953,7 +7967,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7271,
-     "odds": 1.217
+     "odds": 1.213
     },
     {
      "sport": "nfl",
@@ -7967,7 +7981,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.681,
-     "odds": 1.34
+     "odds": 1.331
     },
     {
      "sport": "nfl",
@@ -7981,7 +7995,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.585
+     "odds": 1.571
     },
     {
      "sport": "nfl",
@@ -7995,7 +8009,7 @@
      "pick": "LA Rams +5.5",
      "key": "sp:A:5.5",
      "p": 0.6483,
-     "odds": 1.962
+     "odds": 1.901
     },
     {
      "sport": "nfl",
@@ -8037,7 +8051,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6258,
-     "odds": 1.581
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -8051,7 +8065,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6248,
-     "odds": 1.694
+     "odds": 1.685
     },
     {
      "sport": "nfl",
@@ -8065,7 +8079,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6242,
-     "odds": 1.625
+     "odds": 1.641
     },
     {
      "sport": "nfl",
@@ -8079,7 +8093,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6172,
-     "odds": 1.69
+     "odds": 1.714
     },
     {
      "sport": "nfl",
@@ -8121,7 +8135,7 @@
      "pick": "Más de 42.5 puntos",
      "key": "ou:o:42.5",
      "p": 0.5624,
-     "odds": 1.862
+     "odds": 1.84
     }
    ],
    "mid": [
@@ -8137,7 +8151,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.7271,
-     "odds": 1.217
+     "odds": 1.213
     },
     {
      "sport": "nfl",
@@ -8151,7 +8165,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.681,
-     "odds": 1.34
+     "odds": 1.331
     },
     {
      "sport": "nfl",
@@ -8165,7 +8179,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.585
+     "odds": 1.571
     },
     {
      "sport": "nfl",
@@ -8179,7 +8193,7 @@
      "pick": "LA Rams +5.5",
      "key": "sp:A:5.5",
      "p": 0.6483,
-     "odds": 1.962
+     "odds": 1.901
     },
     {
      "sport": "nfl",
@@ -8221,7 +8235,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6258,
-     "odds": 1.581
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -8235,7 +8249,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6248,
-     "odds": 1.694
+     "odds": 1.685
     },
     {
      "sport": "nfl",
@@ -8249,7 +8263,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6242,
-     "odds": 1.625
+     "odds": 1.641
     },
     {
      "sport": "nfl",
@@ -8277,7 +8291,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.6172,
-     "odds": 1.69
+     "odds": 1.714
     },
     {
      "sport": "nfl",
@@ -8291,6 +8305,20 @@
      "pick": "Detroit -10",
      "key": "sp:H:-10",
      "p": 0.6083,
+     "odds": 1.935
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_CHI_MIA",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Miami",
+     "away": "Chicago",
+     "note": "QB: Kyle McCord vs Caleb Williams",
+     "pick": "Miami +16.5",
+     "key": "sp:H:16.5",
+     "p": 0.5971,
      "odds": 1.952
     },
     {
@@ -8306,20 +8334,6 @@
      "key": "ml:H",
      "p": 0.591,
      "odds": 1.407
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_14_CHI_MIA",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Miami",
-     "away": "Chicago",
-     "note": "QB: Kyle McCord vs Caleb Williams",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.5771,
-     "odds": 1.885
     },
     {
      "sport": "nfl",
@@ -8347,7 +8361,21 @@
      "pick": "Más de 42.5 puntos",
      "key": "ou:o:42.5",
      "p": 0.5624,
-     "odds": 1.862
+     "odds": 1.84
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_SEA_PHI",
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T22:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Seattle",
+     "note": "QB: Joe Milton III vs Sam Darnold",
+     "pick": "Seattle -7",
+     "key": "sp:A:-7",
+     "p": 0.5604,
+     "odds": 1.901
     }
    ],
    "status": null
@@ -26285,6 +26313,150 @@
    "odds": 1.215,
    "value": false,
    "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-12",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "league": "Serie A",
+     "home": "Inter",
+     "away": "Torino",
+     "pick": "Inter o empate",
+     "key": "1X",
+     "p": 0.8709,
+     "odds": 1.036,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-12",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:30:00Z",
+     "league": "Bundesliga",
+     "home": "Werder Bremen",
+     "away": "Leverkusen",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8685,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_top",
+   "made": "2026-12-12",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T17:00:00Z",
+     "league": "Grecia",
+     "home": "AEK",
+     "away": "Volos NFC",
+     "pick": "AEK o empate",
+     "key": "1X",
+     "p": 0.9502,
+     "odds": 0.975,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T11:15:00Z",
+     "league": "Eredivisie",
+     "home": "PSV Eindhoven",
+     "away": "Telstar",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9257,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T15:00:00Z",
+     "league": "Bélgica",
+     "home": "Club Brugge",
+     "away": "Westerlo",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9042,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_mid",
+   "made": "2026-12-12",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T17:30:00Z",
+     "league": "Bélgica",
+     "home": "Mechelen",
+     "away": "St. Gilloise",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7489,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "league": "Premier League",
+     "home": "Brighton",
+     "away": "Everton",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7488,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T17:30:00Z",
+     "league": "Grecia",
+     "home": "PAOK",
+     "away": "Panathinaikos",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7468,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
   }
  ],
  "record_summary": {
@@ -26292,7 +26464,7 @@
    "singles": {
     "ganado": 244,
     "perdido": 53,
-    "pendiente": 25,
+    "pendiente": 27,
     "bets": 139,
     "profit": -3.01,
     "value_bets": 33,
@@ -26301,7 +26473,7 @@
    "parlays": {
     "ganado": 83,
     "perdido": 79,
-    "pendiente": 13,
+    "pendiente": 15,
     "bets": 75,
     "profit": 6.39,
     "value_bets": 50,
@@ -26312,7 +26484,7 @@
    "singles": {
     "ganado": 177,
     "perdido": 22,
-    "pendiente": 11,
+    "pendiente": 13,
     "bets": 77,
     "profit": -0.04,
     "value_bets": 0,
@@ -26321,7 +26493,7 @@
    "parlays": {
     "ganado": 49,
     "perdido": 18,
-    "pendiente": 4,
+    "pendiente": 6,
     "bets": 16,
     "profit": -0.33,
     "value_bets": 0,
