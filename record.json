@@ -18102,7 +18102,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.077,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -18126,7 +18129,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.467,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -18150,7 +18156,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.962,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -18206,7 +18215,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.335,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -18262,6 +18274,9 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 3.494,
+  "value": true,
+  "pnl": null
  }
 ]

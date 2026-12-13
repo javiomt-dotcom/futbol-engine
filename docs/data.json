@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:57:35Z",
+ "generated_at": "2026-12-13T07:19:00Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -900,7 +900,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.565
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -946,20 +946,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +3",
-     "key": "sp:A:3",
-     "p": 0.6334,
-     "odds": 1.847
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_DAL_LA",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T21:25:00Z",
@@ -998,7 +984,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6257,
-     "odds": 1.581
+     "odds": 1.588
     },
     {
      "sport": "nfl",
@@ -1040,6 +1026,20 @@
      "pick": "Más de 40.5 puntos",
      "key": "ou:o:40.5",
      "p": 0.6233,
+     "odds": 1.962
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.6192,
      "odds": 1.962
     },
     {
@@ -1149,10 +1149,10 @@
      "home": "NY Jets",
      "away": "Denver",
      "note": "QB: Geno Smith vs Bo Nix",
-     "pick": "Más de 42.5 puntos",
-     "key": "ou:o:42.5",
-     "p": 0.5624,
-     "odds": 1.84
+     "pick": "Gana Denver",
+     "key": "ml:A",
+     "p": 0.5606,
+     "odds": 1.649
     },
     {
      "sport": "nfl",
@@ -1802,7 +1802,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.565
+     "odds": 1.585
     },
     {
      "sport": "futbol",
@@ -1944,20 +1944,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +3",
-     "key": "sp:A:3",
-     "p": 0.6334,
-     "odds": 1.847
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_DAL_LA",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T21:25:00Z",
@@ -2008,7 +1994,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6257,
-     "odds": 1.581
+     "odds": 1.588
     },
     {
      "sport": "nfl",
@@ -2079,6 +2065,20 @@
      "key": "ou:o:46.5",
      "p": 0.62,
      "odds": 1.87
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.6192,
+     "odds": 1.962
     },
     {
      "sport": "nfl",
@@ -2263,10 +2263,10 @@
      "home": "NY Jets",
      "away": "Denver",
      "note": "QB: Geno Smith vs Bo Nix",
-     "pick": "Más de 42.5 puntos",
-     "key": "ou:o:42.5",
-     "p": 0.5624,
-     "odds": 1.84
+     "pick": "Gana Denver",
+     "key": "ml:A",
+     "p": 0.5606,
+     "odds": 1.649
     },
     {
      "sport": "nfl",
@@ -3957,7 +3957,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.565
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -4003,20 +4003,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +3",
-     "key": "sp:A:3",
-     "p": 0.6334,
-     "odds": 1.847
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_DAL_LA",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T21:25:00Z",
@@ -4055,7 +4041,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6257,
-     "odds": 1.581
+     "odds": 1.588
     },
     {
      "sport": "nfl",
@@ -4097,6 +4083,20 @@
      "pick": "Más de 40.5 puntos",
      "key": "ou:o:40.5",
      "p": 0.6233,
+     "odds": 1.962
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.6192,
      "odds": 1.962
     },
     {
@@ -4206,10 +4206,10 @@
      "home": "NY Jets",
      "away": "Denver",
      "note": "QB: Geno Smith vs Bo Nix",
-     "pick": "Más de 42.5 puntos",
-     "key": "ou:o:42.5",
-     "p": 0.5624,
-     "odds": 1.84
+     "pick": "Gana Denver",
+     "key": "ml:A",
+     "p": 0.5606,
+     "odds": 1.649
     },
     {
      "sport": "nfl",
@@ -4295,7 +4295,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:H",
      "p": 0.67,
-     "odds": 1.565
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -4341,20 +4341,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_14_IND_PHI",
-     "date": "2026-12-13",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Indianapolis",
-     "note": "QB: Joe Milton III vs Anthony Richardson",
-     "pick": "Indianapolis +3",
-     "key": "sp:A:3",
-     "p": 0.6334,
-     "odds": 1.847
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_DAL_LA",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T21:25:00Z",
@@ -4393,7 +4379,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.6257,
-     "odds": 1.581
+     "odds": 1.588
     },
     {
      "sport": "nfl",
@@ -4464,6 +4450,20 @@
      "key": "ou:o:46.5",
      "p": 0.62,
      "odds": 1.87
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_14_IND_PHI",
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "league": "NFL",
+     "home": "Filadelfia",
+     "away": "Indianapolis",
+     "note": "QB: Joe Milton III vs Anthony Richardson",
+     "pick": "Indianapolis +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.6192,
+     "odds": 1.962
     },
     {
      "sport": "nfl",
@@ -4600,10 +4600,10 @@
      "home": "NY Jets",
      "away": "Denver",
      "note": "QB: Geno Smith vs Bo Nix",
-     "pick": "Más de 42.5 puntos",
-     "key": "ou:o:42.5",
-     "p": 0.5624,
-     "odds": 1.84
+     "pick": "Gana Denver",
+     "key": "ml:A",
+     "p": 0.5606,
+     "odds": 1.649
     },
     {
      "sport": "nfl",
@@ -22748,7 +22748,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.077,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -22772,7 +22775,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.467,
+   "value": true,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -22796,7 +22802,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.962,
+   "value": true,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -22852,7 +22861,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.335,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -22908,7 +22920,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 3.494,
+   "value": true,
+   "pnl": null
   }
  ],
  "record_summary": {
