@@ -15485,14 +15485,14 @@
     "key": "ml:A",
     "p": 0.6752,
     "odds": 1.662,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "37-40"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.662,
   "value": true,
-  "pnl": null
+  "pnl": 0.662
  },
  {
   "sport": "nfl",
@@ -15957,8 +15957,8 @@
     "key": "ml:A",
     "p": 0.6752,
     "odds": 1.662,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "37-40"
    },
    {
     "sport": "nfl",
@@ -15977,10 +15977,10 @@
     "score": "38-10"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 4.081,
   "value": true,
-  "pnl": null
+  "pnl": 3.081
  },
  {
   "sport": "todas",
@@ -18708,7 +18708,7 @@
     "pick": "Gana Green Bay",
     "key": "ml:H",
     "p": 0.8037,
-    "odds": null,
+    "odds": 1.088,
     "status": "pendiente",
     "score": null
    },
@@ -18746,8 +18746,8 @@
    }
   ],
   "status": "pendiente",
-  "odds": null,
-  "value": null,
+  "odds": 1.46,
+  "value": false,
   "pnl": null
  },
  {
@@ -18831,7 +18831,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.952,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -18855,7 +18858,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.909,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -18911,7 +18917,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 5.042,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -18963,7 +18972,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -18997,6 +19009,117 @@
     "key": "sp:A:10",
     "p": 0.7237,
     "odds": 1.952,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-14",
+    "kickoff": "2026-12-14T19:45:00Z",
+    "league": "Ligue 2",
+    "home": "Sochaux",
+    "away": "Montpellier",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7232,
+    "odds": 1.258,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-14",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7356,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_14_PIT_JAX",
+    "date": "2026-12-14",
+    "kickoff": "2026-12-15T01:15:00Z",
+    "league": "NFL",
+    "home": "Jacksonville",
+    "away": "Pittsburgh",
+    "note": "QB: Trevor Lawrence vs Mason Rudolph",
+    "pick": "Gana Jacksonville",
+    "key": "ml:H",
+    "p": 0.6844,
+    "odds": 1.366,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_IND_TEN",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "league": "NFL",
+    "home": "Tennessee",
+    "away": "Indianapolis",
+    "note": "QB: Cam Ward vs Anthony Richardson",
+    "pick": "Indianapolis +1.5",
+    "key": "sp:A:1.5",
+    "p": 0.6703,
+    "odds": 1.855,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-14",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7356,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-14",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "league": "Premier League",
+    "home": "Hull",
+    "away": "Tottenham",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7249,
+    "odds": null,
     "status": "pendiente",
     "score": null
    },
