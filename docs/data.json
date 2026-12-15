@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:02:08Z",
+ "generated_at": "2026-12-15T09:31:16Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -17,8 +17,8 @@
      "note": "QB: Joe Milton III vs Sam Darnold",
      "pick": "Gana Seattle",
      "key": "ml:A",
-     "p": 0.8348,
-     "odds": 1.161
+     "p": 0.8337,
+     "odds": 1.152
     },
     {
      "sport": "nfl",
@@ -31,7 +31,7 @@
      "note": "QB: Jordan Love vs Kyle McCord",
      "pick": "Gana Green Bay",
      "key": "ml:H",
-     "p": 0.7932,
+     "p": 0.7943,
      "odds": 1.102
     },
     {
@@ -45,8 +45,8 @@
      "note": "QB: Justin Herbert vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.775,
-     "odds": 1.145
+     "p": 0.7738,
+     "odds": 1.143
     },
     {
      "sport": "nfl",
@@ -59,7 +59,7 @@
      "note": "QB: Fernando Mendoza vs Bo Nix",
      "pick": "Gana Denver",
      "key": "ml:A",
-     "p": 0.7585,
+     "p": 0.7564,
      "odds": 1.327
     },
     {
@@ -73,7 +73,7 @@
      "note": "QB: Patrick Mahomes vs Tommy DeVito",
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
-     "p": 0.7356,
+     "p": 0.7338,
      "odds": 1.917
     },
     {
@@ -85,24 +85,10 @@
      "home": "Pittsburgh",
      "away": "Baltimore",
      "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 39.5 puntos",
-     "key": "ou:o:39.5",
-     "p": 0.6843,
+     "pick": "Más de 38.5 puntos",
+     "key": "ou:o:38.5",
+     "p": 0.6886,
      "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6701,
-     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -115,8 +101,22 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.666,
+     "p": 0.668,
      "odds": 1.855
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Indianapolis +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.6664,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -129,22 +129,8 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.664,
+     "p": 0.6654,
      "odds": 1.329
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_JAX_HOU",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Houston",
-     "away": "Jacksonville",
-     "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Menos de 47.5 puntos",
-     "key": "ou:u:47.5",
-     "p": 0.6296,
-     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -157,8 +143,22 @@
      "note": "QB: Matthew Stafford vs Dak Prescott",
      "pick": "Gana LA Rams",
      "key": "ml:H",
-     "p": 0.6286,
-     "odds": 1.465
+     "p": 0.6302,
+     "odds": 1.461
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_JAX_HOU",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Houston",
+     "away": "Jacksonville",
+     "note": "QB: C.J. Stroud vs Trevor Lawrence",
+     "pick": "Jacksonville +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.63,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -171,7 +171,7 @@
      "note": "QB: Jayden Daniels vs Andy Dalton",
      "pick": "Gana Washington",
      "key": "ml:H",
-     "p": 0.6213,
+     "p": 0.6242,
      "odds": 1.4
     },
     {
@@ -185,8 +185,8 @@
      "note": "QB: Kirk Cousins vs Jared Goff",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.6065,
-     "odds": 1.513
+     "p": 0.6081,
+     "odds": 1.503
     },
     {
      "sport": "nfl",
@@ -199,7 +199,7 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5963,
+     "p": 0.5939,
      "odds": 1.49
     },
     {
@@ -213,8 +213,8 @@
      "note": "QB: Josh Allen vs Caleb Williams",
      "pick": "Gana Buffalo",
      "key": "ml:H",
-     "p": 0.5835,
-     "odds": 1.685
+     "p": 0.5847,
+     "odds": 1.68
     },
     {
      "sport": "nfl",
@@ -227,7 +227,7 @@
      "note": "QB: J.J. McCarthy vs Shedeur Sanders",
      "pick": "Más de 39.5 puntos",
      "key": "ou:o:39.5",
-     "p": 0.5813,
+     "p": 0.5825,
      "odds": 1.909
     }
    ],
@@ -243,7 +243,7 @@
      "note": "QB: Patrick Mahomes vs Tommy DeVito",
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
-     "p": 0.7356,
+     "p": 0.7338,
      "odds": 1.917
     },
     {
@@ -255,24 +255,10 @@
      "home": "Pittsburgh",
      "away": "Baltimore",
      "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 39.5 puntos",
-     "key": "ou:o:39.5",
-     "p": 0.6843,
+     "pick": "Más de 38.5 puntos",
+     "key": "ou:o:38.5",
+     "p": 0.6886,
      "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6701,
-     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -285,8 +271,22 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.666,
+     "p": 0.668,
      "odds": 1.855
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Indianapolis +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.6664,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -299,22 +299,8 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.664,
+     "p": 0.6654,
      "odds": 1.329
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_JAX_HOU",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Houston",
-     "away": "Jacksonville",
-     "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Menos de 47.5 puntos",
-     "key": "ou:u:47.5",
-     "p": 0.6296,
-     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -327,8 +313,22 @@
      "note": "QB: Matthew Stafford vs Dak Prescott",
      "pick": "Gana LA Rams",
      "key": "ml:H",
-     "p": 0.6286,
-     "odds": 1.465
+     "p": 0.6302,
+     "odds": 1.461
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_JAX_HOU",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Houston",
+     "away": "Jacksonville",
+     "note": "QB: C.J. Stroud vs Trevor Lawrence",
+     "pick": "Jacksonville +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.63,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -341,7 +341,7 @@
      "note": "QB: Jayden Daniels vs Andy Dalton",
      "pick": "Gana Washington",
      "key": "ml:H",
-     "p": 0.6213,
+     "p": 0.6242,
      "odds": 1.4
     },
     {
@@ -355,7 +355,7 @@
      "note": "QB: Fernando Mendoza vs Bo Nix",
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
-     "p": 0.6086,
+     "p": 0.6103,
      "odds": 1.971
     },
     {
@@ -369,8 +369,8 @@
      "note": "QB: Kirk Cousins vs Jared Goff",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.6065,
-     "odds": 1.513
+     "p": 0.6081,
+     "odds": 1.503
     },
     {
      "sport": "nfl",
@@ -383,7 +383,7 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5963,
+     "p": 0.5939,
      "odds": 1.49
     },
     {
@@ -397,8 +397,8 @@
      "note": "QB: Josh Allen vs Caleb Williams",
      "pick": "Gana Buffalo",
      "key": "ml:H",
-     "p": 0.5835,
-     "odds": 1.685
+     "p": 0.5847,
+     "odds": 1.68
     },
     {
      "sport": "nfl",
@@ -411,7 +411,7 @@
      "note": "QB: J.J. McCarthy vs Shedeur Sanders",
      "pick": "Más de 39.5 puntos",
      "key": "ou:o:39.5",
-     "p": 0.5813,
+     "p": 0.5825,
      "odds": 1.909
     },
     {
@@ -425,7 +425,7 @@
      "note": "QB: Jordan Love vs Kyle McCord",
      "pick": "Miami +13.5",
      "key": "sp:A:13.5",
-     "p": 0.5756,
+     "p": 0.5741,
      "odds": 1.877
     }
    ],
@@ -460,8 +460,8 @@
      "note": "QB: Joe Milton III vs Sam Darnold",
      "pick": "Gana Seattle",
      "key": "ml:A",
-     "p": 0.8348,
-     "odds": 1.161
+     "p": 0.8337,
+     "odds": 1.152
     },
     {
      "sport": "nfl",
@@ -474,7 +474,7 @@
      "note": "QB: Jordan Love vs Kyle McCord",
      "pick": "Gana Green Bay",
      "key": "ml:H",
-     "p": 0.7932,
+     "p": 0.7943,
      "odds": 1.102
     },
     {
@@ -488,8 +488,8 @@
      "note": "QB: Justin Herbert vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.775,
-     "odds": 1.145
+     "p": 0.7738,
+     "odds": 1.143
     },
     {
      "sport": "nfl",
@@ -502,7 +502,7 @@
      "note": "QB: Fernando Mendoza vs Bo Nix",
      "pick": "Gana Denver",
      "key": "ml:A",
-     "p": 0.7585,
+     "p": 0.7564,
      "odds": 1.327
     },
     {
@@ -516,7 +516,7 @@
      "note": "QB: Patrick Mahomes vs Tommy DeVito",
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
-     "p": 0.7356,
+     "p": 0.7338,
      "odds": 1.917
     },
     {
@@ -528,24 +528,10 @@
      "home": "Pittsburgh",
      "away": "Baltimore",
      "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 39.5 puntos",
-     "key": "ou:o:39.5",
-     "p": 0.6843,
+     "pick": "Más de 38.5 puntos",
+     "key": "ou:o:38.5",
+     "p": 0.6886,
      "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6701,
-     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -558,8 +544,22 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.666,
+     "p": 0.668,
      "odds": 1.855
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Indianapolis +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.6664,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -572,22 +572,8 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.664,
+     "p": 0.6654,
      "odds": 1.329
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_JAX_HOU",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Houston",
-     "away": "Jacksonville",
-     "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Menos de 47.5 puntos",
-     "key": "ou:u:47.5",
-     "p": 0.6296,
-     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -600,8 +586,22 @@
      "note": "QB: Matthew Stafford vs Dak Prescott",
      "pick": "Gana LA Rams",
      "key": "ml:H",
-     "p": 0.6286,
-     "odds": 1.465
+     "p": 0.6302,
+     "odds": 1.461
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_JAX_HOU",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Houston",
+     "away": "Jacksonville",
+     "note": "QB: C.J. Stroud vs Trevor Lawrence",
+     "pick": "Jacksonville +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.63,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -614,7 +614,7 @@
      "note": "QB: Jayden Daniels vs Andy Dalton",
      "pick": "Gana Washington",
      "key": "ml:H",
-     "p": 0.6213,
+     "p": 0.6242,
      "odds": 1.4
     },
     {
@@ -628,8 +628,8 @@
      "note": "QB: Kirk Cousins vs Jared Goff",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.6065,
-     "odds": 1.513
+     "p": 0.6081,
+     "odds": 1.503
     },
     {
      "sport": "nfl",
@@ -642,7 +642,7 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5963,
+     "p": 0.5939,
      "odds": 1.49
     },
     {
@@ -656,8 +656,8 @@
      "note": "QB: Josh Allen vs Caleb Williams",
      "pick": "Gana Buffalo",
      "key": "ml:H",
-     "p": 0.5835,
-     "odds": 1.685
+     "p": 0.5847,
+     "odds": 1.68
     },
     {
      "sport": "nfl",
@@ -670,7 +670,7 @@
      "note": "QB: J.J. McCarthy vs Shedeur Sanders",
      "pick": "Más de 39.5 puntos",
      "key": "ou:o:39.5",
-     "p": 0.5813,
+     "p": 0.5825,
      "odds": 1.909
     }
    ],
@@ -686,7 +686,7 @@
      "note": "QB: Patrick Mahomes vs Tommy DeVito",
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
-     "p": 0.7356,
+     "p": 0.7338,
      "odds": 1.917
     },
     {
@@ -698,24 +698,10 @@
      "home": "Pittsburgh",
      "away": "Baltimore",
      "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 39.5 puntos",
-     "key": "ou:o:39.5",
-     "p": 0.6843,
+     "pick": "Más de 38.5 puntos",
+     "key": "ou:o:38.5",
+     "p": 0.6886,
      "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6701,
-     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -728,8 +714,22 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.666,
+     "p": 0.668,
      "odds": 1.855
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Indianapolis +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.6664,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -742,22 +742,8 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.664,
+     "p": 0.6654,
      "odds": 1.329
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_JAX_HOU",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Houston",
-     "away": "Jacksonville",
-     "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Menos de 47.5 puntos",
-     "key": "ou:u:47.5",
-     "p": 0.6296,
-     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -770,8 +756,22 @@
      "note": "QB: Matthew Stafford vs Dak Prescott",
      "pick": "Gana LA Rams",
      "key": "ml:H",
-     "p": 0.6286,
-     "odds": 1.465
+     "p": 0.6302,
+     "odds": 1.461
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_JAX_HOU",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Houston",
+     "away": "Jacksonville",
+     "note": "QB: C.J. Stroud vs Trevor Lawrence",
+     "pick": "Jacksonville +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.63,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -784,7 +784,7 @@
      "note": "QB: Jayden Daniels vs Andy Dalton",
      "pick": "Gana Washington",
      "key": "ml:H",
-     "p": 0.6213,
+     "p": 0.6242,
      "odds": 1.4
     },
     {
@@ -798,7 +798,7 @@
      "note": "QB: Fernando Mendoza vs Bo Nix",
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
-     "p": 0.6086,
+     "p": 0.6103,
      "odds": 1.971
     },
     {
@@ -812,8 +812,8 @@
      "note": "QB: Kirk Cousins vs Jared Goff",
      "pick": "Gana Minnesota",
      "key": "ml:H",
-     "p": 0.6065,
-     "odds": 1.513
+     "p": 0.6081,
+     "odds": 1.503
     },
     {
      "sport": "nfl",
@@ -826,7 +826,7 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5963,
+     "p": 0.5939,
      "odds": 1.49
     },
     {
@@ -840,8 +840,8 @@
      "note": "QB: Josh Allen vs Caleb Williams",
      "pick": "Gana Buffalo",
      "key": "ml:H",
-     "p": 0.5835,
-     "odds": 1.685
+     "p": 0.5847,
+     "odds": 1.68
     },
     {
      "sport": "nfl",
@@ -854,7 +854,7 @@
      "note": "QB: J.J. McCarthy vs Shedeur Sanders",
      "pick": "Más de 39.5 puntos",
      "key": "ou:o:39.5",
-     "p": 0.5813,
+     "p": 0.5825,
      "odds": 1.909
     },
     {
@@ -868,7 +868,7 @@
      "note": "QB: Jordan Love vs Kyle McCord",
      "pick": "Miami +13.5",
      "key": "sp:A:13.5",
-     "p": 0.5756,
+     "p": 0.5741,
      "odds": 1.877
     }
    ],
@@ -16939,14 +16939,14 @@
      "key": "ml:H",
      "p": 0.6785,
      "odds": 1.38,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "27-9"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.38,
    "value": false,
-   "pnl": null
+   "pnl": 0.38
   },
   {
    "sport": "nfl",
@@ -17068,8 +17068,8 @@
      "key": "ml:H",
      "p": 0.6785,
      "odds": 1.38,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "27-9"
     },
     {
      "sport": "nfl",
@@ -18173,8 +18173,8 @@
      "key": "ml:H",
      "p": 0.6811,
      "odds": 1.316,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "27-9"
     },
     {
      "sport": "nfl",
@@ -18330,14 +18330,14 @@
      "key": "ml:H",
      "p": 0.6811,
      "odds": 1.333,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "27-9"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 2.085,
    "value": false,
-   "pnl": null
+   "pnl": 1.085
   },
   {
    "sport": "nfl",
@@ -19668,8 +19668,8 @@
      "key": "ml:H",
      "p": 0.681,
      "odds": 1.352,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "27-9"
     },
     {
      "sport": "nfl",
@@ -19781,8 +19781,8 @@
      "key": "ml:H",
      "p": 0.6845,
      "odds": 1.353,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "27-9"
     },
     {
      "sport": "nfl",
@@ -19950,8 +19950,8 @@
      "key": "ml:H",
      "p": 0.6844,
      "odds": 1.366,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "27-9"
     },
     {
      "sport": "nfl",
@@ -20052,7 +20052,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.87,
+   "value": true,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -20108,26 +20111,85 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": 6.66,
+   "value": true,
+   "pnl": null
+  },
+  {
+   "sport": "nfl",
+   "type": "parlay_mid",
+   "made": "2026-12-15",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_15_NE_KC",
+     "date": "2026-12-21",
+     "kickoff": "2026-12-22T01:15:00Z",
+     "league": "NFL",
+     "home": "Kansas City",
+     "away": "New England",
+     "note": "QB: Patrick Mahomes vs Tommy DeVito",
+     "pick": "New England +10.5",
+     "key": "sp:A:10.5",
+     "p": 0.7338,
+     "odds": 1.917,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 38.5 puntos",
+     "key": "ou:o:38.5",
+     "p": 0.6886,
+     "odds": 1.909,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_NYJ_ARI",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T21:05:00Z",
+     "league": "NFL",
+     "home": "Arizona",
+     "away": "NY Jets",
+     "note": "QB: Kedon Slovis vs Geno Smith",
+     "pick": "Arizona +3.5",
+     "key": "sp:H:3.5",
+     "p": 0.668,
+     "odds": 1.855,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
  "record_summary": {
   "todas": {
    "singles": {
-    "ganado": 270,
+    "ganado": 271,
     "perdido": 60,
-    "pendiente": 12,
-    "bets": 160,
-    "profit": -6.84,
+    "pendiente": 11,
+    "bets": 161,
+    "profit": -6.46,
     "value_bets": 39,
     "value_profit": -7.09
    },
    "parlays": {
-    "ganado": 94,
+    "ganado": 95,
     "perdido": 86,
     "pendiente": 9,
-    "bets": 83,
-    "profit": 11.39,
+    "bets": 84,
+    "profit": 12.47,
     "value_bets": 53,
     "value_profit": 8.79
    }
@@ -20174,18 +20236,18 @@
   },
   "nfl": {
    "singles": {
-    "ganado": 47,
+    "ganado": 48,
     "perdido": 26,
-    "pendiente": 12,
-    "bets": 73,
-    "profit": -5.36,
+    "pendiente": 11,
+    "bets": 74,
+    "profit": -4.98,
     "value_bets": 39,
     "value_profit": -7.09
    },
    "parlays": {
     "ganado": 25,
     "perdido": 32,
-    "pendiente": 8,
+    "pendiente": 9,
     "bets": 57,
     "profit": 7.2,
     "value_bets": 48,

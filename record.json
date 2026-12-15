@@ -16055,14 +16055,14 @@
     "key": "ml:H",
     "p": 0.6785,
     "odds": 1.38,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "27-9"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.38,
   "value": false,
-  "pnl": null
+  "pnl": 0.38
  },
  {
   "sport": "nfl",
@@ -16184,8 +16184,8 @@
     "key": "ml:H",
     "p": 0.6785,
     "odds": 1.38,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "27-9"
    },
    {
     "sport": "nfl",
@@ -17289,8 +17289,8 @@
     "key": "ml:H",
     "p": 0.6811,
     "odds": 1.316,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "27-9"
    },
    {
     "sport": "nfl",
@@ -17446,14 +17446,14 @@
     "key": "ml:H",
     "p": 0.6811,
     "odds": 1.333,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "27-9"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 2.085,
   "value": false,
-  "pnl": null
+  "pnl": 1.085
  },
  {
   "sport": "nfl",
@@ -18784,8 +18784,8 @@
     "key": "ml:H",
     "p": 0.681,
     "odds": 1.352,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "27-9"
    },
    {
     "sport": "nfl",
@@ -18897,8 +18897,8 @@
     "key": "ml:H",
     "p": 0.6845,
     "odds": 1.353,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "27-9"
    },
    {
     "sport": "nfl",
@@ -19066,8 +19066,8 @@
     "key": "ml:H",
     "p": 0.6844,
     "odds": 1.366,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "27-9"
    },
    {
     "sport": "nfl",
@@ -19168,7 +19168,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.87,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -19220,6 +19223,65 @@
     "key": "sp:A:1.5",
     "p": 0.6701,
     "odds": 1.82,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 6.66,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7338,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_BAL_PIT",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "league": "NFL",
+    "home": "Pittsburgh",
+    "away": "Baltimore",
+    "note": "QB: Mason Rudolph vs Jacoby Brissett",
+    "pick": "Más de 38.5 puntos",
+    "key": "ou:o:38.5",
+    "p": 0.6886,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NYJ_ARI",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "NY Jets",
+    "note": "QB: Kedon Slovis vs Geno Smith",
+    "pick": "Arizona +3.5",
+    "key": "sp:H:3.5",
+    "p": 0.668,
+    "odds": 1.855,
     "status": "pendiente",
     "score": null
    }
