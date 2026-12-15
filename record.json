@@ -19286,6 +19286,315 @@
     "score": null
    }
   ],
+  "status": "pendiente",
+  "odds": 6.788,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Dunfermline",
+    "away": "Morton",
+    "pick": "Dunfermline o empate",
+    "key": "1X",
+    "p": 0.8616,
+    "odds": 1.011,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-16",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "league": "Grecia",
+    "home": "Atromitos",
+    "away": "AEK",
+    "pick": "AEK o empate",
+    "key": "X2",
+    "p": 0.8387,
+    "odds": 1.087,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "League One",
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8381,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "League One",
+    "home": "Doncaster",
+    "away": "Oxford",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.81,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-17",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "league": "League Two",
+    "home": "Crewe",
+    "away": "Salford",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7464,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "League Two",
+    "home": "Colchester",
+    "away": "Port Vale",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7163,
+    "odds": 1.278,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "League One",
+    "home": "Peterboro",
+    "away": "Notts County",
+    "pick": "Notts County o empate",
+    "key": "X2",
+    "p": 0.696,
+    "odds": 1.566,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Dunfermline",
+    "away": "Morton",
+    "pick": "Dunfermline o empate",
+    "key": "1X",
+    "p": 0.8616,
+    "odds": 1.011,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-16",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "league": "Grecia",
+    "home": "Atromitos",
+    "away": "AEK",
+    "pick": "AEK o empate",
+    "key": "X2",
+    "p": 0.8387,
+    "odds": 1.087,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "League One",
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8381,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-16",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "league": "Grecia",
+    "home": "Atromitos",
+    "away": "AEK",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7475,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-17",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "league": "League Two",
+    "home": "Crewe",
+    "away": "Salford",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7464,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-15",
+    "kickoff": "2026-12-15T19:45:00Z",
+    "league": "League Two",
+    "home": "Colchester",
+    "away": "Port Vale",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7163,
+    "odds": 1.278,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-15",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-16",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "league": "Grecia",
+    "home": "Atromitos",
+    "away": "AEK",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7475,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-17",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "league": "League Two",
+    "home": "Crewe",
+    "away": "Salford",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7464,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7338,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
   "status": "pendiente"
  }
 ]
