@@ -1,23 +1,11 @@
 {
- "generated_at": "2026-12-14T07:22:57Z",
+ "generated_at": "2026-12-15T03:02:08Z",
  "legs": 3,
  "sports": {
   "todas": {
    "name": "Recomendaciones",
-   "matches": 26,
+   "matches": 16,
    "top": [
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Serie A",
-     "home": "Juventus",
-     "away": "Monza",
-     "pick": "Juventus o empate",
-     "key": "1X",
-     "p": 0.8405,
-     "odds": 1.086
-    },
     {
      "sport": "nfl",
      "id": "2026_15_SEA_PHI",
@@ -29,44 +17,8 @@
      "note": "QB: Joe Milton III vs Sam Darnold",
      "pick": "Gana Seattle",
      "key": "ml:A",
-     "p": 0.8349,
-     "odds": 1.199
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Turquía",
-     "home": "Gaziantep",
-     "away": "Besiktas",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8184,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Sp Braga",
-     "pick": "Benfica o empate",
-     "key": "1X",
-     "p": 0.8047,
-     "odds": 1.09
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Grecia",
-     "home": "Kifisia",
-     "away": "OFI Crete",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8017,
-     "odds": null
+     "p": 0.8348,
+     "odds": 1.161
     },
     {
      "sport": "nfl",
@@ -79,20 +31,8 @@
      "note": "QB: Jordan Love vs Kyle McCord",
      "pick": "Gana Green Bay",
      "key": "ml:H",
-     "p": 0.7933,
-     "odds": 1.088
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Eldense",
-     "away": "Andorra",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7812,
-     "odds": null
+     "p": 0.7932,
+     "odds": 1.102
     },
     {
      "sport": "nfl",
@@ -105,20 +45,8 @@
      "note": "QB: Justin Herbert vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.7751,
-     "odds": 1.106
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:30:00Z",
-     "league": "Serie A",
-     "home": "Atalanta",
-     "away": "Genoa",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7723,
-     "odds": 1.245
+     "p": 0.775,
+     "odds": 1.145
     },
     {
      "sport": "nfl",
@@ -131,20 +59,8 @@
      "note": "QB: Fernando Mendoza vs Bo Nix",
      "pick": "Gana Denver",
      "key": "ml:A",
-     "p": 0.7586,
-     "odds": 1.405
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Ligue 2",
-     "home": "Sochaux",
-     "away": "Montpellier",
-     "pick": "Montpellier o empate",
-     "key": "X2",
-     "p": 0.75,
-     "odds": 1.229
+     "p": 0.7585,
+     "odds": 1.327
     },
     {
      "sport": "nfl",
@@ -158,45 +74,21 @@
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
      "p": 0.7356,
-     "odds": 1.909
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "Premier League",
-     "home": "Hull",
-     "away": "Tottenham",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7249,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Celta",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.6997,
-     "odds": 1.335
+     "odds": 1.917
     },
     {
      "sport": "nfl",
-     "id": "2026_14_PIT_JAX",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-15T01:15:00Z",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
      "league": "NFL",
-     "home": "Jacksonville",
-     "away": "Pittsburgh",
-     "note": "QB: Trevor Lawrence vs Mason Rudolph",
-     "pick": "Gana Jacksonville",
-     "key": "ml:H",
-     "p": 0.6844,
-     "odds": 1.366
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6843,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -209,8 +101,8 @@
      "note": "QB: Cam Ward vs Anthony Richardson",
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
-     "p": 0.6703,
-     "odds": 1.855
+     "p": 0.6701,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -223,8 +115,8 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.6661,
-     "odds": 1.847
+     "p": 0.666,
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -237,22 +129,8 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.6641,
-     "odds": 1.365
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.6583,
-     "odds": 1.971
+     "p": 0.664,
+     "odds": 1.329
     },
     {
      "sport": "nfl",
@@ -265,8 +143,8 @@
      "note": "QB: C.J. Stroud vs Trevor Lawrence",
      "pick": "Menos de 47.5 puntos",
      "key": "ou:u:47.5",
-     "p": 0.6297,
-     "odds": 1.862
+     "p": 0.6296,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -279,8 +157,8 @@
      "note": "QB: Matthew Stafford vs Dak Prescott",
      "pick": "Gana LA Rams",
      "key": "ml:H",
-     "p": 0.6288,
-     "odds": 1.463
+     "p": 0.6286,
+     "odds": 1.465
     },
     {
      "sport": "nfl",
@@ -293,8 +171,8 @@
      "note": "QB: Jayden Daniels vs Andy Dalton",
      "pick": "Gana Washington",
      "key": "ml:H",
-     "p": 0.6214,
-     "odds": 1.397
+     "p": 0.6213,
+     "odds": 1.4
     },
     {
      "sport": "nfl",
@@ -305,24 +183,10 @@
      "home": "Minnesota",
      "away": "Detroit",
      "note": "QB: Kirk Cousins vs Jared Goff",
-     "pick": "Menos de 46.5 puntos",
-     "key": "ou:u:46.5",
-     "p": 0.6104,
-     "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_CLE_NYG",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "NY Giants",
-     "away": "Cleveland",
-     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6093,
-     "odds": 1.893
+     "pick": "Gana Minnesota",
+     "key": "ml:H",
+     "p": 0.6065,
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -335,8 +199,8 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5964,
-     "odds": 1.503
+     "p": 0.5963,
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -350,7 +214,21 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5835,
-     "odds": 1.709
+     "odds": 1.685
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_CLE_NYG",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "NY Giants",
+     "away": "Cleveland",
+     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.5813,
+     "odds": 1.909
     }
    ],
    "mid": [
@@ -366,81 +244,21 @@
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
      "p": 0.7356,
-     "odds": 1.909
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "Premier League",
-     "home": "Hull",
-     "away": "Tottenham",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7249,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Ligue 2",
-     "home": "Sochaux",
-     "away": "Montpellier",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7232,
-     "odds": 1.258
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Grecia",
-     "home": "Kifisia",
-     "away": "OFI Crete",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7215,
-     "odds": 1.266
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Celta",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.6997,
-     "odds": 1.335
+     "odds": 1.917
     },
     {
      "sport": "nfl",
-     "id": "2026_14_PIT_JAX",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-15T01:15:00Z",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
      "league": "NFL",
-     "home": "Jacksonville",
-     "away": "Pittsburgh",
-     "note": "QB: Trevor Lawrence vs Mason Rudolph",
-     "pick": "Gana Jacksonville",
-     "key": "ml:H",
-     "p": 0.6844,
-     "odds": 1.366
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Eldense",
-     "away": "Andorra",
-     "pick": "Eldense o empate",
-     "key": "1X",
-     "p": 0.6709,
-     "odds": 1.35
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6843,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -453,8 +271,8 @@
      "note": "QB: Cam Ward vs Anthony Richardson",
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
-     "p": 0.6703,
-     "odds": 1.855
+     "p": 0.6701,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -467,8 +285,8 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.6661,
-     "odds": 1.847
+     "p": 0.666,
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -481,34 +299,50 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.6641,
-     "odds": 1.365
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Serie A",
-     "home": "Juventus",
-     "away": "Monza",
-     "pick": "Gana Juventus",
-     "key": "1",
-     "p": 0.6592,
-     "odds": 1.41
+     "p": 0.664,
+     "odds": 1.329
     },
     {
      "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
+     "id": "2026_15_JAX_HOU",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T18:00:00Z",
      "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.6583,
-     "odds": 1.971
+     "home": "Houston",
+     "away": "Jacksonville",
+     "note": "QB: C.J. Stroud vs Trevor Lawrence",
+     "pick": "Menos de 47.5 puntos",
+     "key": "ou:u:47.5",
+     "p": 0.6296,
+     "odds": 1.87
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_DAL_LA",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T21:25:00Z",
+     "league": "NFL",
+     "home": "LA Rams",
+     "away": "Dallas",
+     "note": "QB: Matthew Stafford vs Dak Prescott",
+     "pick": "Gana LA Rams",
+     "key": "ml:H",
+     "p": 0.6286,
+     "odds": 1.465
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_ATL_WAS",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Washington",
+     "away": "Atlanta",
+     "note": "QB: Jayden Daniels vs Andy Dalton",
+     "pick": "Gana Washington",
+     "key": "ml:H",
+     "p": 0.6213,
+     "odds": 1.4
     },
     {
      "sport": "nfl",
@@ -519,52 +353,10 @@
      "home": "Las Vegas",
      "away": "Denver",
      "note": "QB: Fernando Mendoza vs Bo Nix",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6361,
-     "odds": 1.917
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_JAX_HOU",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Houston",
-     "away": "Jacksonville",
-     "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Menos de 47.5 puntos",
-     "key": "ou:u:47.5",
-     "p": 0.6297,
-     "odds": 1.862
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_DAL_LA",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T21:25:00Z",
-     "league": "NFL",
-     "home": "LA Rams",
-     "away": "Dallas",
-     "note": "QB: Matthew Stafford vs Dak Prescott",
-     "pick": "Gana LA Rams",
-     "key": "ml:H",
-     "p": 0.6288,
-     "odds": 1.463
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_ATL_WAS",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Washington",
-     "away": "Atlanta",
-     "note": "QB: Jayden Daniels vs Andy Dalton",
-     "pick": "Gana Washington",
-     "key": "ml:H",
-     "p": 0.6214,
-     "odds": 1.397
+     "pick": "Más de 45.5 puntos",
+     "key": "ou:o:45.5",
+     "p": 0.6086,
+     "odds": 1.971
     },
     {
      "sport": "nfl",
@@ -575,48 +367,10 @@
      "home": "Minnesota",
      "away": "Detroit",
      "note": "QB: Kirk Cousins vs Jared Goff",
-     "pick": "Menos de 46.5 puntos",
-     "key": "ou:u:46.5",
-     "p": 0.6104,
-     "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_CLE_NYG",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "NY Giants",
-     "away": "Cleveland",
-     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6093,
-     "odds": 1.893
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Sp Braga",
-     "pick": "Gana Benfica",
-     "key": "1",
-     "p": 0.5975,
-     "odds": 1.44
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Turquía",
-     "home": "Gaziantep",
-     "away": "Besiktas",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.5974,
-     "odds": 1.48
+     "pick": "Gana Minnesota",
+     "key": "ml:H",
+     "p": 0.6065,
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -629,50 +383,8 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5964,
-     "odds": 1.503
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_MIA_GB",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Green Bay",
-     "away": "Miami",
-     "note": "QB: Jordan Love vs Kyle McCord",
-     "pick": "Miami +14",
-     "key": "sp:A:14",
-     "p": 0.59,
-     "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_SEA_PHI",
-     "date": "2026-12-19",
-     "kickoff": "2026-12-19T22:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Seattle",
-     "note": "QB: Joe Milton III vs Sam Darnold",
-     "pick": "Seattle -10",
-     "key": "sp:A:-10",
-     "p": 0.5897,
-     "odds": 1.943
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_SF_LAC",
-     "date": "2026-12-17",
-     "kickoff": "2026-12-18T01:15:00Z",
-     "league": "NFL",
-     "home": "LA Chargers",
-     "away": "San Francisco",
-     "note": "QB: Justin Herbert vs Brock Purdy",
-     "pick": "Más de 47.5 puntos",
-     "key": "ou:o:47.5",
-     "p": 0.5896,
-     "odds": 1.917
+     "p": 0.5963,
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -686,222 +398,44 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5835,
-     "odds": 1.709
+     "odds": 1.685
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_CLE_NYG",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "NY Giants",
+     "away": "Cleveland",
+     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.5813,
+     "odds": 1.909
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_MIA_GB",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Green Bay",
+     "away": "Miami",
+     "note": "QB: Jordan Love vs Kyle McCord",
+     "pick": "Miami +13.5",
+     "key": "sp:A:13.5",
+     "p": 0.5756,
+     "odds": 1.877
     }
    ],
    "status": null
   },
   "futbol": {
    "name": "Fútbol",
-   "matches": 9,
-   "top": [
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Serie A",
-     "home": "Juventus",
-     "away": "Monza",
-     "pick": "Juventus o empate",
-     "key": "1X",
-     "p": 0.8405,
-     "odds": 1.086
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Turquía",
-     "home": "Gaziantep",
-     "away": "Besiktas",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8184,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Sp Braga",
-     "pick": "Benfica o empate",
-     "key": "1X",
-     "p": 0.8047,
-     "odds": 1.09
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Grecia",
-     "home": "Kifisia",
-     "away": "OFI Crete",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.8017,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Eldense",
-     "away": "Andorra",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7812,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:30:00Z",
-     "league": "Serie A",
-     "home": "Atalanta",
-     "away": "Genoa",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7723,
-     "odds": 1.245
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Ligue 2",
-     "home": "Sochaux",
-     "away": "Montpellier",
-     "pick": "Montpellier o empate",
-     "key": "X2",
-     "p": 0.75,
-     "odds": 1.229
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "Premier League",
-     "home": "Hull",
-     "away": "Tottenham",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7249,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Celta",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.6997,
-     "odds": 1.335
-    }
-   ],
-   "mid": [
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "Premier League",
-     "home": "Hull",
-     "away": "Tottenham",
-     "pick": "Más de 1.5 goles",
-     "key": "o1.5",
-     "p": 0.7249,
-     "odds": null
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Ligue 2",
-     "home": "Sochaux",
-     "away": "Montpellier",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7232,
-     "odds": 1.258
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Grecia",
-     "home": "Kifisia",
-     "away": "OFI Crete",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.7215,
-     "odds": 1.266
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:00:00Z",
-     "league": "LaLiga",
-     "home": "Espanol",
-     "away": "Celta",
-     "pick": "No hay empate",
-     "key": "12",
-     "p": 0.6997,
-     "odds": 1.335
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:30:00Z",
-     "league": "LaLiga 2",
-     "home": "Eldense",
-     "away": "Andorra",
-     "pick": "Eldense o empate",
-     "key": "1X",
-     "p": 0.6709,
-     "odds": 1.35
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T19:45:00Z",
-     "league": "Serie A",
-     "home": "Juventus",
-     "away": "Monza",
-     "pick": "Gana Juventus",
-     "key": "1",
-     "p": 0.6592,
-     "odds": 1.41
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T20:15:00Z",
-     "league": "Portugal",
-     "home": "Benfica",
-     "away": "Sp Braga",
-     "pick": "Gana Benfica",
-     "key": "1",
-     "p": 0.5975,
-     "odds": 1.44
-    },
-    {
-     "sport": "futbol",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-14T17:00:00Z",
-     "league": "Turquía",
-     "home": "Gaziantep",
-     "away": "Besiktas",
-     "pick": "Más de 2.5 goles",
-     "key": "o2.5",
-     "p": 0.5974,
-     "odds": 1.48
-    }
-   ],
+   "matches": 0,
+   "top": [],
+   "mid": [],
    "status": null
   },
   "champions": {
@@ -913,7 +447,7 @@
   },
   "nfl": {
    "name": "NFL",
-   "matches": 17,
+   "matches": 16,
    "top": [
     {
      "sport": "nfl",
@@ -926,8 +460,8 @@
      "note": "QB: Joe Milton III vs Sam Darnold",
      "pick": "Gana Seattle",
      "key": "ml:A",
-     "p": 0.8349,
-     "odds": 1.199
+     "p": 0.8348,
+     "odds": 1.161
     },
     {
      "sport": "nfl",
@@ -940,8 +474,8 @@
      "note": "QB: Jordan Love vs Kyle McCord",
      "pick": "Gana Green Bay",
      "key": "ml:H",
-     "p": 0.7933,
-     "odds": 1.088
+     "p": 0.7932,
+     "odds": 1.102
     },
     {
      "sport": "nfl",
@@ -954,8 +488,8 @@
      "note": "QB: Justin Herbert vs Brock Purdy",
      "pick": "Gana San Francisco",
      "key": "ml:A",
-     "p": 0.7751,
-     "odds": 1.106
+     "p": 0.775,
+     "odds": 1.145
     },
     {
      "sport": "nfl",
@@ -968,8 +502,8 @@
      "note": "QB: Fernando Mendoza vs Bo Nix",
      "pick": "Gana Denver",
      "key": "ml:A",
-     "p": 0.7586,
-     "odds": 1.405
+     "p": 0.7585,
+     "odds": 1.327
     },
     {
      "sport": "nfl",
@@ -983,21 +517,21 @@
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
      "p": 0.7356,
-     "odds": 1.909
+     "odds": 1.917
     },
     {
      "sport": "nfl",
-     "id": "2026_14_PIT_JAX",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-15T01:15:00Z",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
      "league": "NFL",
-     "home": "Jacksonville",
-     "away": "Pittsburgh",
-     "note": "QB: Trevor Lawrence vs Mason Rudolph",
-     "pick": "Gana Jacksonville",
-     "key": "ml:H",
-     "p": 0.6844,
-     "odds": 1.366
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6843,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -1010,8 +544,8 @@
      "note": "QB: Cam Ward vs Anthony Richardson",
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
-     "p": 0.6703,
-     "odds": 1.855
+     "p": 0.6701,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -1024,8 +558,8 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.6661,
-     "odds": 1.847
+     "p": 0.666,
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -1038,22 +572,8 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.6641,
-     "odds": 1.365
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.6583,
-     "odds": 1.971
+     "p": 0.664,
+     "odds": 1.329
     },
     {
      "sport": "nfl",
@@ -1066,8 +586,8 @@
      "note": "QB: C.J. Stroud vs Trevor Lawrence",
      "pick": "Menos de 47.5 puntos",
      "key": "ou:u:47.5",
-     "p": 0.6297,
-     "odds": 1.862
+     "p": 0.6296,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -1080,8 +600,8 @@
      "note": "QB: Matthew Stafford vs Dak Prescott",
      "pick": "Gana LA Rams",
      "key": "ml:H",
-     "p": 0.6288,
-     "odds": 1.463
+     "p": 0.6286,
+     "odds": 1.465
     },
     {
      "sport": "nfl",
@@ -1094,8 +614,8 @@
      "note": "QB: Jayden Daniels vs Andy Dalton",
      "pick": "Gana Washington",
      "key": "ml:H",
-     "p": 0.6214,
-     "odds": 1.397
+     "p": 0.6213,
+     "odds": 1.4
     },
     {
      "sport": "nfl",
@@ -1106,24 +626,10 @@
      "home": "Minnesota",
      "away": "Detroit",
      "note": "QB: Kirk Cousins vs Jared Goff",
-     "pick": "Menos de 46.5 puntos",
-     "key": "ou:u:46.5",
-     "p": 0.6104,
-     "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_CLE_NYG",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "NY Giants",
-     "away": "Cleveland",
-     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6093,
-     "odds": 1.893
+     "pick": "Gana Minnesota",
+     "key": "ml:H",
+     "p": 0.6065,
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -1136,8 +642,8 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5964,
-     "odds": 1.503
+     "p": 0.5963,
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -1151,7 +657,21 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5835,
-     "odds": 1.709
+     "odds": 1.685
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_CLE_NYG",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "NY Giants",
+     "away": "Cleveland",
+     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.5813,
+     "odds": 1.909
     }
    ],
    "mid": [
@@ -1167,21 +687,21 @@
      "pick": "New England +10.5",
      "key": "sp:A:10.5",
      "p": 0.7356,
-     "odds": 1.909
+     "odds": 1.917
     },
     {
      "sport": "nfl",
-     "id": "2026_14_PIT_JAX",
-     "date": "2026-12-14",
-     "kickoff": "2026-12-15T01:15:00Z",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
      "league": "NFL",
-     "home": "Jacksonville",
-     "away": "Pittsburgh",
-     "note": "QB: Trevor Lawrence vs Mason Rudolph",
-     "pick": "Gana Jacksonville",
-     "key": "ml:H",
-     "p": 0.6844,
-     "odds": 1.366
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6843,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -1194,8 +714,8 @@
      "note": "QB: Cam Ward vs Anthony Richardson",
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
-     "p": 0.6703,
-     "odds": 1.855
+     "p": 0.6701,
+     "odds": 1.82
     },
     {
      "sport": "nfl",
@@ -1208,8 +728,8 @@
      "note": "QB: Kedon Slovis vs Geno Smith",
      "pick": "Arizona +3.5",
      "key": "sp:H:3.5",
-     "p": 0.6661,
-     "odds": 1.847
+     "p": 0.666,
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -1222,36 +742,8 @@
      "note": "QB: Baker Mayfield vs Spencer Rattler",
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
-     "p": 0.6641,
-     "odds": 1.365
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.6583,
-     "odds": 1.971
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_DEN_LV",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T21:25:00Z",
-     "league": "NFL",
-     "home": "Las Vegas",
-     "away": "Denver",
-     "note": "QB: Fernando Mendoza vs Bo Nix",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6361,
-     "odds": 1.917
+     "p": 0.664,
+     "odds": 1.329
     },
     {
      "sport": "nfl",
@@ -1264,8 +756,8 @@
      "note": "QB: C.J. Stroud vs Trevor Lawrence",
      "pick": "Menos de 47.5 puntos",
      "key": "ou:u:47.5",
-     "p": 0.6297,
-     "odds": 1.862
+     "p": 0.6296,
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -1278,8 +770,8 @@
      "note": "QB: Matthew Stafford vs Dak Prescott",
      "pick": "Gana LA Rams",
      "key": "ml:H",
-     "p": 0.6288,
-     "odds": 1.463
+     "p": 0.6286,
+     "odds": 1.465
     },
     {
      "sport": "nfl",
@@ -1292,8 +784,22 @@
      "note": "QB: Jayden Daniels vs Andy Dalton",
      "pick": "Gana Washington",
      "key": "ml:H",
-     "p": 0.6214,
-     "odds": 1.397
+     "p": 0.6213,
+     "odds": 1.4
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_DEN_LV",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T21:25:00Z",
+     "league": "NFL",
+     "home": "Las Vegas",
+     "away": "Denver",
+     "note": "QB: Fernando Mendoza vs Bo Nix",
+     "pick": "Más de 45.5 puntos",
+     "key": "ou:o:45.5",
+     "p": 0.6086,
+     "odds": 1.971
     },
     {
      "sport": "nfl",
@@ -1304,24 +810,10 @@
      "home": "Minnesota",
      "away": "Detroit",
      "note": "QB: Kirk Cousins vs Jared Goff",
-     "pick": "Menos de 46.5 puntos",
-     "key": "ou:u:46.5",
-     "p": 0.6104,
-     "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_CLE_NYG",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "NY Giants",
-     "away": "Cleveland",
-     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6093,
-     "odds": 1.893
+     "pick": "Gana Minnesota",
+     "key": "ml:H",
+     "p": 0.6065,
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -1334,50 +826,8 @@
      "note": "QB: Bryce Young vs Joe Burrow",
      "pick": "Gana Cincinnati",
      "key": "ml:A",
-     "p": 0.5964,
-     "odds": 1.503
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_MIA_GB",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Green Bay",
-     "away": "Miami",
-     "note": "QB: Jordan Love vs Kyle McCord",
-     "pick": "Miami +14",
-     "key": "sp:A:14",
-     "p": 0.59,
-     "odds": 1.909
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_SEA_PHI",
-     "date": "2026-12-19",
-     "kickoff": "2026-12-19T22:00:00Z",
-     "league": "NFL",
-     "home": "Filadelfia",
-     "away": "Seattle",
-     "note": "QB: Joe Milton III vs Sam Darnold",
-     "pick": "Seattle -10",
-     "key": "sp:A:-10",
-     "p": 0.5897,
-     "odds": 1.943
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_SF_LAC",
-     "date": "2026-12-17",
-     "kickoff": "2026-12-18T01:15:00Z",
-     "league": "NFL",
-     "home": "LA Chargers",
-     "away": "San Francisco",
-     "note": "QB: Justin Herbert vs Brock Purdy",
-     "pick": "Más de 47.5 puntos",
-     "key": "ou:o:47.5",
-     "p": 0.5896,
-     "odds": 1.917
+     "p": 0.5963,
+     "odds": 1.49
     },
     {
      "sport": "nfl",
@@ -1391,7 +841,35 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5835,
-     "odds": 1.709
+     "odds": 1.685
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_CLE_NYG",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "NY Giants",
+     "away": "Cleveland",
+     "note": "QB: J.J. McCarthy vs Shedeur Sanders",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.5813,
+     "odds": 1.909
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_MIA_GB",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Green Bay",
+     "away": "Miami",
+     "note": "QB: Jordan Love vs Kyle McCord",
+     "pick": "Miami +13.5",
+     "key": "sp:A:13.5",
+     "p": 0.5756,
+     "odds": 1.877
     }
    ],
    "status": null
@@ -17961,8 +17439,8 @@
      "key": "12",
      "p": 0.7455,
      "odds": 1.202,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     },
     {
      "sport": "futbol",
@@ -17993,10 +17471,10 @@
      "score": "3-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.784,
    "value": false,
-   "pnl": null
+   "pnl": 0.784
   },
   {
    "sport": "champions",
@@ -18141,8 +17619,8 @@
      "key": "12",
      "p": 0.7455,
      "odds": 1.202,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     },
     {
      "sport": "futbol",
@@ -18180,11 +17658,11 @@
      "key": "o1.5",
      "p": 0.8183,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -18408,8 +17886,8 @@
      "key": "12",
      "p": 0.7455,
      "odds": 1.202,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     },
     {
      "sport": "futbol",
@@ -18440,10 +17918,10 @@
      "score": "2-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.794,
    "value": false,
-   "pnl": null
+   "pnl": 0.794
   },
   {
    "sport": "champions",
@@ -18795,11 +18273,11 @@
      "key": "o1.5",
      "p": 0.8185,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -18820,8 +18298,8 @@
      "key": "12",
      "p": 0.7456,
      "odds": 1.202,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     },
     {
      "sport": "nfl",
@@ -18963,14 +18441,14 @@
      "key": "1X",
      "p": 0.9502,
      "odds": 0.975,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 0.975,
    "value": false,
-   "pnl": null
+   "pnl": -0.025
   },
   {
    "sport": "futbol",
@@ -18988,14 +18466,14 @@
      "key": "X2",
      "p": 0.9302,
      "odds": 1.0,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-6"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.0,
    "value": false,
-   "pnl": null
+   "pnl": 0.0
   },
   {
    "sport": "futbol",
@@ -19013,11 +18491,11 @@
      "key": "o1.5",
      "p": 0.9257,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19038,11 +18516,11 @@
      "key": "o1.5",
      "p": 0.9236,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19063,11 +18541,11 @@
      "key": "o1.5",
      "p": 0.9042,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19088,14 +18566,14 @@
      "key": "1X",
      "p": 0.9014,
      "odds": 0.99,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 0.99,
    "value": false,
-   "pnl": null
+   "pnl": -0.01
   },
   {
    "sport": "futbol",
@@ -19113,11 +18591,11 @@
      "key": "o1.5",
      "p": 0.8994,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19138,14 +18616,14 @@
      "key": "1X",
      "p": 0.8966,
      "odds": 0.997,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "5-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 0.997,
    "value": false,
-   "pnl": null
+   "pnl": -0.003
   },
   {
    "sport": "futbol",
@@ -19163,11 +18641,11 @@
      "key": "o1.5",
      "p": 0.8908,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19188,11 +18666,11 @@
      "key": "o1.5",
      "p": 0.8815,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "6-5"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19213,8 +18691,8 @@
      "key": "1X",
      "p": 0.9502,
      "odds": 0.975,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-0"
     },
     {
      "sport": "futbol",
@@ -19227,8 +18705,8 @@
      "key": "X2",
      "p": 0.9302,
      "odds": 1.0,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-6"
     },
     {
      "sport": "futbol",
@@ -19241,11 +18719,11 @@
      "key": "o1.5",
      "p": 0.9257,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19266,8 +18744,8 @@
      "key": "o1.5",
      "p": 0.7496,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-3"
     },
     {
      "sport": "futbol",
@@ -19280,8 +18758,8 @@
      "key": "o1.5",
      "p": 0.7492,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-1"
     },
     {
      "sport": "futbol",
@@ -19294,11 +18772,11 @@
      "key": "o1.5",
      "p": 0.7489,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-4"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19346,14 +18824,14 @@
      "key": "1X",
      "p": 0.8709,
      "odds": 1.036,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-3"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.036,
    "value": false,
-   "pnl": null
+   "pnl": 0.036
   },
   {
    "sport": "futbol",
@@ -19371,11 +18849,11 @@
      "key": "o1.5",
      "p": 0.8685,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-3"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19396,8 +18874,8 @@
      "key": "1X",
      "p": 0.9502,
      "odds": 0.975,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-0"
     },
     {
      "sport": "futbol",
@@ -19410,8 +18888,8 @@
      "key": "o1.5",
      "p": 0.9257,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "4-1"
     },
     {
      "sport": "futbol",
@@ -19424,11 +18902,11 @@
      "key": "o1.5",
      "p": 0.9042,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19449,8 +18927,8 @@
      "key": "o1.5",
      "p": 0.7489,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-4"
     },
     {
      "sport": "futbol",
@@ -19463,8 +18941,8 @@
      "key": "o1.5",
      "p": 0.7488,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     },
     {
      "sport": "futbol",
@@ -19477,11 +18955,11 @@
      "key": "o1.5",
      "p": 0.7468,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19701,14 +19179,14 @@
      "key": "1X",
      "p": 0.8406,
      "odds": 1.086,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "1-2"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": 1.086,
    "value": false,
-   "pnl": null
+   "pnl": -1.0
   },
   {
    "sport": "futbol",
@@ -19726,11 +19204,11 @@
      "key": "o1.5",
      "p": 0.8184,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-3"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19751,14 +19229,14 @@
      "key": "1X",
      "p": 0.8047,
      "odds": 1.09,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.09,
    "value": false,
-   "pnl": null
+   "pnl": 0.09
   },
   {
    "sport": "futbol",
@@ -19776,11 +19254,11 @@
      "key": "o1.5",
      "p": 0.8017,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19801,11 +19279,11 @@
      "key": "o1.5",
      "p": 0.7812,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-2"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19826,14 +19304,14 @@
      "key": "12",
      "p": 0.7723,
      "odds": 1.245,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.245,
    "value": false,
-   "pnl": null
+   "pnl": 0.245
   },
   {
    "sport": "futbol",
@@ -19851,14 +19329,14 @@
      "key": "X2",
      "p": 0.7501,
      "odds": 1.229,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.229,
    "value": false,
-   "pnl": null
+   "pnl": 0.229
   },
   {
    "sport": "futbol",
@@ -19876,11 +19354,11 @@
      "key": "o1.5",
      "p": 0.7249,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19901,14 +19379,14 @@
      "key": "12",
      "p": 0.6997,
      "odds": 1.335,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": 1.335,
    "value": false,
-   "pnl": null
+   "pnl": -1.0
   },
   {
    "sport": "futbol",
@@ -19926,8 +19404,8 @@
      "key": "1X",
      "p": 0.8406,
      "odds": 1.086,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "1-2"
     },
     {
      "sport": "futbol",
@@ -19940,8 +19418,8 @@
      "key": "o1.5",
      "p": 0.8184,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-3"
     },
     {
      "sport": "futbol",
@@ -19954,11 +19432,11 @@
      "key": "1X",
      "p": 0.8047,
      "odds": 1.09,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "3-2"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -19979,8 +19457,8 @@
      "key": "o1.5",
      "p": 0.7249,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     },
     {
      "sport": "futbol",
@@ -19993,8 +19471,8 @@
      "key": "12",
      "p": 0.7232,
      "odds": 1.258,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     },
     {
      "sport": "futbol",
@@ -20007,11 +19485,11 @@
      "key": "12",
      "p": 0.7215,
      "odds": 1.266,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "2-2"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -20344,8 +19822,8 @@
      "key": "1X",
      "p": 0.8405,
      "odds": 1.086,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "1-2"
     },
     {
      "sport": "nfl",
@@ -20374,11 +19852,11 @@
      "key": "o1.5",
      "p": 0.8184,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-3"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -20399,8 +19877,8 @@
      "key": "o1.5",
      "p": 0.7249,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     },
     {
      "sport": "nfl",
@@ -20429,11 +19907,11 @@
      "key": "12",
      "p": 0.7232,
      "odds": 1.258,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "0-0"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -20492,7 +19970,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 4.837,
+   "value": true,
+   "pnl": null
   },
   {
    "sport": "todas",
@@ -20526,8 +20007,8 @@
      "key": "o1.5",
      "p": 0.7249,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-0"
     },
     {
      "sport": "futbol",
@@ -20540,6 +20021,89 @@
      "key": "12",
      "p": 0.7232,
      "odds": 1.258,
+     "status": "perdido",
+     "score": "0-0"
+    }
+   ],
+   "status": "perdido",
+   "odds": null,
+   "value": null,
+   "pnl": null
+  },
+  {
+   "sport": "nfl",
+   "type": "single",
+   "made": "2026-12-15",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_15_JAX_HOU",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Houston",
+     "away": "Jacksonville",
+     "note": "QB: C.J. Stroud vs Trevor Lawrence",
+     "pick": "Menos de 47.5 puntos",
+     "key": "ou:u:47.5",
+     "p": 0.6296,
+     "odds": 1.87,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "nfl",
+   "type": "parlay_mid",
+   "made": "2026-12-15",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_15_NE_KC",
+     "date": "2026-12-21",
+     "kickoff": "2026-12-22T01:15:00Z",
+     "league": "NFL",
+     "home": "Kansas City",
+     "away": "New England",
+     "note": "QB: Patrick Mahomes vs Tommy DeVito",
+     "pick": "New England +10.5",
+     "key": "sp:A:10.5",
+     "p": 0.7356,
+     "odds": 1.917,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6843,
+     "odds": 1.909,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Indianapolis +1.5",
+     "key": "sp:A:1.5",
+     "p": 0.6701,
+     "odds": 1.82,
      "status": "pendiente",
      "score": null
     }
@@ -20550,40 +20114,40 @@
  "record_summary": {
   "todas": {
    "singles": {
-    "ganado": 250,
-    "perdido": 58,
-    "pendiente": 33,
-    "bets": 150,
-    "profit": -5.4,
+    "ganado": 270,
+    "perdido": 60,
+    "pendiente": 12,
+    "bets": 160,
+    "profit": -6.84,
     "value_bets": 39,
     "value_profit": -7.09
    },
    "parlays": {
-    "ganado": 87,
-    "perdido": 81,
-    "pendiente": 20,
-    "bets": 81,
-    "profit": 9.81,
+    "ganado": 94,
+    "perdido": 86,
+    "pendiente": 9,
+    "bets": 83,
+    "profit": 11.39,
     "value_bets": 53,
     "value_profit": 8.79
    }
   },
   "futbol": {
    "singles": {
-    "ganado": 177,
-    "perdido": 22,
-    "pendiente": 22,
-    "bets": 77,
-    "profit": -0.04,
+    "ganado": 197,
+    "perdido": 24,
+    "pendiente": 0,
+    "bets": 87,
+    "profit": -1.47,
     "value_bets": 0,
     "value_profit": 0
    },
    "parlays": {
-    "ganado": 49,
-    "perdido": 18,
-    "pendiente": 8,
-    "bets": 16,
-    "profit": -0.33,
+    "ganado": 55,
+    "perdido": 20,
+    "pendiente": 0,
+    "bets": 18,
+    "profit": 1.25,
     "value_bets": 0,
     "value_profit": 0
    }
@@ -20612,7 +20176,7 @@
    "singles": {
     "ganado": 47,
     "perdido": 26,
-    "pendiente": 11,
+    "pendiente": 12,
     "bets": 73,
     "profit": -5.36,
     "value_bets": 39,
@@ -20621,7 +20185,7 @@
    "parlays": {
     "ganado": 25,
     "perdido": 32,
-    "pendiente": 7,
+    "pendiente": 8,
     "bets": 57,
     "profit": 7.2,
     "value_bets": 48,
