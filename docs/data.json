@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:22:13Z",
+ "generated_at": "2026-12-16T17:42:45Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -30,7 +30,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8336,
-     "odds": 1.152
+     "odds": 1.154
     },
     {
      "sport": "nfl",
@@ -44,7 +44,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.7942,
-     "odds": 1.108
+     "odds": 1.112
     },
     {
      "sport": "nfl",
@@ -58,7 +58,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.156
+     "odds": 1.169
     },
     {
      "sport": "nfl",
@@ -72,7 +72,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.7564,
-     "odds": 1.356
+     "odds": 1.31
     },
     {
      "sport": "futbol",
@@ -116,20 +116,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6888,
-     "odds": 1.862
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_JAX_HOU",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T18:00:00Z",
@@ -137,10 +123,10 @@
      "home": "Houston",
      "away": "Jacksonville",
      "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Jacksonville +3.5",
-     "key": "sp:A:3.5",
-     "p": 0.6848,
-     "odds": 1.833
+     "pick": "Jacksonville +3",
+     "key": "sp:A:3",
+     "p": 0.6714,
+     "odds": 1.952
     },
     {
      "sport": "nfl",
@@ -168,7 +154,21 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
+     "odds": 1.312
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6628,
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -182,7 +182,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.503
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -196,7 +196,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.422
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -210,7 +210,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.465
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -224,7 +224,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5939,
-     "odds": 1.51
+     "odds": 1.505
     },
     {
      "sport": "nfl",
@@ -238,7 +238,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.833
+     "odds": 1.826
     },
     {
      "sport": "nfl",
@@ -252,7 +252,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.633
+     "odds": 1.649
     }
    ],
    "mid": [
@@ -310,20 +310,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6888,
-     "odds": 1.862
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_JAX_HOU",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T18:00:00Z",
@@ -331,10 +317,10 @@
      "home": "Houston",
      "away": "Jacksonville",
      "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Jacksonville +3.5",
-     "key": "sp:A:3.5",
-     "p": 0.6848,
-     "odds": 1.833
+     "pick": "Jacksonville +3",
+     "key": "sp:A:3",
+     "p": 0.6714,
+     "odds": 1.952
     },
     {
      "sport": "nfl",
@@ -362,7 +348,21 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
+     "odds": 1.312
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6628,
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -376,7 +376,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.503
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -390,7 +390,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.422
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -404,7 +404,7 @@
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
      "p": 0.6103,
-     "odds": 1.971
+     "odds": 1.943
     },
     {
      "sport": "nfl",
@@ -418,7 +418,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.465
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -432,7 +432,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5939,
-     "odds": 1.51
+     "odds": 1.505
     },
     {
      "sport": "nfl",
@@ -446,7 +446,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.833
+     "odds": 1.826
     },
     {
      "sport": "nfl",
@@ -460,7 +460,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.633
+     "odds": 1.649
     },
     {
      "sport": "nfl",
@@ -559,7 +559,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8336,
-     "odds": 1.152
+     "odds": 1.154
     },
     {
      "sport": "nfl",
@@ -573,7 +573,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.7942,
-     "odds": 1.108
+     "odds": 1.112
     },
     {
      "sport": "nfl",
@@ -587,7 +587,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.156
+     "odds": 1.169
     },
     {
      "sport": "nfl",
@@ -601,7 +601,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.7564,
-     "odds": 1.356
+     "odds": 1.31
     },
     {
      "sport": "nfl",
@@ -633,20 +633,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6888,
-     "odds": 1.862
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_JAX_HOU",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T18:00:00Z",
@@ -654,10 +640,10 @@
      "home": "Houston",
      "away": "Jacksonville",
      "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Jacksonville +3.5",
-     "key": "sp:A:3.5",
-     "p": 0.6848,
-     "odds": 1.833
+     "pick": "Jacksonville +3",
+     "key": "sp:A:3",
+     "p": 0.6714,
+     "odds": 1.952
     },
     {
      "sport": "nfl",
@@ -685,7 +671,21 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
+     "odds": 1.312
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6628,
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -699,7 +699,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.503
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -713,7 +713,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.422
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -727,7 +727,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.465
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -741,7 +741,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5939,
-     "odds": 1.51
+     "odds": 1.505
     },
     {
      "sport": "nfl",
@@ -755,7 +755,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.833
+     "odds": 1.826
     },
     {
      "sport": "nfl",
@@ -769,7 +769,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.633
+     "odds": 1.649
     }
    ],
    "mid": [
@@ -803,20 +803,6 @@
     },
     {
      "sport": "nfl",
-     "id": "2026_15_BAL_PIT",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Baltimore",
-     "note": "QB: Mason Rudolph vs Jacoby Brissett",
-     "pick": "Más de 38.5 puntos",
-     "key": "ou:o:38.5",
-     "p": 0.6888,
-     "odds": 1.862
-    },
-    {
-     "sport": "nfl",
      "id": "2026_15_JAX_HOU",
      "date": "2026-12-20",
      "kickoff": "2026-12-20T18:00:00Z",
@@ -824,10 +810,10 @@
      "home": "Houston",
      "away": "Jacksonville",
      "note": "QB: C.J. Stroud vs Trevor Lawrence",
-     "pick": "Jacksonville +3.5",
-     "key": "sp:A:3.5",
-     "p": 0.6848,
-     "odds": 1.833
+     "pick": "Jacksonville +3",
+     "key": "sp:A:3",
+     "p": 0.6714,
+     "odds": 1.952
     },
     {
      "sport": "nfl",
@@ -855,7 +841,21 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
+     "odds": 1.312
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_BAL_PIT",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Baltimore",
+     "note": "QB: Mason Rudolph vs Jacoby Brissett",
+     "pick": "Más de 39.5 puntos",
+     "key": "ou:o:39.5",
+     "p": 0.6628,
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -869,7 +869,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.503
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -883,7 +883,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.422
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -897,7 +897,7 @@
      "pick": "Más de 45.5 puntos",
      "key": "ou:o:45.5",
      "p": 0.6103,
-     "odds": 1.971
+     "odds": 1.943
     },
     {
      "sport": "nfl",
@@ -911,7 +911,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.465
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -925,7 +925,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5939,
-     "odds": 1.51
+     "odds": 1.505
     },
     {
      "sport": "nfl",
@@ -939,7 +939,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.833
+     "odds": 1.826
     },
     {
      "sport": "nfl",
@@ -953,7 +953,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.633
+     "odds": 1.649
     },
     {
      "sport": "nfl",
@@ -20724,6 +20724,116 @@
    "odds": 1.39,
    "value": false,
    "pnl": null
+  },
+  {
+   "sport": "nfl",
+   "type": "parlay_mid",
+   "made": "2026-12-16",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_15_NE_KC",
+     "date": "2026-12-21",
+     "kickoff": "2026-12-22T01:15:00Z",
+     "league": "NFL",
+     "home": "Kansas City",
+     "away": "New England",
+     "note": "QB: Patrick Mahomes vs Tommy DeVito",
+     "pick": "New England +10.5",
+     "key": "sp:A:10.5",
+     "p": 0.7339,
+     "odds": 1.917,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_NYJ_ARI",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T21:05:00Z",
+     "league": "NFL",
+     "home": "Arizona",
+     "away": "NY Jets",
+     "note": "QB: Kedon Slovis vs Geno Smith",
+     "pick": "Arizona +4.5",
+     "key": "sp:H:4.5",
+     "p": 0.6945,
+     "odds": 1.909,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_JAX_HOU",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Houston",
+     "away": "Jacksonville",
+     "note": "QB: C.J. Stroud vs Trevor Lawrence",
+     "pick": "Jacksonville +3",
+     "key": "sp:A:3",
+     "p": 0.6714,
+     "odds": 1.952,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "todas",
+   "type": "parlay_mid",
+   "made": "2026-12-16",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-17",
+     "kickoff": "2026-12-17T20:00:00Z",
+     "league": "League Two",
+     "home": "Crewe",
+     "away": "Salford",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7459,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_NE_KC",
+     "date": "2026-12-21",
+     "kickoff": "2026-12-22T01:15:00Z",
+     "league": "NFL",
+     "home": "Kansas City",
+     "away": "New England",
+     "note": "QB: Patrick Mahomes vs Tommy DeVito",
+     "pick": "New England +10.5",
+     "key": "sp:A:10.5",
+     "p": 0.7339,
+     "odds": 1.917,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_NYJ_ARI",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T21:05:00Z",
+     "league": "NFL",
+     "home": "Arizona",
+     "away": "NY Jets",
+     "note": "QB: Kedon Slovis vs Geno Smith",
+     "pick": "Arizona +4.5",
+     "key": "sp:H:4.5",
+     "p": 0.6945,
+     "odds": 1.909,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
   }
  ],
  "record_summary": {
@@ -20740,7 +20850,7 @@
    "parlays": {
     "ganado": 95,
     "perdido": 86,
-    "pendiente": 14,
+    "pendiente": 16,
     "bets": 84,
     "profit": 12.47,
     "value_bets": 53,
@@ -20800,7 +20910,7 @@
    "parlays": {
     "ganado": 25,
     "perdido": 32,
-    "pendiente": 10,
+    "pendiente": 11,
     "bets": 57,
     "profit": 7.2,
     "value_bets": 48,

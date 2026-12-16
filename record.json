@@ -19742,5 +19742,115 @@
   "odds": 1.39,
   "value": false,
   "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-16",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7339,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NYJ_ARI",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "NY Jets",
+    "note": "QB: Kedon Slovis vs Geno Smith",
+    "pick": "Arizona +4.5",
+    "key": "sp:H:4.5",
+    "p": 0.6945,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_JAX_HOU",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "league": "NFL",
+    "home": "Houston",
+    "away": "Jacksonville",
+    "note": "QB: C.J. Stroud vs Trevor Lawrence",
+    "pick": "Jacksonville +3",
+    "key": "sp:A:3",
+    "p": 0.6714,
+    "odds": 1.952,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-16",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-17",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "league": "League Two",
+    "home": "Crewe",
+    "away": "Salford",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7459,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7339,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NYJ_ARI",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "NY Jets",
+    "note": "QB: Kedon Slovis vs Geno Smith",
+    "pick": "Arizona +4.5",
+    "key": "sp:H:4.5",
+    "p": 0.6945,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
