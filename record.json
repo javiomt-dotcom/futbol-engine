@@ -19311,7 +19311,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.011,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19333,7 +19336,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.087,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19355,7 +19361,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19377,7 +19386,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19399,7 +19411,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19421,7 +19436,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.278,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19443,7 +19461,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.566,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19493,7 +19514,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -19543,7 +19567,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -19591,6 +19618,119 @@
     "key": "sp:A:10.5",
     "p": 0.7338,
     "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-16",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7339,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NYJ_ARI",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "NY Jets",
+    "note": "QB: Kedon Slovis vs Geno Smith",
+    "pick": "Arizona +4.5",
+    "key": "sp:H:4.5",
+    "p": 0.6945,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_BAL_PIT",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "league": "NFL",
+    "home": "Pittsburgh",
+    "away": "Baltimore",
+    "note": "QB: Mason Rudolph vs Jacoby Brissett",
+    "pick": "Más de 38.5 puntos",
+    "key": "ou:o:38.5",
+    "p": 0.6888,
+    "odds": 1.862,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2026-12-16",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-16",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "league": "Grecia",
+    "home": "Atromitos",
+    "away": "AEK",
+    "pick": "AEK o empate",
+    "key": "X2",
+    "p": 0.8387,
+    "odds": 1.087,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_SEA_PHI",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T22:00:00Z",
+    "league": "NFL",
+    "home": "Filadelfia",
+    "away": "Seattle",
+    "note": "QB: Joe Milton III vs Sam Darnold",
+    "pick": "Gana Seattle",
+    "key": "ml:A",
+    "p": 0.8336,
+    "odds": 1.152,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_MIA_GB",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "league": "NFL",
+    "home": "Green Bay",
+    "away": "Miami",
+    "note": "QB: Jordan Love vs Kyle McCord",
+    "pick": "Gana Green Bay",
+    "key": "ml:H",
+    "p": 0.7942,
+    "odds": 1.11,
     "status": "pendiente",
     "score": null
    }
