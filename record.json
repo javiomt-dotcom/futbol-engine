@@ -19307,14 +19307,14 @@
     "key": "1X",
     "p": 0.8616,
     "odds": 1.011,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-0"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.011,
   "value": false,
-  "pnl": null
+  "pnl": 0.011
  },
  {
   "sport": "futbol",
@@ -19332,14 +19332,14 @@
     "key": "X2",
     "p": 0.8387,
     "odds": 1.087,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-3"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.087,
   "value": false,
-  "pnl": null
+  "pnl": 0.087
  },
  {
   "sport": "futbol",
@@ -19357,11 +19357,11 @@
     "key": "o1.5",
     "p": 0.8381,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -19382,11 +19382,11 @@
     "key": "o1.5",
     "p": 0.81,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "1-0"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": null,
   "value": null,
   "pnl": null
@@ -19432,14 +19432,14 @@
     "key": "12",
     "p": 0.7163,
     "odds": 1.278,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.278,
   "value": false,
-  "pnl": null
+  "pnl": 0.278
  },
  {
   "sport": "futbol",
@@ -19457,14 +19457,14 @@
     "key": "X2",
     "p": 0.696,
     "odds": 1.566,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-4"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.566,
   "value": true,
-  "pnl": null
+  "pnl": 0.566
  },
  {
   "sport": "futbol",
@@ -19482,8 +19482,8 @@
     "key": "1X",
     "p": 0.8616,
     "odds": 1.011,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-0"
    },
    {
     "sport": "futbol",
@@ -19496,8 +19496,8 @@
     "key": "X2",
     "p": 0.8387,
     "odds": 1.087,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-3"
    },
    {
     "sport": "futbol",
@@ -19510,11 +19510,11 @@
     "key": "o1.5",
     "p": 0.8381,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "1-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -19535,8 +19535,8 @@
     "key": "o1.5",
     "p": 0.7475,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-3"
    },
    {
     "sport": "futbol",
@@ -19563,8 +19563,8 @@
     "key": "12",
     "p": 0.7163,
     "odds": 1.278,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "2-1"
    }
   ],
   "status": "pendiente",
@@ -19588,8 +19588,8 @@
     "key": "o1.5",
     "p": 0.7475,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-3"
    },
    {
     "sport": "futbol",
@@ -19702,8 +19702,8 @@
     "key": "X2",
     "p": 0.8387,
     "odds": 1.087,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-3"
    },
    {
     "sport": "nfl",
@@ -19797,7 +19797,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 7.143,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -19851,6 +19854,9 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  }
 ]

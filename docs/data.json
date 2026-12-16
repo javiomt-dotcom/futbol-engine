@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:42:45Z",
+ "generated_at": "2026-12-16T20:47:41Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -30,7 +30,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8336,
-     "odds": 1.154
+     "odds": 1.159
     },
     {
      "sport": "nfl",
@@ -44,7 +44,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.7942,
-     "odds": 1.112
+     "odds": 1.116
     },
     {
      "sport": "nfl",
@@ -58,7 +58,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.169
+     "odds": 1.152
     },
     {
      "sport": "nfl",
@@ -83,7 +83,7 @@
      "away": "Salford",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7459,
+     "p": 0.7458,
      "odds": null
     },
     {
@@ -126,21 +126,7 @@
      "pick": "Jacksonville +3",
      "key": "sp:A:3",
      "p": 0.6714,
-     "odds": 1.952
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.666,
-     "odds": 1.8
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -154,7 +140,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.312
+     "odds": 1.285
     },
     {
      "sport": "nfl",
@@ -182,7 +168,21 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.546
+     "odds": 1.535
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Gana Indianapolis",
+     "key": "ml:A",
+     "p": 0.6243,
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -196,7 +196,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.405
+     "odds": 1.412
     },
     {
      "sport": "nfl",
@@ -210,7 +210,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.485
+     "odds": 1.465
     },
     {
      "sport": "nfl",
@@ -238,7 +238,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -252,7 +252,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.649
+     "odds": 1.671
     }
    ],
    "mid": [
@@ -277,7 +277,7 @@
      "away": "Salford",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7459,
+     "p": 0.7458,
      "odds": null
     },
     {
@@ -320,21 +320,7 @@
      "pick": "Jacksonville +3",
      "key": "sp:A:3",
      "p": 0.6714,
-     "odds": 1.952
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.666,
-     "odds": 1.8
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -348,7 +334,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.312
+     "odds": 1.285
     },
     {
      "sport": "nfl",
@@ -376,7 +362,21 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.546
+     "odds": 1.535
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Gana Indianapolis",
+     "key": "ml:A",
+     "p": 0.6243,
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -390,7 +390,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.405
+     "odds": 1.412
     },
     {
      "sport": "nfl",
@@ -418,7 +418,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.485
+     "odds": 1.465
     },
     {
      "sport": "nfl",
@@ -446,7 +446,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -460,7 +460,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.649
+     "odds": 1.671
     },
     {
      "sport": "nfl",
@@ -504,7 +504,7 @@
      "away": "Salford",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7459,
+     "p": 0.7458,
      "odds": null
     }
    ],
@@ -530,7 +530,7 @@
      "away": "Salford",
      "pick": "Más de 1.5 goles",
      "key": "o1.5",
-     "p": 0.7459,
+     "p": 0.7458,
      "odds": null
     }
    ],
@@ -559,7 +559,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8336,
-     "odds": 1.154
+     "odds": 1.159
     },
     {
      "sport": "nfl",
@@ -573,7 +573,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.7942,
-     "odds": 1.112
+     "odds": 1.116
     },
     {
      "sport": "nfl",
@@ -587,7 +587,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.169
+     "odds": 1.152
     },
     {
      "sport": "nfl",
@@ -643,21 +643,7 @@
      "pick": "Jacksonville +3",
      "key": "sp:A:3",
      "p": 0.6714,
-     "odds": 1.952
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.666,
-     "odds": 1.8
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -671,7 +657,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.312
+     "odds": 1.285
     },
     {
      "sport": "nfl",
@@ -699,7 +685,21 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.546
+     "odds": 1.535
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Gana Indianapolis",
+     "key": "ml:A",
+     "p": 0.6243,
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -713,7 +713,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.405
+     "odds": 1.412
     },
     {
      "sport": "nfl",
@@ -727,7 +727,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.485
+     "odds": 1.465
     },
     {
      "sport": "nfl",
@@ -755,7 +755,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -769,7 +769,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.649
+     "odds": 1.671
     }
    ],
    "mid": [
@@ -813,21 +813,7 @@
      "pick": "Jacksonville +3",
      "key": "sp:A:3",
      "p": 0.6714,
-     "odds": 1.952
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_IND_TEN",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "league": "NFL",
-     "home": "Tennessee",
-     "away": "Indianapolis",
-     "note": "QB: Cam Ward vs Anthony Richardson",
-     "pick": "Indianapolis +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.666,
-     "odds": 1.8
+     "odds": 1.855
     },
     {
      "sport": "nfl",
@@ -841,7 +827,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.312
+     "odds": 1.285
     },
     {
      "sport": "nfl",
@@ -869,7 +855,21 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.63,
-     "odds": 1.546
+     "odds": 1.535
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_IND_TEN",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "league": "NFL",
+     "home": "Tennessee",
+     "away": "Indianapolis",
+     "note": "QB: Cam Ward vs Anthony Richardson",
+     "pick": "Gana Indianapolis",
+     "key": "ml:A",
+     "p": 0.6243,
+     "odds": 1.917
     },
     {
      "sport": "nfl",
@@ -883,7 +883,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.624,
-     "odds": 1.405
+     "odds": 1.412
     },
     {
      "sport": "nfl",
@@ -911,7 +911,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6081,
-     "odds": 1.485
+     "odds": 1.465
     },
     {
      "sport": "nfl",
@@ -939,7 +939,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -953,7 +953,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.649
+     "odds": 1.671
     },
     {
      "sport": "nfl",
@@ -20289,14 +20289,14 @@
      "key": "1X",
      "p": 0.8616,
      "odds": 1.011,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-0"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.011,
    "value": false,
-   "pnl": null
+   "pnl": 0.011
   },
   {
    "sport": "futbol",
@@ -20314,14 +20314,14 @@
      "key": "X2",
      "p": 0.8387,
      "odds": 1.087,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-3"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.087,
    "value": false,
-   "pnl": null
+   "pnl": 0.087
   },
   {
    "sport": "futbol",
@@ -20339,11 +20339,11 @@
      "key": "o1.5",
      "p": 0.8381,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -20364,11 +20364,11 @@
      "key": "o1.5",
      "p": 0.81,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "perdido",
+     "score": "1-0"
     }
    ],
-   "status": "pendiente",
+   "status": "perdido",
    "odds": null,
    "value": null,
    "pnl": null
@@ -20414,14 +20414,14 @@
      "key": "12",
      "p": 0.7163,
      "odds": 1.278,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.278,
    "value": false,
-   "pnl": null
+   "pnl": 0.278
   },
   {
    "sport": "futbol",
@@ -20439,14 +20439,14 @@
      "key": "X2",
      "p": 0.696,
      "odds": 1.566,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-4"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.566,
    "value": true,
-   "pnl": null
+   "pnl": 0.566
   },
   {
    "sport": "futbol",
@@ -20464,8 +20464,8 @@
      "key": "1X",
      "p": 0.8616,
      "odds": 1.011,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-0"
     },
     {
      "sport": "futbol",
@@ -20478,8 +20478,8 @@
      "key": "X2",
      "p": 0.8387,
      "odds": 1.087,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-3"
     },
     {
      "sport": "futbol",
@@ -20492,11 +20492,11 @@
      "key": "o1.5",
      "p": 0.8381,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "1-1"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": null,
    "value": null,
    "pnl": null
@@ -20517,8 +20517,8 @@
      "key": "o1.5",
      "p": 0.7475,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-3"
     },
     {
      "sport": "futbol",
@@ -20545,8 +20545,8 @@
      "key": "12",
      "p": 0.7163,
      "odds": 1.278,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "2-1"
     }
    ],
    "status": "pendiente",
@@ -20570,8 +20570,8 @@
      "key": "o1.5",
      "p": 0.7475,
      "odds": null,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-3"
     },
     {
      "sport": "futbol",
@@ -20684,8 +20684,8 @@
      "key": "X2",
      "p": 0.8387,
      "odds": 1.087,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "0-3"
     },
     {
      "sport": "nfl",
@@ -20779,7 +20779,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 7.143,
+   "value": true,
+   "pnl": null
   },
   {
    "sport": "todas",
@@ -20833,24 +20836,27 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   }
  ],
  "record_summary": {
   "todas": {
    "singles": {
-    "ganado": 271,
-    "perdido": 60,
-    "pendiente": 18,
-    "bets": 161,
-    "profit": -6.46,
-    "value_bets": 39,
-    "value_profit": -7.09
+    "ganado": 276,
+    "perdido": 61,
+    "pendiente": 12,
+    "bets": 165,
+    "profit": -5.51,
+    "value_bets": 40,
+    "value_profit": -6.52
    },
    "parlays": {
-    "ganado": 95,
+    "ganado": 96,
     "perdido": 86,
-    "pendiente": 16,
+    "pendiente": 15,
     "bets": 84,
     "profit": 12.47,
     "value_bets": 53,
@@ -20859,18 +20865,18 @@
   },
   "futbol": {
    "singles": {
-    "ganado": 197,
-    "perdido": 24,
-    "pendiente": 7,
-    "bets": 87,
-    "profit": -1.47,
-    "value_bets": 0,
-    "value_profit": 0
+    "ganado": 202,
+    "perdido": 25,
+    "pendiente": 1,
+    "bets": 91,
+    "profit": -0.53,
+    "value_bets": 1,
+    "value_profit": 0.57
    },
    "parlays": {
-    "ganado": 55,
+    "ganado": 56,
     "perdido": 20,
-    "pendiente": 2,
+    "pendiente": 1,
     "bets": 18,
     "profit": 1.25,
     "value_bets": 0,
