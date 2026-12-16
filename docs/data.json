@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:35:27Z",
+ "generated_at": "2026-12-16T08:22:13Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -58,7 +58,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.154
+     "odds": 1.156
     },
     {
      "sport": "nfl",
@@ -154,7 +154,7 @@
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
      "p": 0.666,
-     "odds": 1.806
+     "odds": 1.8
     },
     {
      "sport": "nfl",
@@ -168,7 +168,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.329
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -252,7 +252,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.662
+     "odds": 1.633
     }
    ],
    "mid": [
@@ -348,7 +348,7 @@
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
      "p": 0.666,
-     "odds": 1.806
+     "odds": 1.8
     },
     {
      "sport": "nfl",
@@ -362,7 +362,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.329
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -460,7 +460,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.662
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -587,7 +587,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.154
+     "odds": 1.156
     },
     {
      "sport": "nfl",
@@ -671,7 +671,7 @@
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
      "p": 0.666,
-     "odds": 1.806
+     "odds": 1.8
     },
     {
      "sport": "nfl",
@@ -685,7 +685,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.329
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -769,7 +769,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.662
+     "odds": 1.633
     }
    ],
    "mid": [
@@ -841,7 +841,7 @@
      "pick": "Indianapolis +1.5",
      "key": "sp:A:1.5",
      "p": 0.666,
-     "odds": 1.806
+     "odds": 1.8
     },
     {
      "sport": "nfl",
@@ -855,7 +855,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.329
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -953,7 +953,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.662
+     "odds": 1.633
     },
     {
      "sport": "nfl",
