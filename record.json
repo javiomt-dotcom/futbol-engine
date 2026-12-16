@@ -19681,7 +19681,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 6.814,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -19735,6 +19738,9 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.39,
+  "value": false,
+  "pnl": null
  }
 ]

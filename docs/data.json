@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:44:08Z",
+ "generated_at": "2026-12-16T05:35:27Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -44,7 +44,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.7942,
-     "odds": 1.11
+     "odds": 1.108
     },
     {
      "sport": "nfl",
@@ -58,7 +58,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.149
+     "odds": 1.154
     },
     {
      "sport": "nfl",
@@ -72,7 +72,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.7564,
-     "odds": 1.357
+     "odds": 1.356
     },
     {
      "sport": "futbol",
@@ -168,7 +168,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
+     "odds": 1.329
     },
     {
      "sport": "nfl",
@@ -238,7 +238,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -252,7 +252,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.68
+     "odds": 1.662
     }
    ],
    "mid": [
@@ -362,21 +362,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_DEN_LV",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T21:25:00Z",
-     "league": "NFL",
-     "home": "Las Vegas",
-     "away": "Denver",
-     "note": "QB: Fernando Mendoza vs Bo Nix",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6377,
-     "odds": 1.862
+     "odds": 1.329
     },
     {
      "sport": "nfl",
@@ -405,6 +391,20 @@
      "key": "ml:H",
      "p": 0.624,
      "odds": 1.422
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_DEN_LV",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T21:25:00Z",
+     "league": "NFL",
+     "home": "Las Vegas",
+     "away": "Denver",
+     "note": "QB: Fernando Mendoza vs Bo Nix",
+     "pick": "Más de 45.5 puntos",
+     "key": "ou:o:45.5",
+     "p": 0.6103,
+     "odds": 1.971
     },
     {
      "sport": "nfl",
@@ -446,7 +446,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -460,7 +460,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.68
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -573,7 +573,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.7942,
-     "odds": 1.11
+     "odds": 1.108
     },
     {
      "sport": "nfl",
@@ -587,7 +587,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.7736,
-     "odds": 1.149
+     "odds": 1.154
     },
     {
      "sport": "nfl",
@@ -601,7 +601,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.7564,
-     "odds": 1.357
+     "odds": 1.356
     },
     {
      "sport": "nfl",
@@ -685,7 +685,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
+     "odds": 1.329
     },
     {
      "sport": "nfl",
@@ -755,7 +755,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -769,7 +769,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.68
+     "odds": 1.662
     }
    ],
    "mid": [
@@ -855,21 +855,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6652,
-     "odds": 1.328
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_15_DEN_LV",
-     "date": "2026-12-20",
-     "kickoff": "2026-12-20T21:25:00Z",
-     "league": "NFL",
-     "home": "Las Vegas",
-     "away": "Denver",
-     "note": "QB: Fernando Mendoza vs Bo Nix",
-     "pick": "Más de 44.5 puntos",
-     "key": "ou:o:44.5",
-     "p": 0.6377,
-     "odds": 1.862
+     "odds": 1.329
     },
     {
      "sport": "nfl",
@@ -898,6 +884,20 @@
      "key": "ml:H",
      "p": 0.624,
      "odds": 1.422
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_15_DEN_LV",
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T21:25:00Z",
+     "league": "NFL",
+     "home": "Las Vegas",
+     "away": "Denver",
+     "note": "QB: Fernando Mendoza vs Bo Nix",
+     "pick": "Más de 45.5 puntos",
+     "key": "ou:o:45.5",
+     "p": 0.6103,
+     "odds": 1.971
     },
     {
      "sport": "nfl",
@@ -939,7 +939,7 @@
      "pick": "Cleveland +3",
      "key": "sp:A:3",
      "p": 0.5872,
-     "odds": 1.826
+     "odds": 1.833
     },
     {
      "sport": "nfl",
@@ -953,7 +953,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.68
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -20663,7 +20663,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 6.814,
+   "value": true,
+   "pnl": null
   },
   {
    "sport": "todas",
@@ -20717,7 +20720,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.39,
+   "value": false,
+   "pnl": null
   }
  ],
  "record_summary": {
