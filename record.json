@@ -19997,7 +19997,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.325,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -20021,7 +20024,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.427,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -20077,7 +20083,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.709,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -20129,6 +20138,329 @@
     "key": "ml:A",
     "p": 0.6996,
     "odds": 1.325,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 4.849,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T15:00:00Z",
+    "league": "Grecia",
+    "home": "Olympiakos",
+    "away": "Panetolikos",
+    "pick": "Olympiakos o empate",
+    "key": "1X",
+    "p": 0.9524,
+    "odds": 0.962,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Barcelona",
+    "away": "Sociedad",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9444,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T15:30:00Z",
+    "league": "Grecia",
+    "home": "Panathinaikos",
+    "away": "Iraklis",
+    "pick": "Panathinaikos o empate",
+    "key": "1X",
+    "p": 0.9291,
+    "odds": 0.981,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T13:30:00Z",
+    "league": "Eredivisie",
+    "home": "Cambuur",
+    "away": "Groningen",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9236,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T19:00:00Z",
+    "league": "Eredivisie",
+    "home": "PSV Eindhoven",
+    "away": "Zwolle",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9171,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-18",
+    "kickoff": "2026-12-18T19:30:00Z",
+    "league": "Bundesliga",
+    "home": "Bayern Munich",
+    "away": "Werder Bremen",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9114,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-18",
+    "kickoff": "2026-12-18T17:30:00Z",
+    "league": "Serie A",
+    "home": "Frosinone",
+    "away": "Lazio",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8958,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T14:30:00Z",
+    "league": "Bundesliga",
+    "home": "Leverkusen",
+    "away": "Ein Frankfurt",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8942,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T14:00:00Z",
+    "league": "Premier League",
+    "home": "Brighton",
+    "away": "Ipswich",
+    "pick": "Brighton o empate",
+    "key": "1X",
+    "p": 0.8901,
+    "odds": 1.053,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T16:00:00Z",
+    "league": "Turquía",
+    "home": "Galatasaray",
+    "away": "Alanyaspor",
+    "pick": "Galatasaray o empate",
+    "key": "1X",
+    "p": 0.8897,
+    "odds": 1.006,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T15:00:00Z",
+    "league": "Grecia",
+    "home": "Olympiakos",
+    "away": "Panetolikos",
+    "pick": "Olympiakos o empate",
+    "key": "1X",
+    "p": 0.9524,
+    "odds": 0.962,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Barcelona",
+    "away": "Sociedad",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9444,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T15:30:00Z",
+    "league": "Grecia",
+    "home": "Panathinaikos",
+    "away": "Iraklis",
+    "pick": "Panathinaikos o empate",
+    "key": "1X",
+    "p": 0.9291,
+    "odds": 0.981,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T12:30:00Z",
+    "league": "League One",
+    "home": "Barnsley",
+    "away": "Huddersfield",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.75,
+    "odds": 1.201,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T14:00:00Z",
+    "league": "Premier League",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7491,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T19:45:00Z",
+    "league": "Bélgica",
+    "home": "Lommel SK",
+    "away": "RAAL La Louviere",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7488,
+    "odds": 1.272,
     "status": "pendiente",
     "score": null
    }
