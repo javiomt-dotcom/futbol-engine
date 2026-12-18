@@ -20167,7 +20167,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 0.962,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20189,7 +20192,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20211,7 +20217,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 0.981,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20233,7 +20242,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20255,7 +20267,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20277,7 +20292,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20299,7 +20317,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20321,7 +20342,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20343,7 +20367,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.053,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20365,7 +20392,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.006,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20415,7 +20445,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20461,6 +20494,53 @@
     "key": "12",
     "p": 0.7488,
     "odds": 1.272,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T17:30:00Z",
+    "league": "National League",
+    "home": "Worthing",
+    "away": "Gateshead",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8869,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-18",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T18:45:00Z",
+    "league": "Portugal",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "pick": "Benfica o empate",
+    "key": "X2",
+    "p": 0.8857,
+    "odds": 0.985,
     "status": "pendiente",
     "score": null
    }

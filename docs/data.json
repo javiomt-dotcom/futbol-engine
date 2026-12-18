@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:24:36Z",
+ "generated_at": "2026-12-18T21:34:52Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -486,7 +486,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8407,
-     "odds": 1.139
+     "odds": 1.143
     },
     {
      "sport": "futbol",
@@ -1510,7 +1510,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.76,
-     "odds": 1.329
+     "odds": 1.326
     },
     {
      "sport": "futbol",
@@ -2044,7 +2044,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6996,
-     "odds": 1.325
+     "odds": 1.322
     },
     {
      "sport": "futbol",
@@ -2132,7 +2132,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6654,
-     "odds": 1.33
+     "odds": 1.334
     },
     {
      "sport": "nfl",
@@ -2188,7 +2188,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.6318,
-     "odds": 1.474
+     "odds": 1.472
     },
     {
      "sport": "nfl",
@@ -2216,7 +2216,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6234,
-     "odds": 1.398
+     "odds": 1.395
     },
     {
      "sport": "nfl",
@@ -2230,7 +2230,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6042,
-     "odds": 1.49
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -2258,7 +2258,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5932,
-     "odds": 1.532
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -2286,7 +2286,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.625
+     "odds": 1.606
     }
    ],
    "mid": [
@@ -3446,7 +3446,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6996,
-     "odds": 1.325
+     "odds": 1.322
     },
     {
      "sport": "futbol",
@@ -3774,7 +3774,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6654,
-     "odds": 1.33
+     "odds": 1.334
     },
     {
      "sport": "nfl",
@@ -4118,7 +4118,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.6318,
-     "odds": 1.474
+     "odds": 1.472
     },
     {
      "sport": "futbol",
@@ -4170,7 +4170,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6234,
-     "odds": 1.398
+     "odds": 1.395
     },
     {
      "sport": "futbol",
@@ -4270,7 +4270,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6042,
-     "odds": 1.49
+     "odds": 1.488
     },
     {
      "sport": "futbol",
@@ -4322,7 +4322,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5932,
-     "odds": 1.532
+     "odds": 1.526
     },
     {
      "sport": "futbol",
@@ -4386,7 +4386,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.625
+     "odds": 1.606
     },
     {
      "sport": "futbol",
@@ -8615,7 +8615,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8407,
-     "odds": 1.139
+     "odds": 1.143
     },
     {
      "sport": "nfl",
@@ -8643,7 +8643,7 @@
      "pick": "Gana Denver",
      "key": "ml:A",
      "p": 0.76,
-     "odds": 1.329
+     "odds": 1.326
     },
     {
      "sport": "nfl",
@@ -8685,7 +8685,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6996,
-     "odds": 1.325
+     "odds": 1.322
     },
     {
      "sport": "nfl",
@@ -8713,7 +8713,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6654,
-     "odds": 1.33
+     "odds": 1.334
     },
     {
      "sport": "nfl",
@@ -8769,7 +8769,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.6318,
-     "odds": 1.474
+     "odds": 1.472
     },
     {
      "sport": "nfl",
@@ -8797,7 +8797,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6234,
-     "odds": 1.398
+     "odds": 1.395
     },
     {
      "sport": "nfl",
@@ -8811,7 +8811,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6042,
-     "odds": 1.49
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -8839,7 +8839,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5932,
-     "odds": 1.532
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -8867,7 +8867,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.625
+     "odds": 1.606
     }
    ],
    "mid": [
@@ -8911,7 +8911,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6996,
-     "odds": 1.325
+     "odds": 1.322
     },
     {
      "sport": "nfl",
@@ -8939,7 +8939,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:H",
      "p": 0.6654,
-     "odds": 1.33
+     "odds": 1.334
     },
     {
      "sport": "nfl",
@@ -8995,7 +8995,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:H",
      "p": 0.6318,
-     "odds": 1.474
+     "odds": 1.472
     },
     {
      "sport": "nfl",
@@ -9023,7 +9023,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6234,
-     "odds": 1.398
+     "odds": 1.395
     },
     {
      "sport": "nfl",
@@ -9051,7 +9051,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6042,
-     "odds": 1.49
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -9079,7 +9079,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:A",
      "p": 0.5932,
-     "odds": 1.532
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -9107,7 +9107,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.625
+     "odds": 1.606
     },
     {
      "sport": "nfl",
@@ -29317,7 +29317,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 0.962,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29339,7 +29342,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29361,7 +29367,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 0.981,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29383,7 +29392,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29405,7 +29417,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29427,7 +29442,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29449,7 +29467,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29471,7 +29492,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29493,7 +29517,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.053,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29515,7 +29542,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.006,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29565,7 +29595,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "futbol",
@@ -29615,6 +29648,53 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-18",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T17:30:00Z",
+     "league": "National League",
+     "home": "Worthing",
+     "away": "Gateshead",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8869,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-18",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-21",
+     "kickoff": "2026-12-21T18:45:00Z",
+     "league": "Portugal",
+     "home": "Rio Ave",
+     "away": "Benfica",
+     "pick": "Benfica o empate",
+     "key": "X2",
+     "p": 0.8857,
+     "odds": 0.985,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
@@ -29623,7 +29703,7 @@
    "singles": {
     "ganado": 277,
     "perdido": 61,
-    "pendiente": 23,
+    "pendiente": 25,
     "bets": 166,
     "profit": -5.42,
     "value_bets": 40,
@@ -29643,7 +29723,7 @@
    "singles": {
     "ganado": 202,
     "perdido": 25,
-    "pendiente": 11,
+    "pendiente": 13,
     "bets": 91,
     "profit": -0.53,
     "value_bets": 1,
