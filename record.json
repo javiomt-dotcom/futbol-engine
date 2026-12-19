@@ -20523,7 +20523,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20541,6 +20544,139 @@
     "key": "X2",
     "p": 0.8857,
     "odds": 0.985,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 0.985,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-19",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T14:00:00Z",
+    "league": "Premier League",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7492,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T19:45:00Z",
+    "league": "Bélgica",
+    "home": "Lommel SK",
+    "away": "RAAL La Louviere",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7489,
+    "odds": 1.272,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T11:30:00Z",
+    "league": "Serie A",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7478,
+    "odds": 1.316,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-19",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.738,
+    "odds": 1.342,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-19",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7436,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.738,
+    "odds": 1.342,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NYJ_ARI",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:05:00Z",
+    "league": "NFL",
+    "home": "Arizona",
+    "away": "NY Jets",
+    "note": "QB: Kedon Slovis vs Geno Smith",
+    "pick": "Arizona +5.5",
+    "key": "sp:H:5.5",
+    "p": 0.7069,
+    "odds": 1.909,
     "status": "pendiente",
     "score": null
    }
