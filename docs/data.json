@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:53:34Z",
+ "generated_at": "2026-12-19T16:32:48Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -438,7 +438,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8406,
-     "odds": 1.139
+     "odds": 1.13
     },
     {
      "sport": "futbol",
@@ -920,7 +920,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.797,
-     "odds": 1.102
+     "odds": 1.111
     },
     {
      "sport": "futbol",
@@ -2062,7 +2062,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6232,
-     "odds": 1.391
+     "odds": 1.389
     },
     {
      "sport": "nfl",
@@ -2090,7 +2090,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6041,
-     "odds": 1.485
+     "odds": 1.483
     },
     {
      "sport": "nfl",
@@ -2146,7 +2146,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.578
+     "odds": 1.575
     }
    ],
    "mid": [
@@ -3912,7 +3912,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6232,
-     "odds": 1.391
+     "odds": 1.389
     },
     {
      "sport": "futbol",
@@ -4014,7 +4014,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6041,
-     "odds": 1.485
+     "odds": 1.483
     },
     {
      "sport": "futbol",
@@ -4130,7 +4130,7 @@
      "pick": "Miami +14",
      "key": "sp:A:14",
      "p": 0.585,
-     "odds": 1.901
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -4144,7 +4144,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.578
+     "odds": 1.575
     },
     {
      "sport": "futbol",
@@ -7999,7 +7999,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.8406,
-     "odds": 1.139
+     "odds": 1.13
     },
     {
      "sport": "nfl",
@@ -8013,7 +8013,7 @@
      "pick": "Gana Green Bay",
      "key": "ml:H",
      "p": 0.797,
-     "odds": 1.102
+     "odds": 1.111
     },
     {
      "sport": "nfl",
@@ -8195,7 +8195,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6232,
-     "odds": 1.391
+     "odds": 1.389
     },
     {
      "sport": "nfl",
@@ -8223,7 +8223,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6041,
-     "odds": 1.485
+     "odds": 1.483
     },
     {
      "sport": "nfl",
@@ -8279,7 +8279,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.578
+     "odds": 1.575
     }
    ],
    "mid": [
@@ -8449,7 +8449,7 @@
      "pick": "Gana Washington",
      "key": "ml:H",
      "p": 0.6232,
-     "odds": 1.391
+     "odds": 1.389
     },
     {
      "sport": "nfl",
@@ -8491,7 +8491,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.6041,
-     "odds": 1.485
+     "odds": 1.483
     },
     {
      "sport": "nfl",
@@ -8547,7 +8547,7 @@
      "pick": "Miami +14",
      "key": "sp:A:14",
      "p": 0.585,
-     "odds": 1.901
+     "odds": 1.893
     },
     {
      "sport": "nfl",
@@ -8561,7 +8561,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:H",
      "p": 0.5847,
-     "odds": 1.578
+     "odds": 1.575
     },
     {
      "sport": "nfl",
@@ -29191,7 +29191,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -29215,7 +29218,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.342,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -29271,6 +29277,53 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": 4.911,
+   "value": true,
+   "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-19",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-21",
+     "kickoff": "2026-12-21T20:00:00Z",
+     "league": "Premier League",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.874,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2026-12-19",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T20:00:00Z",
+     "league": "Eredivisie",
+     "home": "Utrecht",
+     "away": "Heerenveen",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8671,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
@@ -29279,7 +29332,7 @@
    "singles": {
     "ganado": 277,
     "perdido": 61,
-    "pendiente": 26,
+    "pendiente": 28,
     "bets": 166,
     "profit": -5.42,
     "value_bets": 40,
@@ -29299,7 +29352,7 @@
    "singles": {
     "ganado": 202,
     "perdido": 25,
-    "pendiente": 13,
+    "pendiente": 15,
     "bets": 91,
     "profit": -0.53,
     "value_bets": 1,

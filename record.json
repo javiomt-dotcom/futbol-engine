@@ -20601,7 +20601,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -20625,7 +20628,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.342,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -20677,6 +20683,53 @@
     "key": "sp:H:5.5",
     "p": 0.7069,
     "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 4.911,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-19",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "league": "Premier League",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.874,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-19",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T20:00:00Z",
+    "league": "Eredivisie",
+    "home": "Utrecht",
+    "away": "Heerenveen",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8671,
+    "odds": null,
     "status": "pendiente",
     "score": null
    }
