@@ -18098,14 +18098,14 @@
     "key": "ml:H",
     "p": 0.8037,
     "odds": 1.077,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "28-7"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.077,
   "value": false,
-  "pnl": null
+  "pnl": 0.077
  },
  {
   "sport": "nfl",
@@ -18211,14 +18211,14 @@
     "key": "ml:H",
     "p": 0.8037,
     "odds": 1.077,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "28-7"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.335,
   "value": false,
-  "pnl": null
+  "pnl": 0.335
  },
  {
   "sport": "nfl",
@@ -18709,8 +18709,8 @@
     "key": "ml:H",
     "p": 0.8037,
     "odds": 1.088,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "28-7"
    },
    {
     "sport": "nfl",
@@ -18745,10 +18745,10 @@
     "score": "17-25"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.46,
   "value": false,
-  "pnl": null
+  "pnl": 0.46
  },
  {
   "sport": "nfl",
@@ -19734,14 +19734,14 @@
     "key": "ml:H",
     "p": 0.7942,
     "odds": 1.11,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "28-7"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.39,
   "value": false,
-  "pnl": null
+  "pnl": 0.39
  },
  {
   "sport": "nfl",
@@ -20063,8 +20063,8 @@
     "key": "ml:H",
     "p": 0.797,
     "odds": 1.114,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "28-7"
    },
    {
     "sport": "nfl",
@@ -21134,8 +21134,8 @@
     "key": "ml:H",
     "p": 0.7975,
     "odds": 1.104,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "28-7"
    },
    {
     "sport": "nfl",
@@ -21254,7 +21254,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.06,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21276,7 +21279,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.029,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21298,7 +21304,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21320,7 +21329,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21342,7 +21354,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21364,7 +21379,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21386,7 +21404,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.195,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21436,7 +21457,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -21482,6 +21506,365 @@
     "key": "1X",
     "p": 0.7433,
     "odds": 1.356,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 2.196,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T19:30:00Z",
+    "league": "LaLiga 2",
+    "home": "Celta B",
+    "away": "Eldense",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7972,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T17:00:00Z",
+    "league": "Turquía",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "pick": "Trabzonspor o empate",
+    "key": "1X",
+    "p": 0.7833,
+    "odds": 1.09,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:45:00Z",
+    "league": "Portugal",
+    "home": "Famalicao",
+    "away": "Porto",
+    "pick": "Porto o empate",
+    "key": "X2",
+    "p": 0.7777,
+    "odds": 1.077,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T18:45:00Z",
+    "league": "Portugal",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "pick": "Benfica o empate",
+    "key": "X2",
+    "p": 0.8856,
+    "odds": 0.985,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "league": "Premier League",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8739,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8035,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7429,
+    "odds": 1.254,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T17:00:00Z",
+    "league": "Turquía",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7353,
+    "odds": 1.157,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T18:45:00Z",
+    "league": "Portugal",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "pick": "Gana Benfica",
+    "key": "2",
+    "p": 0.7335,
+    "odds": 1.11,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_LA_SEA",
+    "date": "2026-12-25",
+    "kickoff": "2026-12-26T01:15:00Z",
+    "league": "NFL",
+    "home": "Seattle",
+    "away": "LA Rams",
+    "note": "QB: Sam Darnold vs Matthew Stafford",
+    "pick": "Gana Seattle",
+    "key": "ml:H",
+    "p": 0.6543,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_top",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_DEN_LV",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:25:00Z",
+    "league": "NFL",
+    "home": "Las Vegas",
+    "away": "Denver",
+    "note": "QB: Fernando Mendoza vs Bo Nix",
+    "pick": "Gana Denver",
+    "key": "ml:A",
+    "p": 0.7587,
+    "odds": 1.352,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7425,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7383,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7425,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7383,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_JAX_DAL",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-28T01:20:00Z",
+    "league": "NFL",
+    "home": "Dallas",
+    "away": "Jacksonville",
+    "note": "QB: Dak Prescott vs Trevor Lawrence",
+    "pick": "Gana Jacksonville",
+    "key": "ml:A",
+    "p": 0.7271,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7429,
+    "odds": 1.254,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7425,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7383,
+    "odds": null,
     "status": "pendiente",
     "score": null
    }
