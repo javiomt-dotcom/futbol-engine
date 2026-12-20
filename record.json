@@ -17915,14 +17915,14 @@
     "key": "ml:A",
     "p": 0.7501,
     "odds": 1.215,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "17-25"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.215,
   "value": false,
-  "pnl": null
+  "pnl": 0.215
  },
  {
   "sport": "futbol",
@@ -18741,8 +18741,8 @@
     "key": "ml:A",
     "p": 0.75,
     "odds": 1.219,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "17-25"
    }
   ],
   "status": "pendiente",
@@ -18954,8 +18954,8 @@
     "key": "ml:A",
     "p": 0.834,
     "odds": 1.219,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "17-25"
    },
    {
     "sport": "futbol",
@@ -19718,8 +19718,8 @@
     "key": "ml:A",
     "p": 0.8336,
     "odds": 1.152,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "17-25"
    },
    {
     "sport": "nfl",
@@ -20047,8 +20047,8 @@
     "key": "ml:A",
     "p": 0.8407,
     "odds": 1.154,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "17-25"
    },
    {
     "sport": "nfl",
@@ -20762,7 +20762,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20784,7 +20787,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20806,7 +20812,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.143,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20856,7 +20865,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -20906,7 +20918,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -20958,6 +20973,243 @@
     "key": "sp:A:4.5",
     "p": 0.7095,
     "odds": 1.855,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 4.772,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T14:00:00Z",
+    "league": "Premier League",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7492,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T16:30:00Z",
+    "league": "Bundesliga",
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7478,
+    "odds": 1.207,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "league": "LaLiga",
+    "home": "Alaves",
+    "away": "Elche",
+    "pick": "Alaves o empate",
+    "key": "1X",
+    "p": 0.7471,
+    "odds": 1.195,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_NE_NYJ",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "NY Jets",
+    "away": "New England",
+    "note": "QB: Geno Smith vs Tommy DeVito",
+    "pick": "New England +2.5",
+    "key": "sp:A:2.5",
+    "p": 0.7332,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_JAX_DAL",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-28T01:20:00Z",
+    "league": "NFL",
+    "home": "Dallas",
+    "away": "Jacksonville",
+    "note": "QB: Dak Prescott vs Trevor Lawrence",
+    "pick": "Gana Jacksonville",
+    "key": "ml:A",
+    "p": 0.7271,
+    "odds": 1.552,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_ARI_NO",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "New Orleans",
+    "away": "Arizona",
+    "note": "QB: Spencer Rattler vs Kedon Slovis",
+    "pick": "Más de 43.5 puntos",
+    "key": "ou:o:43.5",
+    "p": 0.6806,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_top",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_MIA_GB",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "league": "NFL",
+    "home": "Green Bay",
+    "away": "Miami",
+    "note": "QB: Jordan Love vs Kyle McCord",
+    "pick": "Gana Green Bay",
+    "key": "ml:H",
+    "p": 0.7975,
+    "odds": 1.104,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_DEN_LV",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:25:00Z",
+    "league": "NFL",
+    "home": "Las Vegas",
+    "away": "Denver",
+    "note": "QB: Fernando Mendoza vs Bo Nix",
+    "pick": "Gana Denver",
+    "key": "ml:A",
+    "p": 0.7587,
+    "odds": 1.341,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7425,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_15_NE_KC",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15:00Z",
+    "league": "NFL",
+    "home": "Kansas City",
+    "away": "New England",
+    "note": "QB: Patrick Mahomes vs Tommy DeVito",
+    "pick": "New England +10.5",
+    "key": "sp:A:10.5",
+    "p": 0.7425,
+    "odds": 1.917,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7383,
+    "odds": 1.342,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_NE_NYJ",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "NY Jets",
+    "away": "New England",
+    "note": "QB: Geno Smith vs Tommy DeVito",
+    "pick": "New England +2.5",
+    "key": "sp:A:2.5",
+    "p": 0.7332,
+    "odds": 1.909,
     "status": "pendiente",
     "score": null
    }
