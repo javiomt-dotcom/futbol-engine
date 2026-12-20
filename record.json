@@ -21030,7 +21030,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -21054,7 +21057,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.909,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -21078,7 +21084,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.552,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -21102,7 +21111,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.909,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -21158,7 +21170,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 2.838,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -21210,6 +21225,263 @@
     "key": "sp:A:2.5",
     "p": 0.7332,
     "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 4.911,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T20:00:00Z",
+    "league": "LaLiga 2",
+    "home": "Castellon",
+    "away": "Granada",
+    "pick": "Castellon o empate",
+    "key": "1X",
+    "p": 0.837,
+    "odds": 1.06,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T20:00:00Z",
+    "league": "LaLiga",
+    "home": "La Coruna",
+    "away": "Real Madrid",
+    "pick": "Real Madrid o empate",
+    "key": "X2",
+    "p": 0.8337,
+    "odds": 1.029,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8035,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "league": "Portugal",
+    "home": "Estrela",
+    "away": "Maritimo",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8009,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:15:00Z",
+    "league": "Bélgica",
+    "home": "Westerlo",
+    "away": "Gent",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8008,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "league": "LaLiga 2",
+    "home": "Andorra",
+    "away": "Cadiz",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8005,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "league": "Grecia",
+    "home": "Aris",
+    "away": "AEK",
+    "pick": "AEK o empate",
+    "key": "X2",
+    "p": 0.7994,
+    "odds": 1.195,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T19:00:00Z",
+    "league": "Eredivisie",
+    "home": "PSV Eindhoven",
+    "away": "Zwolle",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9171,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T18:45:00Z",
+    "league": "Portugal",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "pick": "Benfica o empate",
+    "key": "X2",
+    "p": 0.8856,
+    "odds": 0.985,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-21",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "league": "Premier League",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8739,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-20",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "league": "LaLiga",
+    "home": "Alaves",
+    "away": "Elche",
+    "pick": "Alaves o empate",
+    "key": "1X",
+    "p": 0.7471,
+    "odds": 1.195,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T17:00:00Z",
+    "league": "Serie A",
+    "home": "Genoa",
+    "away": "Udinese",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7443,
+    "odds": 1.355,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "league": "Bélgica",
+    "home": "St. Gilloise",
+    "away": "Club Brugge",
+    "pick": "St. Gilloise o empate",
+    "key": "1X",
+    "p": 0.7433,
+    "odds": 1.356,
     "status": "pendiente",
     "score": null
    }
