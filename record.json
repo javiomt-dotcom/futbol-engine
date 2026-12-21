@@ -21920,7 +21920,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.369,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -21944,7 +21947,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.461,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -22000,6 +22006,9 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 3.415,
+  "value": true,
+  "pnl": null
  }
 ]

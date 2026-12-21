@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:28:56Z",
+ "generated_at": "2026-12-21T20:49:21Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -90,7 +90,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7667,
-     "odds": 1.366
+     "odds": 1.373
     },
     {
      "sport": "nfl",
@@ -104,7 +104,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.304
+     "odds": 1.311
     },
     {
      "sport": "nfl",
@@ -132,7 +132,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7308,
-     "odds": 1.476
+     "odds": 1.481
     },
     {
      "sport": "nfl",
@@ -146,7 +146,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7221,
-     "odds": 1.369
+     "odds": 1.365
     },
     {
      "sport": "nfl",
@@ -174,7 +174,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6859,
-     "odds": 1.329
+     "odds": 1.312
     },
     {
      "sport": "nfl",
@@ -188,7 +188,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6528,
-     "odds": 1.461
+     "odds": 1.448
     },
     {
      "sport": "nfl",
@@ -202,7 +202,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.651,
-     "odds": 1.526
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -216,7 +216,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6442,
-     "odds": 1.546
+     "odds": 1.535
     },
     {
      "sport": "nfl",
@@ -244,7 +244,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6096,
-     "odds": 1.559
+     "odds": 1.578
     },
     {
      "sport": "nfl",
@@ -258,7 +258,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.5954,
-     "odds": 1.658
+     "odds": 1.645
     },
     {
      "sport": "nfl",
@@ -286,21 +286,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.5928,
-     "odds": 1.625
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CAR_PIT",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Carolina",
-     "note": "QB: Mason Rudolph vs Bryce Young",
-     "pick": "Más de 43.5 puntos",
-     "key": "ou:o:43.5",
-     "p": 0.5858,
-     "odds": 1.909
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -311,10 +297,24 @@
      "home": "Las Vegas",
      "away": "Tennessee",
      "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5506,
-     "odds": 1.99
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5653,
+     "odds": 1.833
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_CAR_PIT",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Carolina",
+     "note": "QB: Will Howard vs Bryce Young",
+     "pick": "Gana Carolina",
+     "key": "ml:A",
+     "p": 0.5625,
+     "odds": 1.667
     }
    ],
    "mid": [
@@ -330,7 +330,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.304
+     "odds": 1.311
     },
     {
      "sport": "futbol",
@@ -394,7 +394,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7308,
-     "odds": 1.476
+     "odds": 1.481
     },
     {
      "sport": "nfl",
@@ -408,7 +408,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7221,
-     "odds": 1.369
+     "odds": 1.365
     },
     {
      "sport": "nfl",
@@ -460,7 +460,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6859,
-     "odds": 1.329
+     "odds": 1.312
     },
     {
      "sport": "nfl",
@@ -500,7 +500,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6528,
-     "odds": 1.461
+     "odds": 1.448
     },
     {
      "sport": "nfl",
@@ -514,7 +514,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.651,
-     "odds": 1.526
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -528,7 +528,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6442,
-     "odds": 1.546
+     "odds": 1.535
     },
     {
      "sport": "nfl",
@@ -556,7 +556,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6096,
-     "odds": 1.559
+     "odds": 1.578
     },
     {
      "sport": "nfl",
@@ -570,7 +570,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.5954,
-     "odds": 1.658
+     "odds": 1.645
     },
     {
      "sport": "nfl",
@@ -598,21 +598,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.5928,
-     "odds": 1.625
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CAR_PIT",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Carolina",
-     "note": "QB: Mason Rudolph vs Bryce Young",
-     "pick": "Más de 43.5 puntos",
-     "key": "ou:o:43.5",
-     "p": 0.5858,
-     "odds": 1.909
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -623,10 +609,24 @@
      "home": "Las Vegas",
      "away": "Tennessee",
      "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5506,
-     "odds": 1.99
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5653,
+     "odds": 1.833
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_CAR_PIT",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Carolina",
+     "note": "QB: Will Howard vs Bryce Young",
+     "pick": "Gana Carolina",
+     "key": "ml:A",
+     "p": 0.5625,
+     "odds": 1.667
     }
    ],
    "status": null
@@ -807,7 +807,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7667,
-     "odds": 1.366
+     "odds": 1.373
     },
     {
      "sport": "nfl",
@@ -821,7 +821,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.304
+     "odds": 1.311
     },
     {
      "sport": "nfl",
@@ -849,7 +849,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7308,
-     "odds": 1.476
+     "odds": 1.481
     },
     {
      "sport": "nfl",
@@ -863,7 +863,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7221,
-     "odds": 1.369
+     "odds": 1.365
     },
     {
      "sport": "nfl",
@@ -891,7 +891,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6859,
-     "odds": 1.329
+     "odds": 1.312
     },
     {
      "sport": "nfl",
@@ -905,7 +905,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6528,
-     "odds": 1.461
+     "odds": 1.448
     },
     {
      "sport": "nfl",
@@ -919,7 +919,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.651,
-     "odds": 1.526
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -933,7 +933,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6442,
-     "odds": 1.546
+     "odds": 1.535
     },
     {
      "sport": "nfl",
@@ -961,7 +961,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6096,
-     "odds": 1.559
+     "odds": 1.578
     },
     {
      "sport": "nfl",
@@ -975,7 +975,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.5954,
-     "odds": 1.658
+     "odds": 1.645
     },
     {
      "sport": "nfl",
@@ -1003,21 +1003,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.5928,
-     "odds": 1.625
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CAR_PIT",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Carolina",
-     "note": "QB: Mason Rudolph vs Bryce Young",
-     "pick": "Más de 43.5 puntos",
-     "key": "ou:o:43.5",
-     "p": 0.5858,
-     "odds": 1.909
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -1028,10 +1014,24 @@
      "home": "Las Vegas",
      "away": "Tennessee",
      "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5506,
-     "odds": 1.99
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5653,
+     "odds": 1.833
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_CAR_PIT",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Carolina",
+     "note": "QB: Will Howard vs Bryce Young",
+     "pick": "Gana Carolina",
+     "key": "ml:A",
+     "p": 0.5625,
+     "odds": 1.667
     }
    ],
    "mid": [
@@ -1047,7 +1047,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.304
+     "odds": 1.311
     },
     {
      "sport": "nfl",
@@ -1075,7 +1075,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7308,
-     "odds": 1.476
+     "odds": 1.481
     },
     {
      "sport": "nfl",
@@ -1089,7 +1089,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7221,
-     "odds": 1.369
+     "odds": 1.365
     },
     {
      "sport": "nfl",
@@ -1117,7 +1117,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6859,
-     "odds": 1.329
+     "odds": 1.312
     },
     {
      "sport": "nfl",
@@ -1145,7 +1145,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6528,
-     "odds": 1.461
+     "odds": 1.448
     },
     {
      "sport": "nfl",
@@ -1159,7 +1159,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.651,
-     "odds": 1.526
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -1173,7 +1173,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6442,
-     "odds": 1.546
+     "odds": 1.535
     },
     {
      "sport": "nfl",
@@ -1201,7 +1201,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6096,
-     "odds": 1.559
+     "odds": 1.578
     },
     {
      "sport": "nfl",
@@ -1215,7 +1215,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.5954,
-     "odds": 1.658
+     "odds": 1.645
     },
     {
      "sport": "nfl",
@@ -1243,21 +1243,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.5928,
-     "odds": 1.625
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CAR_PIT",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Pittsburgh",
-     "away": "Carolina",
-     "note": "QB: Mason Rudolph vs Bryce Young",
-     "pick": "Más de 43.5 puntos",
-     "key": "ou:o:43.5",
-     "p": 0.5858,
-     "odds": 1.909
+     "odds": 1.633
     },
     {
      "sport": "nfl",
@@ -1268,10 +1254,24 @@
      "home": "Las Vegas",
      "away": "Tennessee",
      "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5506,
-     "odds": 1.99
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5653,
+     "odds": 1.833
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_CAR_PIT",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Pittsburgh",
+     "away": "Carolina",
+     "note": "QB: Will Howard vs Bryce Young",
+     "pick": "Gana Carolina",
+     "key": "ml:A",
+     "p": 0.5625,
+     "odds": 1.667
     }
    ],
    "status": null
@@ -23206,7 +23206,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.369,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -23230,7 +23233,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.461,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -23286,7 +23292,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 3.415,
+   "value": true,
+   "pnl": null
   }
  ],
  "record_summary": {
