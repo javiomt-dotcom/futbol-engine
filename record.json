@@ -22542,7 +22542,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -22590,6 +22593,215 @@
     "key": "ml:H",
     "p": 0.767,
     "odds": 1.366,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-22",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Ayr",
+    "away": "Morton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7681,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T18:00:00Z",
+    "league": "Grecia",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "pick": "Olympiakos o empate",
+    "key": "1X",
+    "p": 0.7502,
+    "odds": 1.198,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:30:00Z",
+    "league": "Escocia 2",
+    "home": "Arbroath",
+    "away": "Inverness C",
+    "pick": "Inverness C o empate",
+    "key": "X2",
+    "p": 0.7319,
+    "odds": 1.17,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-22",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:30:00Z",
+    "league": "Escocia 2",
+    "home": "Arbroath",
+    "away": "Inverness C",
+    "pick": "Inverness C o empate",
+    "key": "X2",
+    "p": 0.7319,
+    "odds": 1.17,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Ayr",
+    "away": "Morton",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7257,
+    "odds": 1.201,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T18:00:00Z",
+    "league": "Grecia",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.675,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2026-12-22",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Ayr",
+    "away": "Morton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7681,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_ARI_NO",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "New Orleans",
+    "away": "Arizona",
+    "note": "QB: Spencer Rattler vs Kedon Slovis",
+    "pick": "Gana New Orleans",
+    "key": "ml:H",
+    "p": 0.767,
+    "odds": 1.376,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T18:00:00Z",
+    "league": "Grecia",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "pick": "Olympiakos o empate",
+    "key": "1X",
+    "p": 0.7502,
+    "odds": 1.198,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-22",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7462,
+    "odds": 1.309,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:30:00Z",
+    "league": "Escocia 2",
+    "home": "Arbroath",
+    "away": "Inverness C",
+    "pick": "Inverness C o empate",
+    "key": "X2",
+    "p": 0.7319,
+    "odds": 1.17,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_JAX_DAL",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-28T01:20:00Z",
+    "league": "NFL",
+    "home": "Dallas",
+    "away": "Jacksonville",
+    "note": "QB: Dak Prescott vs Trevor Lawrence",
+    "pick": "Gana Jacksonville",
+    "key": "ml:A",
+    "p": 0.7316,
+    "odds": 1.485,
     "status": "pendiente",
     "score": null
    }

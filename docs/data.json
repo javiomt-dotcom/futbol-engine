@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:46:45Z",
+ "generated_at": "2026-12-22T22:44:14Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -54,7 +54,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.767,
-     "odds": 1.366
+     "odds": 1.376
     },
     {
      "sport": "futbol",
@@ -80,7 +80,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7462,
-     "odds": 1.315
+     "odds": 1.309
     },
     {
      "sport": "futbol",
@@ -118,7 +118,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7316,
-     "odds": 1.478
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -132,7 +132,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7219,
-     "odds": 1.389
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -146,7 +146,7 @@
      "pick": "New England +1.5",
      "key": "sp:A:1.5",
      "p": 0.6918,
-     "odds": 1.971
+     "odds": 1.962
     },
     {
      "sport": "nfl",
@@ -160,7 +160,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6864,
-     "odds": 1.282
+     "odds": 1.276
     },
     {
      "sport": "nfl",
@@ -202,7 +202,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6436,
-     "odds": 1.532
+     "odds": 1.543
     },
     {
      "sport": "nfl",
@@ -216,7 +216,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6121,
-     "odds": 1.556
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -258,7 +258,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6048,
-     "odds": 1.578
+     "odds": 1.552
     },
     {
      "sport": "nfl",
@@ -286,7 +286,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5636,
-     "odds": 1.658
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -316,7 +316,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7462,
-     "odds": 1.315
+     "odds": 1.309
     },
     {
      "sport": "futbol",
@@ -366,7 +366,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7316,
-     "odds": 1.478
+     "odds": 1.485
     },
     {
      "sport": "futbol",
@@ -392,7 +392,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7219,
-     "odds": 1.389
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -406,7 +406,7 @@
      "pick": "New England +1.5",
      "key": "sp:A:1.5",
      "p": 0.6918,
-     "odds": 1.971
+     "odds": 1.962
     },
     {
      "sport": "nfl",
@@ -420,7 +420,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6864,
-     "odds": 1.282
+     "odds": 1.276
     },
     {
      "sport": "futbol",
@@ -488,7 +488,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6436,
-     "odds": 1.532
+     "odds": 1.543
     },
     {
      "sport": "nfl",
@@ -502,7 +502,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6121,
-     "odds": 1.556
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -544,7 +544,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6048,
-     "odds": 1.578
+     "odds": 1.552
     },
     {
      "sport": "nfl",
@@ -572,7 +572,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5636,
-     "odds": 1.658
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -755,7 +755,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.767,
-     "odds": 1.366
+     "odds": 1.376
     },
     {
      "sport": "nfl",
@@ -769,7 +769,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7462,
-     "odds": 1.315
+     "odds": 1.309
     },
     {
      "sport": "nfl",
@@ -783,7 +783,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7316,
-     "odds": 1.478
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -797,7 +797,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7219,
-     "odds": 1.389
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -811,7 +811,7 @@
      "pick": "New England +1.5",
      "key": "sp:A:1.5",
      "p": 0.6918,
-     "odds": 1.971
+     "odds": 1.962
     },
     {
      "sport": "nfl",
@@ -825,7 +825,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6864,
-     "odds": 1.282
+     "odds": 1.276
     },
     {
      "sport": "nfl",
@@ -867,7 +867,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6436,
-     "odds": 1.532
+     "odds": 1.543
     },
     {
      "sport": "nfl",
@@ -881,7 +881,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6121,
-     "odds": 1.556
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -923,7 +923,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6048,
-     "odds": 1.578
+     "odds": 1.552
     },
     {
      "sport": "nfl",
@@ -951,7 +951,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5636,
-     "odds": 1.658
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -981,7 +981,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7462,
-     "odds": 1.315
+     "odds": 1.309
     },
     {
      "sport": "nfl",
@@ -995,7 +995,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7316,
-     "odds": 1.478
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -1009,7 +1009,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7219,
-     "odds": 1.389
+     "odds": 1.405
     },
     {
      "sport": "nfl",
@@ -1023,7 +1023,7 @@
      "pick": "New England +1.5",
      "key": "sp:A:1.5",
      "p": 0.6918,
-     "odds": 1.971
+     "odds": 1.962
     },
     {
      "sport": "nfl",
@@ -1037,7 +1037,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6864,
-     "odds": 1.282
+     "odds": 1.276
     },
     {
      "sport": "nfl",
@@ -1093,7 +1093,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6436,
-     "odds": 1.532
+     "odds": 1.543
     },
     {
      "sport": "nfl",
@@ -1107,7 +1107,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6121,
-     "odds": 1.556
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -1149,7 +1149,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6048,
-     "odds": 1.578
+     "odds": 1.552
     },
     {
      "sport": "nfl",
@@ -1177,7 +1177,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5636,
-     "odds": 1.658
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -23748,7 +23748,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "todas",
@@ -23800,6 +23803,215 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_top",
+   "made": "2026-12-22",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "league": "Escocia 2",
+     "home": "Ayr",
+     "away": "Morton",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7681,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T18:00:00Z",
+     "league": "Grecia",
+     "home": "Olympiakos",
+     "away": "AEK",
+     "pick": "Olympiakos o empate",
+     "key": "1X",
+     "p": 0.7502,
+     "odds": 1.198,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T19:30:00Z",
+     "league": "Escocia 2",
+     "home": "Arbroath",
+     "away": "Inverness C",
+     "pick": "Inverness C o empate",
+     "key": "X2",
+     "p": 0.7319,
+     "odds": 1.17,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_mid",
+   "made": "2026-12-22",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T19:30:00Z",
+     "league": "Escocia 2",
+     "home": "Arbroath",
+     "away": "Inverness C",
+     "pick": "Inverness C o empate",
+     "key": "X2",
+     "p": 0.7319,
+     "odds": 1.17,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "league": "Escocia 2",
+     "home": "Ayr",
+     "away": "Morton",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7257,
+     "odds": 1.201,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T18:00:00Z",
+     "league": "Grecia",
+     "home": "Olympiakos",
+     "away": "AEK",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.675,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "todas",
+   "type": "parlay_top",
+   "made": "2026-12-22",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "league": "Escocia 2",
+     "home": "Ayr",
+     "away": "Morton",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7681,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_ARI_NO",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "New Orleans",
+     "away": "Arizona",
+     "note": "QB: Spencer Rattler vs Kedon Slovis",
+     "pick": "Gana New Orleans",
+     "key": "ml:H",
+     "p": 0.767,
+     "odds": 1.376,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T18:00:00Z",
+     "league": "Grecia",
+     "home": "Olympiakos",
+     "away": "AEK",
+     "pick": "Olympiakos o empate",
+     "key": "1X",
+     "p": 0.7502,
+     "odds": 1.198,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "todas",
+   "type": "parlay_mid",
+   "made": "2026-12-22",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_16_WAS_MIN",
+     "date": "2026-12-26",
+     "kickoff": "2026-12-27T01:00:00Z",
+     "league": "NFL",
+     "home": "Minnesota",
+     "away": "Washington",
+     "note": "QB: Kirk Cousins vs Jayden Daniels",
+     "pick": "Gana Minnesota",
+     "key": "ml:H",
+     "p": 0.7462,
+     "odds": 1.309,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T19:30:00Z",
+     "league": "Escocia 2",
+     "home": "Arbroath",
+     "away": "Inverness C",
+     "pick": "Inverness C o empate",
+     "key": "X2",
+     "p": 0.7319,
+     "odds": 1.17,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_JAX_DAL",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-28T01:20:00Z",
+     "league": "NFL",
+     "home": "Dallas",
+     "away": "Jacksonville",
+     "note": "QB: Dak Prescott vs Trevor Lawrence",
+     "pick": "Gana Jacksonville",
+     "key": "ml:A",
+     "p": 0.7316,
+     "odds": 1.485,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
@@ -23817,7 +24029,7 @@
    "parlays": {
     "ganado": 111,
     "perdido": 102,
-    "pendiente": 13,
+    "pendiente": 17,
     "bets": 103,
     "profit": 7.41,
     "value_bets": 64,
@@ -23837,7 +24049,7 @@
    "parlays": {
     "ganado": 64,
     "perdido": 23,
-    "pendiente": 3,
+    "pendiente": 5,
     "bets": 20,
     "profit": 3.05,
     "value_bets": 0,
