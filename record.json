@@ -22176,7 +22176,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.008,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -22198,7 +22201,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.178,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -22220,7 +22226,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -22242,7 +22251,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.198,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -22264,7 +22276,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -22286,7 +22301,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.17,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -22336,7 +22354,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -22386,7 +22407,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -22410,7 +22434,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.568,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -22458,6 +22485,111 @@
     "key": "o1.5",
     "p": 0.7331,
     "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-22",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-22",
+    "kickoff": "2026-12-22T20:45:00Z",
+    "league": "Portugal",
+    "home": "Sp Lisbon",
+    "away": "Estoril",
+    "pick": "Sp Lisbon o empate",
+    "key": "1X",
+    "p": 0.8898,
+    "odds": 1.008,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Ayr",
+    "away": "Morton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7681,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T18:00:00Z",
+    "league": "Grecia",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "pick": "Olympiakos o empate",
+    "key": "1X",
+    "p": 0.7502,
+    "odds": 1.198,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2026-12-22",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-22",
+    "kickoff": "2026-12-22T20:45:00Z",
+    "league": "Portugal",
+    "home": "Sp Lisbon",
+    "away": "Estoril",
+    "pick": "Sp Lisbon o empate",
+    "key": "1X",
+    "p": 0.8898,
+    "odds": 1.008,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Ayr",
+    "away": "Morton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7681,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_ARI_NO",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "New Orleans",
+    "away": "Arizona",
+    "note": "QB: Spencer Rattler vs Kedon Slovis",
+    "pick": "Gana New Orleans",
+    "key": "ml:H",
+    "p": 0.767,
+    "odds": 1.366,
     "status": "pendiente",
     "score": null
    }
