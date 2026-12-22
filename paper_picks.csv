@@ -153,23 +153,23 @@ date,league,home,away,market,pick,odds,p,ev,stake,status,pnl
 2026-12-13,SP1,Sociedad,Getafe,ou,Menos de 2.5,1.99,0.5629,0.1203,0.01,ganado,0.990
 2026-12-13,SP1,Real Madrid,Osasuna,ou,Menos de 2.5,3.54,0.4007,0.4185,0.01,perdido,-1.000
 2026-12-14,SP1,Espanol,Celta,ou,Menos de 2.5,1.7,0.6679,0.1354,0.01,ganado,0.700
-2026-12-19,D1,Augsburg,Paderborn,ou,Menos de 2.5,3.09,0.3532,0.0914,0.01,pendiente,
-2026-12-19,D1,Elversberg,Hamburg,ou,Más de 2.5,1.5,0.7382,0.1073,0.01,pendiente,
-2026-12-19,D1,RB Leipzig,Dortmund,ou,Menos de 2.5,3.35,0.3748,0.2557,0.01,pendiente,
-2026-12-20,D1,Union Berlin,Hoffenheim,ou,Menos de 2.5,2.69,0.4147,0.1155,0.01,pendiente,
-2026-12-20,D1,Schalke 04,M'gladbach,ou,Menos de 2.5,2.3,0.5577,0.2826,0.01,pendiente,
-2026-12-19,E0,Bournemouth,Coventry,ou,Más de 2.5,1.52,0.6886,0.0467,0.01,pendiente,
-2026-12-19,E0,Leeds,Fulham,ou,Menos de 2.5,1.79,0.6453,0.1551,0.01,pendiente,
-2026-12-19,E0,Man City,Hull,1x2,Visita,9.55,0.1284,0.226,0.0066,pendiente,
-2026-12-19,E0,Man City,Hull,ou,Menos de 2.5,2.88,0.5194,0.496,0.01,pendiente,
-2026-12-19,E0,Liverpool,Tottenham,ou,Menos de 2.5,2.24,0.5184,0.1612,0.01,pendiente,
-2026-12-20,E0,Arsenal,Man United,ou,Menos de 2.5,2.72,0.3956,0.076,0.01,pendiente,
-2026-12-21,E0,Chelsea,Aston Villa,ou,Más de 2.5,1.53,0.7199,0.1014,0.01,pendiente,
-2026-12-19,I1,Sassuolo,Parma,ou,Menos de 2.5,1.92,0.5916,0.1359,0.01,pendiente,
-2026-12-19,I1,Milan,Como,ou,Menos de 2.5,2.01,0.5763,0.1585,0.01,pendiente,
-2026-12-20,I1,Genoa,Udinese,ou,Más de 2.5,2.3,0.4557,0.0481,0.0092,pendiente,
-2026-12-20,I1,Atalanta,Napoli,ou,Menos de 2.5,2.65,0.5224,0.3844,0.01,pendiente,
-2026-12-19,SP1,Sevilla,Santander,ou,Más de 2.5,1.43,0.7243,0.0358,0.01,pendiente,
-2026-12-19,SP1,Valencia,Espanol,ou,Menos de 2.5,1.71,0.6458,0.1044,0.01,pendiente,
-2026-12-20,SP1,Getafe,Levante,ou,Menos de 2.5,1.64,0.6586,0.0802,0.01,pendiente,
-2026-12-20,SP1,La Coruna,Real Madrid,ou,Menos de 2.5,3.23,0.4372,0.4121,0.01,pendiente,
+2026-12-19,D1,Augsburg,Paderborn,ou,Menos de 2.5,3.09,0.3532,0.0914,0.01,perdido,-1.000
+2026-12-19,D1,Elversberg,Hamburg,ou,Más de 2.5,1.5,0.7382,0.1073,0.01,perdido,-1.000
+2026-12-19,D1,RB Leipzig,Dortmund,ou,Menos de 2.5,3.35,0.3748,0.2557,0.01,ganado,2.350
+2026-12-20,D1,Union Berlin,Hoffenheim,ou,Menos de 2.5,2.69,0.4147,0.1155,0.01,perdido,-1.000
+2026-12-20,D1,Schalke 04,M'gladbach,ou,Menos de 2.5,2.3,0.5577,0.2826,0.01,perdido,-1.000
+2026-12-19,E0,Bournemouth,Coventry,ou,Más de 2.5,1.52,0.6886,0.0467,0.01,perdido,-1.000
+2026-12-19,E0,Leeds,Fulham,ou,Menos de 2.5,1.79,0.6453,0.1551,0.01,perdido,-1.000
+2026-12-19,E0,Man City,Hull,1x2,Visita,9.55,0.1284,0.226,0.0066,perdido,-1.000
+2026-12-19,E0,Man City,Hull,ou,Menos de 2.5,2.88,0.5194,0.496,0.01,perdido,-1.000
+2026-12-19,E0,Liverpool,Tottenham,ou,Menos de 2.5,2.24,0.5184,0.1612,0.01,perdido,-1.000
+2026-12-20,E0,Arsenal,Man United,ou,Menos de 2.5,2.72,0.3956,0.076,0.01,perdido,-1.000
+2026-12-21,E0,Chelsea,Aston Villa,ou,Más de 2.5,1.53,0.7199,0.1014,0.01,perdido,-1.000
+2026-12-19,I1,Sassuolo,Parma,ou,Menos de 2.5,1.92,0.5916,0.1359,0.01,perdido,-1.000
+2026-12-19,I1,Milan,Como,ou,Menos de 2.5,2.01,0.5763,0.1585,0.01,ganado,1.010
+2026-12-20,I1,Genoa,Udinese,ou,Más de 2.5,2.3,0.4557,0.0481,0.0092,perdido,-1.000
+2026-12-20,I1,Atalanta,Napoli,ou,Menos de 2.5,2.65,0.5224,0.3844,0.01,perdido,-1.000
+2026-12-19,SP1,Sevilla,Santander,ou,Más de 2.5,1.43,0.7243,0.0358,0.01,ganado,0.430
+2026-12-19,SP1,Valencia,Espanol,ou,Menos de 2.5,1.71,0.6458,0.1044,0.01,ganado,0.710
+2026-12-20,SP1,Getafe,Levante,ou,Menos de 2.5,1.64,0.6586,0.0802,0.01,ganado,0.640
+2026-12-20,SP1,La Coruna,Real Madrid,ou,Menos de 2.5,3.23,0.4372,0.4121,0.01,perdido,-1.000
