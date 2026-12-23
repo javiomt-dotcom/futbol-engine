@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:40:42Z",
+ "generated_at": "2026-12-23T22:33:45Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -30,7 +30,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7672,
-     "odds": 1.366
+     "odds": 1.365
     },
     {
      "sport": "futbol",
@@ -56,7 +56,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.318
+     "odds": 1.317
     },
     {
      "sport": "futbol",
@@ -96,7 +96,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.389
+     "odds": 1.385
     },
     {
      "sport": "nfl",
@@ -107,10 +107,10 @@
      "home": "NY Jets",
      "away": "New England",
      "note": "QB: Geno Smith vs Tommy DeVito",
-     "pick": "New England +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6917,
-     "odds": 1.962
+     "pick": "New England +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.7174,
+     "odds": 1.926
     },
     {
      "sport": "nfl",
@@ -124,7 +124,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.277
+     "odds": 1.284
     },
     {
      "sport": "nfl",
@@ -138,7 +138,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.483
+     "odds": 1.476
     },
     {
      "sport": "nfl",
@@ -152,7 +152,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.524
+     "odds": 1.518
     },
     {
      "sport": "nfl",
@@ -180,7 +180,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6122,
-     "odds": 1.571
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -194,7 +194,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.885
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -208,7 +208,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.662
+     "odds": 1.667
     },
     {
      "sport": "nfl",
@@ -222,21 +222,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.552
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CLE_BAL",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Baltimore",
-     "away": "Cleveland",
-     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.595,
-     "odds": 1.87
+     "odds": 1.549
     },
     {
      "sport": "nfl",
@@ -254,6 +240,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_CLE_BAL",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Baltimore",
+     "away": "Cleveland",
+     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
+     "pick": "Más de 41.5 puntos",
+     "key": "ou:o:41.5",
+     "p": 0.5668,
+     "odds": 1.971
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -264,7 +264,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.671
+     "odds": 1.637
     }
    ],
    "mid": [
@@ -280,7 +280,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.318
+     "odds": 1.317
     },
     {
      "sport": "futbol",
@@ -332,7 +332,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.389
+     "odds": 1.385
     },
     {
      "sport": "nfl",
@@ -343,10 +343,10 @@
      "home": "NY Jets",
      "away": "New England",
      "note": "QB: Geno Smith vs Tommy DeVito",
-     "pick": "New England +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6917,
-     "odds": 1.962
+     "pick": "New England +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.7174,
+     "odds": 1.926
     },
     {
      "sport": "nfl",
@@ -360,7 +360,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.277
+     "odds": 1.284
     },
     {
      "sport": "futbol",
@@ -400,7 +400,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.483
+     "odds": 1.476
     },
     {
      "sport": "nfl",
@@ -414,7 +414,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.524
+     "odds": 1.518
     },
     {
      "sport": "nfl",
@@ -442,7 +442,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6122,
-     "odds": 1.571
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -456,7 +456,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.885
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -470,7 +470,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.662
+     "odds": 1.667
     },
     {
      "sport": "nfl",
@@ -484,21 +484,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.552
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CLE_BAL",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Baltimore",
-     "away": "Cleveland",
-     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.595,
-     "odds": 1.87
+     "odds": 1.549
     },
     {
      "sport": "nfl",
@@ -516,6 +502,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_CLE_BAL",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Baltimore",
+     "away": "Cleveland",
+     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
+     "pick": "Más de 41.5 puntos",
+     "key": "ou:o:41.5",
+     "p": 0.5668,
+     "odds": 1.971
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -526,7 +526,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.671
+     "odds": 1.637
     }
    ],
    "status": null
@@ -635,7 +635,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7672,
-     "odds": 1.366
+     "odds": 1.365
     },
     {
      "sport": "nfl",
@@ -649,7 +649,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.318
+     "odds": 1.317
     },
     {
      "sport": "nfl",
@@ -677,7 +677,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.389
+     "odds": 1.385
     },
     {
      "sport": "nfl",
@@ -688,10 +688,10 @@
      "home": "NY Jets",
      "away": "New England",
      "note": "QB: Geno Smith vs Tommy DeVito",
-     "pick": "New England +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6917,
-     "odds": 1.962
+     "pick": "New England +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.7174,
+     "odds": 1.926
     },
     {
      "sport": "nfl",
@@ -705,7 +705,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.277
+     "odds": 1.284
     },
     {
      "sport": "nfl",
@@ -719,7 +719,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.483
+     "odds": 1.476
     },
     {
      "sport": "nfl",
@@ -733,7 +733,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.524
+     "odds": 1.518
     },
     {
      "sport": "nfl",
@@ -761,7 +761,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6122,
-     "odds": 1.571
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -775,7 +775,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.885
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -789,7 +789,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.662
+     "odds": 1.667
     },
     {
      "sport": "nfl",
@@ -803,21 +803,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.552
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CLE_BAL",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Baltimore",
-     "away": "Cleveland",
-     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.595,
-     "odds": 1.87
+     "odds": 1.549
     },
     {
      "sport": "nfl",
@@ -835,6 +821,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_CLE_BAL",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Baltimore",
+     "away": "Cleveland",
+     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
+     "pick": "Más de 41.5 puntos",
+     "key": "ou:o:41.5",
+     "p": 0.5668,
+     "odds": 1.971
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -845,7 +845,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.671
+     "odds": 1.637
     }
    ],
    "mid": [
@@ -861,7 +861,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.318
+     "odds": 1.317
     },
     {
      "sport": "nfl",
@@ -889,7 +889,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.389
+     "odds": 1.385
     },
     {
      "sport": "nfl",
@@ -900,10 +900,10 @@
      "home": "NY Jets",
      "away": "New England",
      "note": "QB: Geno Smith vs Tommy DeVito",
-     "pick": "New England +1.5",
-     "key": "sp:A:1.5",
-     "p": 0.6917,
-     "odds": 1.962
+     "pick": "New England +2.5",
+     "key": "sp:A:2.5",
+     "p": 0.7174,
+     "odds": 1.926
     },
     {
      "sport": "nfl",
@@ -917,7 +917,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.277
+     "odds": 1.284
     },
     {
      "sport": "nfl",
@@ -945,7 +945,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.483
+     "odds": 1.476
     },
     {
      "sport": "nfl",
@@ -959,7 +959,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.524
+     "odds": 1.518
     },
     {
      "sport": "nfl",
@@ -987,7 +987,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6122,
-     "odds": 1.571
+     "odds": 1.581
     },
     {
      "sport": "nfl",
@@ -1001,7 +1001,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.885
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -1015,7 +1015,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.662
+     "odds": 1.667
     },
     {
      "sport": "nfl",
@@ -1029,21 +1029,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.552
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_CLE_BAL",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "league": "NFL",
-     "home": "Baltimore",
-     "away": "Cleveland",
-     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.595,
-     "odds": 1.87
+     "odds": 1.549
     },
     {
      "sport": "nfl",
@@ -1061,6 +1047,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_CLE_BAL",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "Baltimore",
+     "away": "Cleveland",
+     "note": "QB: Jacoby Brissett vs Shedeur Sanders",
+     "pick": "Más de 41.5 puntos",
+     "key": "ou:o:41.5",
+     "p": 0.5668,
+     "odds": 1.971
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -1071,7 +1071,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.671
+     "odds": 1.637
     }
    ],
    "status": null
@@ -23958,7 +23958,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   }
  ],
  "record_summary": {
