@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:33:41Z",
+ "generated_at": "2026-12-23T18:40:42Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -30,7 +30,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7672,
-     "odds": 1.365
+     "odds": 1.366
     },
     {
      "sport": "futbol",
@@ -56,7 +56,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.317
+     "odds": 1.318
     },
     {
      "sport": "futbol",
@@ -82,7 +82,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.476
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -96,7 +96,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.417
+     "odds": 1.389
     },
     {
      "sport": "nfl",
@@ -124,7 +124,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.285
+     "odds": 1.277
     },
     {
      "sport": "nfl",
@@ -138,7 +138,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.503
+     "odds": 1.483
     },
     {
      "sport": "nfl",
@@ -152,7 +152,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.521
+     "odds": 1.524
     },
     {
      "sport": "nfl",
@@ -194,7 +194,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.909
+     "odds": 1.885
     },
     {
      "sport": "nfl",
@@ -208,7 +208,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.667
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -240,6 +240,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_TEN_LV",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T21:05:00Z",
+     "league": "NFL",
+     "home": "Las Vegas",
+     "away": "Tennessee",
+     "note": "QB: Fernando Mendoza vs Cam Ward",
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5669,
+     "odds": 1.862
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -250,21 +264,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.662
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_TEN_LV",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T21:05:00Z",
-     "league": "NFL",
-     "home": "Las Vegas",
-     "away": "Tennessee",
-     "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5522,
-     "odds": 2.01
+     "odds": 1.671
     }
    ],
    "mid": [
@@ -280,7 +280,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.317
+     "odds": 1.318
     },
     {
      "sport": "futbol",
@@ -306,7 +306,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.476
+     "odds": 1.488
     },
     {
      "sport": "futbol",
@@ -332,7 +332,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.417
+     "odds": 1.389
     },
     {
      "sport": "nfl",
@@ -360,7 +360,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.285
+     "odds": 1.277
     },
     {
      "sport": "futbol",
@@ -400,7 +400,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.503
+     "odds": 1.483
     },
     {
      "sport": "nfl",
@@ -414,7 +414,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.521
+     "odds": 1.524
     },
     {
      "sport": "nfl",
@@ -456,7 +456,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.909
+     "odds": 1.885
     },
     {
      "sport": "nfl",
@@ -470,7 +470,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.667
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -502,6 +502,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_TEN_LV",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T21:05:00Z",
+     "league": "NFL",
+     "home": "Las Vegas",
+     "away": "Tennessee",
+     "note": "QB: Fernando Mendoza vs Cam Ward",
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5669,
+     "odds": 1.862
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -512,21 +526,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.662
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_TEN_LV",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T21:05:00Z",
-     "league": "NFL",
-     "home": "Las Vegas",
-     "away": "Tennessee",
-     "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5522,
-     "odds": 2.01
+     "odds": 1.671
     }
    ],
    "status": null
@@ -635,7 +635,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7672,
-     "odds": 1.365
+     "odds": 1.366
     },
     {
      "sport": "nfl",
@@ -649,7 +649,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.317
+     "odds": 1.318
     },
     {
      "sport": "nfl",
@@ -663,7 +663,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.476
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -677,7 +677,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.417
+     "odds": 1.389
     },
     {
      "sport": "nfl",
@@ -705,7 +705,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.285
+     "odds": 1.277
     },
     {
      "sport": "nfl",
@@ -719,7 +719,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.503
+     "odds": 1.483
     },
     {
      "sport": "nfl",
@@ -733,7 +733,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.521
+     "odds": 1.524
     },
     {
      "sport": "nfl",
@@ -775,7 +775,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.909
+     "odds": 1.885
     },
     {
      "sport": "nfl",
@@ -789,7 +789,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.667
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -821,6 +821,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_TEN_LV",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T21:05:00Z",
+     "league": "NFL",
+     "home": "Las Vegas",
+     "away": "Tennessee",
+     "note": "QB: Fernando Mendoza vs Cam Ward",
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5669,
+     "odds": 1.862
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -831,21 +845,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.662
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_TEN_LV",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T21:05:00Z",
-     "league": "NFL",
-     "home": "Las Vegas",
-     "away": "Tennessee",
-     "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5522,
-     "odds": 2.01
+     "odds": 1.671
     }
    ],
    "mid": [
@@ -861,7 +861,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:H",
      "p": 0.7459,
-     "odds": 1.317
+     "odds": 1.318
     },
     {
      "sport": "nfl",
@@ -875,7 +875,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.476
+     "odds": 1.488
     },
     {
      "sport": "nfl",
@@ -889,7 +889,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7218,
-     "odds": 1.417
+     "odds": 1.389
     },
     {
      "sport": "nfl",
@@ -917,7 +917,7 @@
      "pick": "Gana Houston",
      "key": "ml:A",
      "p": 0.6866,
-     "odds": 1.285
+     "odds": 1.277
     },
     {
      "sport": "nfl",
@@ -945,7 +945,7 @@
      "pick": "Gana LA Chargers",
      "key": "ml:A",
      "p": 0.6542,
-     "odds": 1.503
+     "odds": 1.483
     },
     {
      "sport": "nfl",
@@ -959,7 +959,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6508,
-     "odds": 1.521
+     "odds": 1.524
     },
     {
      "sport": "nfl",
@@ -1001,7 +1001,7 @@
      "pick": "Indianapolis +7",
      "key": "sp:H:7",
      "p": 0.6107,
-     "odds": 1.909
+     "odds": 1.885
     },
     {
      "sport": "nfl",
@@ -1015,7 +1015,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6047,
-     "odds": 1.667
+     "odds": 1.662
     },
     {
      "sport": "nfl",
@@ -1047,6 +1047,20 @@
     },
     {
      "sport": "nfl",
+     "id": "2026_16_TEN_LV",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T21:05:00Z",
+     "league": "NFL",
+     "home": "Las Vegas",
+     "away": "Tennessee",
+     "note": "QB: Fernando Mendoza vs Cam Ward",
+     "pick": "Tennessee +3",
+     "key": "sp:A:3",
+     "p": 0.5669,
+     "odds": 1.862
+    },
+    {
+     "sport": "nfl",
      "id": "2026_16_CAR_PIT",
      "date": "2026-12-27",
      "kickoff": "2026-12-27T18:00:00Z",
@@ -1057,21 +1071,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5642,
-     "odds": 1.662
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_TEN_LV",
-     "date": "2026-12-27",
-     "kickoff": "2026-12-27T21:05:00Z",
-     "league": "NFL",
-     "home": "Las Vegas",
-     "away": "Tennessee",
-     "note": "QB: Fernando Mendoza vs Cam Ward",
-     "pick": "Tennessee +2.5",
-     "key": "sp:A:2.5",
-     "p": 0.5522,
-     "odds": 2.01
+     "odds": 1.671
     }
    ],
    "status": null
@@ -23905,6 +23905,60 @@
    "odds": 2.274,
    "value": false,
    "pnl": null
+  },
+  {
+   "sport": "todas",
+   "type": "parlay_top",
+   "made": "2026-12-23",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2026-12-23",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "league": "Escocia 2",
+     "home": "Ayr",
+     "away": "Morton",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7683,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_ARI_NO",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "league": "NFL",
+     "home": "New Orleans",
+     "away": "Arizona",
+     "note": "QB: Spencer Rattler vs Kedon Slovis",
+     "pick": "Gana New Orleans",
+     "key": "ml:H",
+     "p": 0.7672,
+     "odds": 1.366,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_16_WAS_MIN",
+     "date": "2026-12-26",
+     "kickoff": "2026-12-27T01:00:00Z",
+     "league": "NFL",
+     "home": "Minnesota",
+     "away": "Washington",
+     "note": "QB: Kirk Cousins vs Jayden Daniels",
+     "pick": "Gana Minnesota",
+     "key": "ml:H",
+     "p": 0.7459,
+     "odds": 1.318,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
   }
  ],
  "record_summary": {
@@ -23921,7 +23975,7 @@
    "parlays": {
     "ganado": 111,
     "perdido": 102,
-    "pendiente": 17,
+    "pendiente": 18,
     "bets": 103,
     "profit": 7.41,
     "value_bets": 64,

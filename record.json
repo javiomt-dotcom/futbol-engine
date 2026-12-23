@@ -22819,5 +22819,59 @@
   "odds": 2.274,
   "value": false,
   "pnl": null
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2026-12-23",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-23",
+    "kickoff": "2026-12-23T19:45:00Z",
+    "league": "Escocia 2",
+    "home": "Ayr",
+    "away": "Morton",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7683,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_ARI_NO",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "New Orleans",
+    "away": "Arizona",
+    "note": "QB: Spencer Rattler vs Kedon Slovis",
+    "pick": "Gana New Orleans",
+    "key": "ml:H",
+    "p": 0.7672,
+    "odds": 1.366,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7459,
+    "odds": 1.318,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
