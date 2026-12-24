@@ -22899,7 +22899,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.307,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -22951,6 +22954,329 @@
     "key": "sp:A:3",
     "p": 0.7297,
     "odds": 1.855,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 3.643,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "Escocia 2",
+    "home": "Partick",
+    "away": "Queens Park",
+    "pick": "Partick o empate",
+    "key": "1X",
+    "p": 0.9176,
+    "odds": 1.009,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-28",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "league": "Portugal",
+    "home": "Porto",
+    "away": "Nacional",
+    "pick": "Porto o empate",
+    "key": "1X",
+    "p": 0.8971,
+    "odds": 0.978,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "League One",
+    "home": "Luton",
+    "away": "Bromley",
+    "pick": "Luton o empate",
+    "key": "1X",
+    "p": 0.8925,
+    "odds": 1.028,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "National League",
+    "home": "Boreham Wood",
+    "away": "Wealdstone",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8764,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "league": "Championship",
+    "home": "Bolton",
+    "away": "Burnley",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8738,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Premier League",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8703,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "National League",
+    "home": "Southend",
+    "away": "Hornchurch",
+    "pick": "Southend o empate",
+    "key": "1X",
+    "p": 0.8659,
+    "odds": 1.048,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "Championship",
+    "home": "Cardiff",
+    "away": "Millwall",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8633,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "league": "National League",
+    "home": "Eastleigh",
+    "away": "Worthing",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.86,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T17:45:00Z",
+    "league": "Escocia",
+    "home": "Kilmarnock",
+    "away": "Rangers",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8584,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "Escocia 2",
+    "home": "Partick",
+    "away": "Queens Park",
+    "pick": "Partick o empate",
+    "key": "1X",
+    "p": 0.9176,
+    "odds": 1.009,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-28",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "league": "Portugal",
+    "home": "Porto",
+    "away": "Nacional",
+    "pick": "Porto o empate",
+    "key": "1X",
+    "p": 0.8971,
+    "odds": 0.978,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "League One",
+    "home": "Luton",
+    "away": "Bromley",
+    "pick": "Luton o empate",
+    "key": "1X",
+    "p": 0.8925,
+    "odds": 1.028,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-24",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "Championship",
+    "home": "Charlton",
+    "away": "Southampton",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7497,
+    "odds": 1.246,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "League Two",
+    "home": "Barnet",
+    "away": "Colchester",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7486,
+    "odds": 1.189,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "league": "National League",
+    "home": "Hartlepool",
+    "away": "Boston Utd",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7482,
+    "odds": null,
     "status": "pendiente",
     "score": null
    }

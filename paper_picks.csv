@@ -173,3 +173,10 @@ date,league,home,away,market,pick,odds,p,ev,stake,status,pnl
 2026-12-19,SP1,Valencia,Espanol,ou,Menos de 2.5,1.71,0.6458,0.1044,0.01,ganado,0.710
 2026-12-20,SP1,Getafe,Levante,ou,Menos de 2.5,1.64,0.6586,0.0802,0.01,ganado,0.640
 2026-12-20,SP1,La Coruna,Real Madrid,ou,Menos de 2.5,3.23,0.4372,0.4121,0.01,perdido,-1.000
+2026-12-26,E0,Everton,Sunderland,ou,Menos de 2.5,1.69,0.6052,0.0227,0.0082,pendiente,
+2026-12-26,E0,Fulham,Brighton,ou,Menos de 2.5,1.99,0.593,0.18,0.01,pendiente,
+2026-12-26,E0,Ipswich,Brentford,ou,Más de 2.5,1.58,0.6516,0.0295,0.01,pendiente,
+2026-12-26,E0,Tottenham,Bournemouth,ou,Menos de 2.5,2.06,0.5464,0.1255,0.01,pendiente,
+2026-12-26,E0,Hull,Liverpool,1x2,Local,5.44,0.222,0.2075,0.01,pendiente,
+2026-12-26,E0,Hull,Liverpool,ou,Menos de 2.5,2.36,0.565,0.3334,0.01,pendiente,
+2026-12-27,E0,Coventry,Chelsea,ou,Más de 2.5,1.5,0.7102,0.0652,0.01,pendiente,
