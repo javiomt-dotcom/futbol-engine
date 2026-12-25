@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T18:20:57Z",
+ "generated_at": "2026-12-25T22:28:47Z",
  "legs": 3,
  "sports": {
   "todas": {
    "name": "Recomendaciones",
-   "matches": 112,
+   "matches": 111,
    "top": [
     {
      "sport": "futbol",
@@ -702,7 +702,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7637,
-     "odds": 1.351
+     "odds": 1.369
     },
     {
      "sport": "futbol",
@@ -1182,7 +1182,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.877
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -1196,7 +1196,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.508
+     "odds": 1.469
     },
     {
      "sport": "nfl",
@@ -1210,21 +1210,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6446,
-     "odds": 1.308
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_GB_CHI",
-     "date": "2026-12-25",
-     "kickoff": "2026-12-25T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Green Bay",
-     "note": "QB: Caleb Williams vs Jordan Love",
-     "pick": "Gana Chicago",
-     "key": "ml:H",
-     "p": 0.643,
-     "odds": 1.546
+     "odds": 1.303
     },
     {
      "sport": "nfl",
@@ -1238,7 +1224,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.592
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -1252,7 +1238,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6109,
-     "odds": 1.565
+     "odds": 1.613
     },
     {
      "sport": "nfl",
@@ -1266,7 +1252,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6049,
-     "odds": 1.658
+     "odds": 1.588
     },
     {
      "sport": "nfl",
@@ -1294,7 +1280,7 @@
      "pick": "Tennessee +3",
      "key": "sp:A:3",
      "p": 0.5643,
-     "odds": 1.87
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -1308,7 +1294,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5602,
-     "odds": 1.667
+     "odds": 1.662
     }
    ],
    "mid": [
@@ -2296,7 +2282,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.877
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -2310,7 +2296,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.508
+     "odds": 1.469
     },
     {
      "sport": "futbol",
@@ -2336,7 +2322,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6446,
-     "odds": 1.308
+     "odds": 1.303
     },
     {
      "sport": "futbol",
@@ -2349,20 +2335,6 @@
      "key": "o2.5",
      "p": 0.6431,
      "odds": 1.35
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_GB_CHI",
-     "date": "2026-12-25",
-     "kickoff": "2026-12-25T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Green Bay",
-     "note": "QB: Caleb Williams vs Jordan Love",
-     "pick": "Gana Chicago",
-     "key": "ml:H",
-     "p": 0.643,
-     "odds": 1.546
     },
     {
      "sport": "futbol",
@@ -2460,7 +2432,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.592
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -2474,7 +2446,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6109,
-     "odds": 1.565
+     "odds": 1.613
     },
     {
      "sport": "futbol",
@@ -2500,7 +2472,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6049,
-     "odds": 1.658
+     "odds": 1.588
     },
     {
      "sport": "futbol",
@@ -2576,7 +2548,7 @@
      "pick": "Tennessee +3",
      "key": "sp:A:3",
      "p": 0.5643,
-     "odds": 1.87
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -2590,7 +2562,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5602,
-     "odds": 1.667
+     "odds": 1.662
     }
    ],
    "status": null
@@ -4749,7 +4721,7 @@
   },
   "nfl": {
    "name": "NFL",
-   "matches": 16,
+   "matches": 15,
    "top": [
     {
      "sport": "nfl",
@@ -4763,7 +4735,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:H",
      "p": 0.7637,
-     "odds": 1.351
+     "odds": 1.369
     },
     {
      "sport": "nfl",
@@ -4847,7 +4819,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.877
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -4861,7 +4833,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.508
+     "odds": 1.469
     },
     {
      "sport": "nfl",
@@ -4875,21 +4847,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6446,
-     "odds": 1.308
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_GB_CHI",
-     "date": "2026-12-25",
-     "kickoff": "2026-12-25T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Green Bay",
-     "note": "QB: Caleb Williams vs Jordan Love",
-     "pick": "Gana Chicago",
-     "key": "ml:H",
-     "p": 0.643,
-     "odds": 1.546
+     "odds": 1.303
     },
     {
      "sport": "nfl",
@@ -4903,7 +4861,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.592
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -4917,7 +4875,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6109,
-     "odds": 1.565
+     "odds": 1.613
     },
     {
      "sport": "nfl",
@@ -4931,7 +4889,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6049,
-     "odds": 1.658
+     "odds": 1.588
     },
     {
      "sport": "nfl",
@@ -4959,7 +4917,7 @@
      "pick": "Tennessee +3",
      "key": "sp:A:3",
      "p": 0.5643,
-     "odds": 1.87
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -4973,7 +4931,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5602,
-     "odds": 1.667
+     "odds": 1.662
     }
    ],
    "mid": [
@@ -5073,7 +5031,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.877
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -5087,7 +5045,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.508
+     "odds": 1.469
     },
     {
      "sport": "nfl",
@@ -5101,21 +5059,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6446,
-     "odds": 1.308
-    },
-    {
-     "sport": "nfl",
-     "id": "2026_16_GB_CHI",
-     "date": "2026-12-25",
-     "kickoff": "2026-12-25T18:00:00Z",
-     "league": "NFL",
-     "home": "Chicago",
-     "away": "Green Bay",
-     "note": "QB: Caleb Williams vs Jordan Love",
-     "pick": "Gana Chicago",
-     "key": "ml:H",
-     "p": 0.643,
-     "odds": 1.546
+     "odds": 1.303
     },
     {
      "sport": "nfl",
@@ -5129,7 +5073,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.592
+     "odds": 1.585
     },
     {
      "sport": "nfl",
@@ -5143,7 +5087,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:A",
      "p": 0.6109,
-     "odds": 1.565
+     "odds": 1.613
     },
     {
      "sport": "nfl",
@@ -5157,7 +5101,7 @@
      "pick": "Gana Tampa Bay",
      "key": "ml:A",
      "p": 0.6049,
-     "odds": 1.658
+     "odds": 1.588
     },
     {
      "sport": "nfl",
@@ -5185,7 +5129,7 @@
      "pick": "Tennessee +3",
      "key": "sp:A:3",
      "p": 0.5643,
-     "odds": 1.87
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -5199,7 +5143,7 @@
      "pick": "Gana Carolina",
      "key": "ml:A",
      "p": 0.5602,
-     "odds": 1.667
+     "odds": 1.662
     }
    ],
    "status": null
@@ -25234,14 +25178,14 @@
      "key": "ml:H",
      "p": 0.6651,
      "odds": 1.427,
-     "status": "pendiente",
-     "score": null
+     "status": "ganado",
+     "score": "21-19"
     }
    ],
-   "status": "pendiente",
+   "status": "ganado",
    "odds": 1.427,
    "value": false,
-   "pnl": null
+   "pnl": 0.427
   },
   {
    "sport": "nfl",
@@ -28591,16 +28535,40 @@
    "odds": 3.309,
    "value": true,
    "pnl": null
+  },
+  {
+   "sport": "nfl",
+   "type": "single",
+   "made": "2026-12-25",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_16_SF_KC",
+     "date": "2026-12-27",
+     "kickoff": "2026-12-27T21:25:00Z",
+     "league": "NFL",
+     "home": "Kansas City",
+     "away": "San Francisco",
+     "note": "QB: Patrick Mahomes vs Brock Purdy",
+     "pick": "Gana San Francisco",
+     "key": "ml:A",
+     "p": 0.6109,
+     "odds": 1.613,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
   }
  ],
  "record_summary": {
   "todas": {
    "singles": {
-    "ganado": 312,
+    "ganado": 313,
     "perdido": 70,
     "pendiente": 21,
-    "bets": 192,
-    "profit": -5.07,
+    "bets": 193,
+    "profit": -4.64,
     "value_bets": 45,
     "value_profit": -6.23
    },
@@ -28656,11 +28624,11 @@
   },
   "nfl": {
    "singles": {
-    "ganado": 56,
+    "ganado": 57,
     "perdido": 29,
     "pendiente": 11,
-    "bets": 86,
-    "profit": -4.58,
+    "bets": 87,
+    "profit": -4.15,
     "value_bets": 44,
     "value_profit": -6.8
    },
