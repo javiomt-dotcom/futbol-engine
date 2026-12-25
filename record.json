@@ -19993,14 +19993,14 @@
     "key": "ml:A",
     "p": 0.6996,
     "odds": 1.325,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "13-17"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.325,
   "value": false,
-  "pnl": null
+  "pnl": 0.325
  },
  {
   "sport": "nfl",
@@ -20138,8 +20138,8 @@
     "key": "ml:A",
     "p": 0.6996,
     "odds": 1.325,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "13-17"
    }
   ],
   "status": "perdido",
@@ -23318,5 +23318,61 @@
   "odds": null,
   "value": null,
   "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_top",
+  "made": "2026-12-25",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_ARI_NO",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "New Orleans",
+    "away": "Arizona",
+    "note": "QB: Spencer Rattler vs Kedon Slovis",
+    "pick": "Gana New Orleans",
+    "key": "ml:H",
+    "p": 0.7637,
+    "odds": 1.351,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7453,
+    "odds": 1.305,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_NE_NYJ",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "NY Jets",
+    "away": "New England",
+    "note": "QB: Geno Smith vs Tommy DeVito",
+    "pick": "New England +3",
+    "key": "sp:A:3",
+    "p": 0.7365,
+    "odds": 1.877,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
