@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:27:16Z",
+ "generated_at": "2026-12-25T18:20:57Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -1008,7 +1008,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.49
+     "odds": 1.485
     },
     {
      "sport": "futbol",
@@ -1058,7 +1058,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7215,
-     "odds": 1.366
+     "odds": 1.365
     },
     {
      "sport": "futbol",
@@ -1182,7 +1182,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.862
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -1196,7 +1196,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.5
+     "odds": 1.508
     },
     {
      "sport": "nfl",
@@ -1224,7 +1224,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.643,
-     "odds": 1.552
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -1238,7 +1238,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.556
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -1688,7 +1688,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.49
+     "odds": 1.485
     },
     {
      "sport": "futbol",
@@ -1870,7 +1870,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7215,
-     "odds": 1.366
+     "odds": 1.365
     },
     {
      "sport": "futbol",
@@ -2296,7 +2296,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.862
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -2310,7 +2310,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.5
+     "odds": 1.508
     },
     {
      "sport": "futbol",
@@ -2362,7 +2362,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.643,
-     "odds": 1.552
+     "odds": 1.546
     },
     {
      "sport": "futbol",
@@ -2460,7 +2460,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.556
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -4805,7 +4805,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.49
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -4819,7 +4819,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7215,
-     "odds": 1.366
+     "odds": 1.365
     },
     {
      "sport": "nfl",
@@ -4847,7 +4847,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.862
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -4861,7 +4861,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.5
+     "odds": 1.508
     },
     {
      "sport": "nfl",
@@ -4889,7 +4889,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.643,
-     "odds": 1.552
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -4903,7 +4903,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.556
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -5017,7 +5017,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:A",
      "p": 0.7315,
-     "odds": 1.49
+     "odds": 1.485
     },
     {
      "sport": "nfl",
@@ -5031,7 +5031,7 @@
      "pick": "Gana Detroit",
      "key": "ml:H",
      "p": 0.7215,
-     "odds": 1.366
+     "odds": 1.365
     },
     {
      "sport": "nfl",
@@ -5073,7 +5073,7 @@
      "pick": "Indianapolis +8.5",
      "key": "sp:H:8.5",
      "p": 0.6526,
-     "odds": 1.862
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -5087,7 +5087,7 @@
      "pick": "Gana Seattle",
      "key": "ml:H",
      "p": 0.6503,
-     "odds": 1.5
+     "odds": 1.508
     },
     {
      "sport": "nfl",
@@ -5115,7 +5115,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.643,
-     "odds": 1.552
+     "odds": 1.546
     },
     {
      "sport": "nfl",
@@ -5129,7 +5129,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.6129,
-     "odds": 1.556
+     "odds": 1.592
     },
     {
      "sport": "nfl",
@@ -28587,7 +28587,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 3.309,
+   "value": true,
+   "pnl": null
   }
  ],
  "record_summary": {

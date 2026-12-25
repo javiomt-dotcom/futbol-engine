@@ -23373,6 +23373,9 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 3.309,
+  "value": true,
+  "pnl": null
  }
 ]
