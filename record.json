@@ -23588,7 +23588,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.088,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23610,7 +23613,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.092,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23632,7 +23638,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.104,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23654,7 +23663,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.137,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23676,7 +23688,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23698,7 +23713,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23720,7 +23738,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23770,7 +23791,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23820,7 +23844,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 2.07,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -23876,7 +23903,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 3.687,
+  "value": true,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -23924,6 +23954,125 @@
     "key": "12",
     "p": 0.7432,
     "odds": 1.299,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 2.086,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:15:00Z",
+    "league": "Bélgica",
+    "home": "Mechelen",
+    "away": "Waregem",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8083,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-28",
+    "kickoff": "2026-12-28T18:00:00Z",
+    "league": "Portugal",
+    "home": "Maritimo",
+    "away": "Sp Braga",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T12:30:00Z",
+    "league": "Bélgica",
+    "home": "Anderlecht",
+    "away": "St Truiden",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7965,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-28",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "league": "Portugal",
+    "home": "Porto",
+    "away": "Nacional",
+    "pick": "Porto o empate",
+    "key": "1X",
+    "p": 0.8969,
+    "odds": 0.978,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Premier League",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8701,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T19:00:00Z",
+    "league": "Premier League",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "pick": "Arsenal o empate",
+    "key": "X2",
+    "p": 0.8345,
+    "odds": 1.088,
     "status": "pendiente",
     "score": null
    }
