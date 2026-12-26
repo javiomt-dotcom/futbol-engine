@@ -23425,7 +23425,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.032,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -23447,7 +23450,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -23471,7 +23477,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.23,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -23495,7 +23504,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.227,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -23547,6 +23559,371 @@
     "key": "ml:H",
     "p": 0.7448,
     "odds": 1.287,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 2.161,
+  "value": false,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T19:00:00Z",
+    "league": "Premier League",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "pick": "Arsenal o empate",
+    "key": "X2",
+    "p": 0.8345,
+    "odds": 1.088,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Serie B",
+    "home": "Mantova",
+    "away": "Padova",
+    "pick": "Mantova o empate",
+    "key": "1X",
+    "p": 0.8322,
+    "odds": 1.092,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T19:45:00Z",
+    "league": "Bélgica",
+    "home": "Standard",
+    "away": "St. Gilloise",
+    "pick": "St. Gilloise o empate",
+    "key": "X2",
+    "p": 0.8314,
+    "odds": 1.104,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T12:00:00Z",
+    "league": "Escocia",
+    "home": "Hearts",
+    "away": "Hibernian",
+    "pick": "Hearts o empate",
+    "key": "1X",
+    "p": 0.8176,
+    "odds": 1.137,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T16:30:00Z",
+    "league": "Premier League",
+    "home": "Man United",
+    "away": "Nott'm Forest",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8139,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T20:00:00Z",
+    "league": "Premier League",
+    "home": "Newcastle",
+    "away": "Man City",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8129,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Serie B",
+    "home": "Catanzaro",
+    "away": "Empoli",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8103,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-28",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "league": "Portugal",
+    "home": "Porto",
+    "away": "Nacional",
+    "pick": "Porto o empate",
+    "key": "1X",
+    "p": 0.8969,
+    "odds": 0.978,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Premier League",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8701,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T17:45:00Z",
+    "league": "Escocia",
+    "home": "Kilmarnock",
+    "away": "Rangers",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8583,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Serie B",
+    "home": "Cremonese",
+    "away": "Ascoli",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7462,
+    "odds": 1.246,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Serie B",
+    "home": "Arezzo",
+    "away": "Vicenza",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7432,
+    "odds": 1.299,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T15:30:00Z",
+    "league": "Portugal",
+    "home": "Santa Clara",
+    "away": "Estrela",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7424,
+    "odds": 1.279,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7448,
+    "odds": 1.289,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_JAX_DAL",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-28T01:20:00Z",
+    "league": "NFL",
+    "home": "Dallas",
+    "away": "Jacksonville",
+    "note": "QB: Dak Prescott vs Trevor Lawrence",
+    "pick": "Gana Jacksonville",
+    "key": "ml:A",
+    "p": 0.7311,
+    "odds": 1.472,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_NE_NYJ",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "league": "NFL",
+    "home": "NY Jets",
+    "away": "New England",
+    "note": "QB: Geno Smith vs Tommy DeVito",
+    "pick": "New England +2.5",
+    "key": "sp:A:2.5",
+    "p": 0.7236,
+    "odds": 1.943,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-26",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Serie B",
+    "home": "Cremonese",
+    "away": "Ascoli",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7462,
+    "odds": 1.246,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_16_WAS_MIN",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "league": "NFL",
+    "home": "Minnesota",
+    "away": "Washington",
+    "note": "QB: Kirk Cousins vs Jayden Daniels",
+    "pick": "Gana Minnesota",
+    "key": "ml:H",
+    "p": 0.7448,
+    "odds": 1.289,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "league": "Serie B",
+    "home": "Arezzo",
+    "away": "Vicenza",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7432,
+    "odds": 1.299,
     "status": "pendiente",
     "score": null
    }
