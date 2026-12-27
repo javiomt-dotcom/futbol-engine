@@ -16,6 +16,7 @@ OUT = os.path.join(ROOT, "docs", "data.json")
 RECORD = os.path.join(ROOT, "record.json")
 SHOWN = 10          # apuestas individuales que muestra la app
 RECORD_DAYS = 60    # días de recomendaciones que se mandan a la app; el resumen cuenta todas
+RECORD_START = "2026-12-28"   # el historial empezó de nuevo con la app remasterizada; lo anterior queda en el historial de git
 SPORTS = {"futbol": "Fútbol", "champions": "Champions", "nfl": "NFL", "mlb": "MLB"}
 ALL = "todas"       # pestaña que junta las selecciones de todos los deportes
 NAMES = {ALL: "Recomendaciones", **SPORTS}
@@ -199,7 +200,7 @@ def load_record(path=RECORD) -> list[dict]:
     if not os.path.exists(path):
         return []
     with open(path, encoding="utf-8") as f:
-        return json.load(f)
+        return [e for e in json.load(f) if e["made"] >= RECORD_START]
 
 
 def futbol_games(fitted: dict, upcoming: list[dict], played: list[dict]) -> list[dict]:

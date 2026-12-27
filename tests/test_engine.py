@@ -159,6 +159,18 @@ def test_grade():
     assert (rows[0]["status"], rows[0]["pnl"]) == ("ganado", "1.500") and (rows[1]["status"], rows[1]["pnl"]) == ("perdido", "-1.000")
 
 
+def test_record_restart(tmp=os.path.join(os.path.dirname(os.path.abspath(__file__)), "_record.json")):
+    import json
+    old = {"type": "single", "made": "2026-12-01", "legs": [], "status": "ganado"}
+    new = dict(old, made=export.RECORD_START)
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump([old, new], f)
+    try:
+        assert export.load_record(tmp) == [new]
+    finally:
+        os.remove(tmp)
+
+
 def sim_fixtures():
     """Partidos de los tres tipos, con sus probabilidades exactas de Python, para comparar con docs/sim.js."""
     ms = synthetic()
