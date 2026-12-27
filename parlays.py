@@ -104,7 +104,8 @@ def selections(session=None) -> dict:
     upcoming = [f for f in data.parse(data._get(f"{data.BASE}/fixtures.csv", session), played=False)
                 if now <= f["date"] <= now + dt.timedelta(days=DAYS)]
     return {"start": now, "end": now + dt.timedelta(days=DAYS), "matches": len(upcoming), "played": played,
-            "top": best_per_match(upcoming, fitted), "mid": best_per_match(upcoming, fitted, 0.55, 0.75)}
+            "top": best_per_match(upcoming, fitted), "mid": best_per_match(upcoming, fitted, 0.55, 0.75),
+            "fitted": fitted, "upcoming": upcoming}
 
 
 def today(session=None):

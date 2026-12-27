@@ -11,7 +11,7 @@ import numpy as np
 import daily
 import export
 import parlays
-from fx import data, mlb, model, nfl, value
+from fx import data, mlb, model, nfl, sim, value
 
 
 def synthetic(n=900, seed=1):
@@ -159,7 +159,49 @@ def test_grade():
     assert (rows[0]["status"], rows[0]["pnl"]) == ("ganado", "1.500") and (rows[1]["status"], rows[1]["pnl"]) == ("perdido", "-1.000")
 
 
+def sim_fixtures():
+    """Partidos de los tres tipos, con sus probabilidades exactas de Python, para comparar con docs/sim.js."""
+    ms = synthetic()
+    asof = ms[-1]["date"] + dt.timedelta(days=1)
+    mdl = model.fit(ms, asof)
+    soccer = sim.goals_game("futbol", "g1", "Liga", asof, None, "T9", "T2", mdl, ms, {"1": 1.6, "X": 4.0, "2": 6.0})
+    exact = {x["key"]: x["p"] for x in parlays.legs_of(mdl, "T9", "T2")}
+    gs = [{"date": dt.date(2025, 9, 1) + dt.timedelta(days=i), "home": h, "away": a, "neutral": False, "hs": hs, "as": as_,
+           "h_players": [("qb" + h, 1)], "a_players": [("qb" + a, 1)]}
+          for i, (h, a, hs, as_) in enumerate([("A", "B", 30, 10), ("B", "C", 20, 17), ("C", "A", 7, 28)] * 20)]
+    r = nfl.fit(gs, dt.date(2025, 12, 1), ridge_player=None)
+    g = {"home": "A", "away": "C", "neutral": False, "spread": 7.0, "total": 41.5}
+    football = sim.points_game("nfl", "g2", "NFL", dt.date(2025, 12, 1), None, "A", "C", "A", "C", r, gs, g, "normal",
+                               sd_m=nfl.SD_MARGIN, sd_t=nfl.SD_TOTAL)
+    football["lines"] = {"spread": 7.0, "total": 41.5}
+    nfl_exact = {x["key"]: x["p"] for x in nfl.legs(r, g)}
+    rm = mlb.fit([{**x, "hs": x["hs"] // 6, "as": x["as"] // 6} for x in gs], dt.date(2025, 12, 1), ridge_player=None)
+    baseball = sim.points_game("mlb", "g3", "MLB", dt.date(2025, 12, 1), None, "A", "C", "A", "C", rm, gs, g, "nb", k=mlb.DISPERSION)
+    mlb_exact = {x["key"]: x["p"] for x in mlb.legs(rm, g)}
+    return [(soccer, exact), (football, nfl_exact), (baseball, mlb_exact)]
+
+
+def test_sim_params():
+    (soccer, exact), (football, _), (baseball, _) = sim_fixtures()
+    assert soccer["model"]["type"] == "goals" and soccer["model"]["l"] > soccer["model"]["m"]
+    assert soccer["teams"]["home"]["att"] > 1 > soccer["teams"]["away"]["att"] and soccer["teams"]["home"]["n"] == sim.RECENT
+    assert set(soccer["teams"]["home"]["form"]) <= set("GEP") and len(soccer["teams"]["home"]["form"]) == sim.FORM
+    assert soccer["odds"] == {"1": 1.6, "X": 4.0, "2": 6.0} and abs(sum(exact[k] for k in "1X2") - 1) < 1e-9
+    assert football["model"]["h"] > football["model"]["a"] and football["teams"]["home"]["att"] > 0
+    assert baseball["model"]["type"] == "nb" and baseball["model"]["k"] == mlb.DISPERSION
+    odds, lines = sim.nfl_odds({"ml_h": 1.5, "ml_a": 2.7, "spread": 3.5, "sp_h": 1.91, "sp_a": 1.91, "total": None})
+    assert lines == {"spread": 3.5} and odds == {"ml:H": 1.5, "ml:A": 2.7, "sp:H:-3.5": 1.91, "sp:A:3.5": 1.91}
+    now = dt.datetime(2026, 1, 1, 12, tzinfo=dt.timezone.utc)
+    later = {"kickoff": "2026-01-01T18:00:00Z", "date": "2026-01-01", "league": "L", "home": "B"}
+    gone = {"kickoff": "2026-01-01T10:00:00Z", "date": "2026-01-01", "league": "L", "home": "A"}
+    assert export.games({"futbol": {"sim": [later, gone]}, "nfl": {}}, now) == [later]
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["fixtures"]:                 # para tests/sim_check.mjs
+        import json
+        print(json.dumps([{"game": g, "exact": e} for g, e in sim_fixtures()], ensure_ascii=False))
+        sys.exit(0)
     for name, f in list(globals().items()):
         if name.startswith("test_"):
             f()

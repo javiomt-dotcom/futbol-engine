@@ -10,7 +10,7 @@ import json
 import math
 import os
 
-from fx import data, ratings
+from fx import data, ratings, sim
 
 URL = "https://statsapi.mlb.com/api/v1/schedule?sportId=1&gameType=R,F,D,L,W&startDate={a}&endDate={b}&hydrate=probablePitcher"
 HALF_LIFE = 240       # elegidos por backtest_mlb.py con 2016-2021
@@ -123,5 +123,9 @@ def selections(today: dt.date, session=None) -> dict:
             if ok:
                 x = max(ok, key=lambda x: x["p"])
                 best[name].append({**base, "pick": x["pick"], "key": x["key"], "p": round(x["p"], 4)})
+    teams_only = fit(played, today, ridge_player=None)      # el simulador usa sólo equipos, sin pitcher abridor
+    done = [g for g in played if g["hs"] is not None]
+    games = [{**sim.points_game("mlb", g["id"], "MLB", g["date"], g["kickoff"], g["home"], g["away"], g["home"], g["away"],
+                                teams_only, done, g, "nb", k=DISPERSION), "odds": {}} for g in upcoming]
     return {"matches": len(upcoming), "top": sorted(best["top"], key=lambda x: -x["p"]),
-            "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results}
+            "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results, "sim": games}
