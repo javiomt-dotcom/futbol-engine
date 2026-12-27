@@ -11,7 +11,7 @@ import numpy as np
 import daily
 import export
 import parlays
-from fx import data, mlb, model, nfl, sim, value
+from fx import data, mlb, model, nba, nfl, sim, value
 
 
 def synthetic(n=900, seed=1):
@@ -188,6 +188,36 @@ def test_nfl_selections_sim():
     finally:
         nfl.games = real
     assert len(s["sim"]) == 3 and s["sim"][0]["model"]["type"] == "normal" and "sp:H:-3" in s["sim"][0]["odds"]
+
+
+def test_nba():
+    assert nba.home_line("BOS -5.5", "BOS", "NY") == 5.5 and nba.home_line("NY -3", "BOS", "NY") == -3.0
+    assert nba.home_line("EVEN", "BOS", "NY") == 0.0 and nba.home_line("", "BOS", "NY") is None
+    team = lambda n, ab, ha, sc: {"homeAway": ha, "score": sc, "team": {"displayName": n, "abbreviation": ab}}
+    raw = {"events": [{"id": "1", "date": "2026-12-28T00:30Z", "status": {"type": {"completed": False}},
+                       "competitions": [{"competitors": [team("Boston Celtics", "BOS", "home", "0"), team("New York Knicks", "NY", "away", "0")],
+                                         "odds": [{"details": "BOS -4.5", "overUnder": 224.5, "homeTeamOdds": {"moneyLine": -180}, "awayTeamOdds": {"moneyLine": 150}}]}]}]}
+    e = nba.events(raw, dt.date(2026, 12, 27))[0]
+    assert (e["home"], e["hs"], e["spread"], e["total"], e["ml_a"]) == ("Boston Celtics", None, 4.5, 224.5, 2.5)
+    assert nba.odds_and_lines(e) == ({"ml:H": round(1 + 100 / 180, 3), "ml:A": 2.5}, {"spread": 4.5, "total": 224.5})
+    rnd = random.Random(7)
+    teams = ["A", "B", "C", "D", "E", "F"]
+    played = []
+    for i in range(300):
+        h, a = rnd.sample(teams, 2)
+        played.append({"id": str(i), "date": dt.date(2025, 10, 20) + dt.timedelta(days=i // 3), "home": h, "away": a, "neutral": False,
+                       "hs": 110 + 3 * teams.index(h) + rnd.randint(-12, 12), "as": 108 + 3 * teams.index(a) + rnd.randint(-12, 12)})
+    day = played[-1]["date"] + dt.timedelta(days=1)
+    nxt = [{"id": "x", "date": day, "kickoff": None, "home": "F", "away": played[-1]["home"], "neutral": False, "hs": None, "as": None, "spread": 2.0}]
+    real, nba.update = nba.update, lambda today, session=None: (played, nxt)
+    try:
+        s = nba.selections(day)
+    finally:
+        nba.update = real
+    g = s["sim"][0]
+    f_played = any("F" in (x["home"], x["away"]) for x in played if x["date"] == played[-1]["date"])
+    assert s["top"] == [] and g["model"]["type"] == "normal" and g["rest"]["away_b2b"] and g["rest"]["home_b2b"] == f_played
+    assert g["lines"] == {"spread": 2.0} and g["teams"]["home"]["att"] > g["teams"]["away"]["att"] - 10
 
 
 def sim_fixtures():
