@@ -8,7 +8,7 @@ import os
 import sys
 
 import parlays
-from fx import champions, mlb, nfl
+from fx import champions, mlb, nfl, sim
 from terminal import HISTORY, LEAGUE_NAMES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -16,6 +16,7 @@ OUT = os.path.join(ROOT, "docs", "data.json")
 RECORD = os.path.join(ROOT, "record.json")
 SHOWN = 10          # apuestas individuales que muestra la app
 RECORD_DAYS = 60    # días de recomendaciones que se mandan a la app; el resumen cuenta todas
+RECORD_START = "2026-12-28"   # el historial empezó de nuevo con la app remasterizada; lo anterior queda en el historial de git
 SPORTS = {"futbol": "Fútbol", "champions": "Champions", "nfl": "NFL", "mlb": "MLB"}
 ALL = "todas"       # pestaña que junta las selecciones de todos los deportes
 NAMES = {ALL: "Recomendaciones", **SPORTS}
@@ -191,19 +192,40 @@ def payload(sports: dict, now: dt.datetime, record: list[dict] = ()) -> dict:
     return {"generated_at": now.isoformat().replace("+00:00", "Z"), "legs": parlays.LEGS,
             "sports": {k: {"name": NAMES[k], "matches": v.get("matches", 0), "top": v.get("top", []), "mid": v.get("mid", []),
                            "status": v.get("status")} for k, v in {ALL: combined(sports), **sports}.items()},
-            "record": [e for e in record if e["made"] >= since], "record_summary": summary(record), "history": history()}
+            "record": [e for e in record if e["made"] >= since], "record_summary": summary(record), "history": history(),
+            "games": games(sports, now)}
 
 
 def load_record(path=RECORD) -> list[dict]:
     if not os.path.exists(path):
         return []
     with open(path, encoding="utf-8") as f:
-        return json.load(f)
+        return [e for e in json.load(f) if e["made"] >= RECORD_START]
+
+
+def futbol_games(fitted: dict, upcoming: list[dict], played: list[dict]) -> list[dict]:
+    """Los partidos de liga para el simulador: goles esperados por equipo y el momio promedio del mercado."""
+    out = []
+    for f in upcoming:
+        mdl = fitted.get(f["league"])
+        if mdl:
+            gid = f"{f['league']}:{f['date'].isoformat()}:{f['home']}:{f['away']}"
+            mine = [m for m in played if m["league"] == f["league"]]
+            out.append(sim.goals_game("futbol", gid, LEAGUE_NAMES.get(f["league"], f["league"]), f["date"],
+                                      kickoff_utc(f["date"], f.get("time", "")), f["home"], f["away"], mdl, mine, sim.football_odds(f)))
+    return out
 
 
 def futbol(today: dt.date) -> dict:
     s = parlays.selections()
-    return {"matches": s["matches"], "top": [row(x) for x in s["top"]], "mid": [row(x) for x in s["mid"]], "played": s["played"]}
+    return {"matches": s["matches"], "top": [row(x) for x in s["top"]], "mid": [row(x) for x in s["mid"]], "played": s["played"],
+            "sim": futbol_games(s["fitted"], s["upcoming"], s["played"])}
+
+
+def games(sports: dict, now: dt.datetime) -> list[dict]:
+    """Todos los partidos por empezar para el simulador, en orden de hora."""
+    out = [g for s in sports.values() for g in s.get("sim", []) if is_open(g, now)]
+    return sorted(out, key=lambda g: (g["kickoff"] or g["date"] + "T23:59:59Z", g["league"], g["home"]))
 
 
 def main():
@@ -213,8 +235,9 @@ def main():
         with open(OUT, encoding="utf-8") as f:
             prev = json.load(f)
         before = prev.get("sports") or {"futbol": {k: prev.get(k) for k in ("matches", "top", "mid")}}    # formato anterior: sólo fútbol
+        prev_games = prev.get("games") or []
     except (OSError, ValueError):
-        before = {}
+        before, prev_games = {}, []
     sports, played, results, prices = {}, [], {}, {}
     for key, fn in (("futbol", futbol), ("champions", champions.selections), ("nfl", nfl.selections), ("mlb", mlb.selections)):
         try:
@@ -225,6 +248,7 @@ def main():
             sports[key] = {"matches": old.get("matches", 0), "top": old.get("top", []), "mid": old.get("mid", []),
                            "status": old.get("status") if old.get("top") else "No se pudieron cargar los datos. Se reintenta en la próxima actualización."}
             sports[key]["stale"] = True
+            sports[key]["sim"] = [g for g in prev_games if g.get("sport") == key]
         played += sports[key].get("played", [])
         results[key] = sports[key].get("results", {})
         prices[key] = sports[key].get("prices", {})

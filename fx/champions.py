@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-from fx import espn, model
+from fx import espn, model, sim
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HISTORY = os.path.join(ROOT, "euro_history.json")
@@ -100,8 +100,10 @@ def selections(today: dt.date, session=None) -> dict:
                 best[name].append({**base, "pick": x["pick"], "key": x["key"], "p": round(x["p"], 4), "odds": parlays.book_odds(e["odds"], x["key"])})
     results = {e["id"]: (e["hg"], e["ag"]) for e in hist if e["league"] == CL}
     results.update({e["id"]: None for e in u["live"] if e["extra_time"]})
+    games = [sim.goals_game("champions", e["id"], "Champions League", e["date"], e["kickoff"].isoformat().replace("+00:00", "Z"),
+                            e["home"], e["away"], mdl, hist, e["odds"], e.get("neutral", False)) for e in upcoming]
     out = {"matches": len(upcoming), "top": sorted(best["top"], key=lambda x: -x["p"]),
-           "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results}
+           "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results, "sim": games}
     if not upcoming:
         nxt = next_day(today + dt.timedelta(days=DAYS + 1), session)
         out["status"] = f"No hay partidos esta semana. Próxima jornada: {nxt:%d/%m/%Y}." if nxt else "No hay partidos esta semana."

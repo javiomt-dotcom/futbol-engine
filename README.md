@@ -13,6 +13,14 @@ Calcula probabilidades de las cinco grandes ligas europeas con un modelo Dixon-C
 - `daily.py`: califica picks, busca nuevos, los guarda en `paper_picks.csv` y avisa por Telegram.
 - `parlays.py` y `export.py`: las selecciones más probables de cada deporte para la app (`docs/`), y el historial de lo recomendado con su resultado (`record.json`).
 
+### Simulador de la app
+
+- `fx/sim.py`: para cada partido por jugar, los parámetros del modelo **sólo de equipos** (ataque, defensa, localía y forma reciente; sin quarterbacks ni pitchers) y el perfil de cada equipo. `export.py` los guarda en `docs/data.json` como `games`.
+- `docs/sim.js`: juega cada partido miles de veces en el navegador con esos parámetros y calcula todos los mercados, la distribución de marcadores y la probabilidad conjunta de un parlay (las selecciones del mismo partido se revisan en las mismas simulaciones).
+- `tests/sim_check.mjs`: comprueba que el simulador da lo mismo que Python: `python tests/test_engine.py fixtures > f.json && node tests/sim_check.mjs f.json`.
+- `backtest_equipos.py`: cuánto se pierde en NFL y MLB al quitar quarterback y pitcher abridor (el simulador no los usa). Sólo informa.
+- Las selecciones que se registran en papel (`record.json`) siguen saliendo del modelo de antes, sin cambios.
+
 ### Otros deportes (sólo probabilidad, sin buscar valor)
 
 - `fx/champions.py`: Champions League. La fuerza de cada equipo sale sólo de partidos europeos (Champions, Europa, Conference y previas) de ESPN; el historial vive en `euro_history.json`. Backtest: `backtest_champions.py`.

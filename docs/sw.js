@@ -1,8 +1,8 @@
 // Primero la red, para no mostrar selecciones viejas; la copia guardada sólo se usa sin conexión.
-const CACHE = "futbol-v1";
+const CACHE = "futbol-v2";
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "manifest.webmanifest", "icon-192.png", "icon-512.png"])));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "sim.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"])));
   self.skipWaiting();
 });
 
