@@ -178,7 +178,7 @@ const view = $("#view");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const pct = (p, d = 1) => (p * 100).toFixed(d) + "%";
 const fmt = n => n.toLocaleString("es-MX");
-const SPORTS = {todas: "Todo", futbol: "Fútbol", champions: "Champions", nfl: "NFL", mlb: "MLB"};
+const SPORTS = {todas: "Todo", futbol: "Fútbol", champions: "Champions", nfl: "NFL", nba: "NBA", mlb: "MLB"};
 const UNIT = {goals: "goles", normal: "puntos", nb: "carreras"};
 const QUICK = 10000;                     // simulaciones de cada partido para la lista y las sugerencias
 const SIZES = [10000, 50000, 100000, 250000];
@@ -358,11 +358,11 @@ function distributions(g, sim) {
       <b>Diferencia de goles</b>${histo(mar.map((c, i) => ({l: i === 0 ? "≤-4" : i === 8 ? "4+" : (i > 4 ? "+" : "") + (i - 4), v: c / n, c: side(i, 4)})), "Diferencia")}
       <small class="muted">Positivo: gana ${esc(g.home)}</small></div></div>`;
   }
-  const step = T === "normal" ? 7 : 1, span = T === "normal" ? 4 : 5, mar = new Array(2 * span + 1).fill(0);
+  const step = T === "normal" ? (g.sport === "nba" ? 5 : 7) : 1, span = T === "normal" ? 4 : 5, mar = new Array(2 * span + 1).fill(0);
   for (let s = 0; s < n; s++) mar[Math.max(-span, Math.min(span, Math.round((sim.h[s] - sim.a[s]) / step))) + span]++;
   let tots;
   if (T === "normal") {
-    const c = Math.round((g.model.h + g.model.a) / 7) * 7, edges = [-21, -14, -7, 0, 7, 14, 21].map(e => c + e), bins = new Array(edges.length + 1).fill(0);
+    const w = g.sport === "nba" ? 10 : 7, c = Math.round((g.model.h + g.model.a) / w) * w, edges = [-3, -2, -1, 0, 1, 2, 3].map(e => c + e * w), bins = new Array(edges.length + 1).fill(0);
     for (let s = 0; s < n; s++) { const t = sim.h[s] + sim.a[s]; let i = 0; while (i < edges.length && t >= edges[i]) i++; bins[i]++; }
     tots = bins.map((v, i) => ({l: i === 0 ? `<${edges[0]}` : i === edges.length ? `${edges[i - 1]}+` : `${edges[i - 1]}`, v: v / n}));
   } else {
@@ -372,7 +372,7 @@ function distributions(g, sim) {
   }
   const mlab = i => { const k = (i - span) * step; return i === 0 ? `≤${k}` : i === 2 * span ? `${k}+` : (k > 0 ? "+" : "") + k; };
   return `<div class="charts"><div class="panel"><b>Margen (${esc(g.home)} − ${esc(g.away)})</b>${histo(mar.map((c, i) => ({l: mlab(i), v: c / n, c: side(i, span)})), "Margen")}
-      <small class="muted">${T === "normal" ? "En bloques de 7 puntos." : "En carreras."} Positivo: gana ${esc(g.home)}</small></div>
+      <small class="muted">${T === "normal" ? `En bloques de ${step} puntos.` : "En carreras."} Positivo: gana ${esc(g.home)}</small></div>
     <div class="panel"><b>Total de ${UNIT[T]}</b>${histo(tots, "Total")}</div></div>`;
 }
 function teamRows(g) {
@@ -425,6 +425,8 @@ function conclusions(g, sim, ms) {
     const L = (g.lines || {}).spread, Tt = (g.lines || {}).total;
     if (L !== undefined) { const p = P(`sp:H:${-L}`); out.push(["📏", `Con la línea del mercado (${H} ${-L > 0 ? "+" : ""}${-L}), ${H} cubre en ${pct(p, 0)} de las simulaciones y ${A} en ${pct(1 - p, 0)}.`]); }
     if (Tt !== undefined) { const p = P(`ou:o:${Tt}`); out.push(["🔢", `Con el total del mercado (${Tt}), sale más en ${pct(p, 0)} y menos en ${pct(1 - p, 0)}.`]); }
+    const r = g.rest || {}, tired = [r.home_b2b && H, r.away_b2b && A].filter(Boolean);
+    if (tired.length) out.push(["😮‍💨", `${tired.join(" y ")} ${tired.length > 1 ? "jugaron" : "jugó"} ayer (back-to-back). El modelo ya le resta lo que suele costar ese cansancio.`]);
     const desc = (t, name) => `${name} anota ${Math.abs(t.att).toFixed(1)} ${t.att >= 0 ? "más" : "menos"} que el promedio y su defensa ${t.def >= 0 ? "le quita" : "le regala"} ${Math.abs(t.def).toFixed(1)} al rival`;
     out.push(["📊", `${desc(g.teams.home, H)}. ${desc(g.teams.away, A)}.`]);
   }
@@ -673,6 +675,7 @@ function renderMethod() {
     <h3>2. Un modelo por deporte</h3>
     <ul><li><b>Fútbol y Champions:</b> los goles de cada lado siguen una Poisson con la corrección de Dixon-Coles para los marcadores bajos (0-0, 1-0, 0-1 y 1-1). Goles esperados del local = promedio × localía × ataque del local × defensa del visitante. En las ligas se mezclan goles con tiros a puerta; en Champions la fuerza sale sólo de partidos europeos, porque son los únicos que comparan ligas.</li>
       <li><b>NFL:</b> puntos = media + localía + ataque propio − defensa rival, ajustados por mínimos cuadrados con encogimiento. Margen y total son normales, con la desviación que midió el backtest (${nfl.sd_m} y ${nfl.sd_t} puntos).</li>
+      <li><b>NBA:</b> igual que la NFL, sólo con equipos, más el cansancio de jugar en días seguidos (back-to-back), que también es del equipo. Por ahora sólo está en el simulador: no se registran picks en papel hasta validar el modelo con su backtest.</li>
       <li><b>MLB:</b> carreras con binomial negativa alrededor de lo esperado (más dispersa que una Poisson, como el béisbol real). Si empatan hay extra innings y el ganador sale con la misma ventaja del tiempo regular.</li></ul>
     <h3>3. Simulación Monte Carlo</h3>
     <p>La app juega cada partido miles de veces en tu teléfono, sacando un marcador al azar del modelo en cada vuelta. La probabilidad de una selección es la fracción de simulaciones en que se cumple. El “±” es el margen de error de la simulación al 95%: con 100 mil simulaciones es menor a 0.3 puntos. Con eso salen todos los mercados a la vez, cualquier línea y la distribución completa de marcadores.</p>

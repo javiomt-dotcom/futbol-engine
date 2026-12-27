@@ -8,7 +8,7 @@ import os
 import sys
 
 import parlays
-from fx import champions, mlb, nfl, sim
+from fx import champions, mlb, nba, nfl, sim
 from terminal import HISTORY, LEAGUE_NAMES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -17,7 +17,7 @@ RECORD = os.path.join(ROOT, "record.json")
 SHOWN = 10          # apuestas individuales que muestra la app
 RECORD_DAYS = 60    # días de recomendaciones que se mandan a la app; el resumen cuenta todas
 RECORD_START = "2026-12-28"   # el historial empezó de nuevo con la app remasterizada; lo anterior queda en el historial de git
-SPORTS = {"futbol": "Fútbol", "champions": "Champions", "nfl": "NFL", "mlb": "MLB"}
+SPORTS = {"futbol": "Fútbol", "champions": "Champions", "nfl": "NFL", "mlb": "MLB", "nba": "NBA"}
 ALL = "todas"       # pestaña que junta las selecciones de todos los deportes
 NAMES = {ALL: "Recomendaciones", **SPORTS}
 
@@ -239,7 +239,7 @@ def main():
     except (OSError, ValueError):
         before, prev_games = {}, []
     sports, played, results, prices = {}, [], {}, {}
-    for key, fn in (("futbol", futbol), ("champions", champions.selections), ("nfl", nfl.selections), ("mlb", mlb.selections)):
+    for key, fn in (("futbol", futbol), ("champions", champions.selections), ("nfl", nfl.selections), ("mlb", mlb.selections), ("nba", nba.selections)):
         try:
             sports[key] = fn(now.date())
         except Exception as e:                       # una fuente caída no debe tumbar a los demás deportes
