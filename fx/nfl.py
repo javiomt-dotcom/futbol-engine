@@ -158,18 +158,18 @@ def selections(today: dt.date, session=None) -> dict:
                                    "odds": round(x["odds"], 3) if x["odds"] else None})
     teams_only = fit(gs, today, ridge_player=None)      # el simulador usa sólo equipos: sin quarterback, descanso ni techo
     played = [g for g in gs if g["hs"] is not None]
-    games = []
+    sim_games = []                                       # no se llama `games`: taparía la función games() de este módulo
     for g in upcoming:
         odds, lines = sim.nfl_odds(g)
         x = sim.points_game("nfl", g["id"], "NFL", g["date"], kickoff_utc(g["date"], g["time"]), g["home"], g["away"],
                             NAMES.get(g["home"], g["home"]), NAMES.get(g["away"], g["away"]), teams_only, played, g, "normal",
                             sd_m=SD_MARGIN, sd_t=SD_TOTAL)
-        games.append({**x, "odds": odds, "lines": lines})
+        sim_games.append({**x, "odds": odds, "lines": lines})
     recent = [g for g in gs if g["season"] >= today.year - 1]
     results = {g["id"]: (g["hs"], g["as"]) for g in recent if g["hs"] is not None}
     prices = {g["id"]: {x["key"]: round(x["odds"], 3) for x in legs(r, g) if x["odds"]} for g in recent}
     return {"matches": len(upcoming), "top": sorted(best["top"], key=lambda x: -x["p"]),
-            "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results, "prices": prices, "sim": games}
+            "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results, "prices": prices, "sim": sim_games}
 
 
 def hit(key: str, hs: int, as_: int):

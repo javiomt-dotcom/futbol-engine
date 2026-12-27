@@ -171,6 +171,25 @@ def test_record_restart(tmp=os.path.join(os.path.dirname(os.path.abspath(__file_
         os.remove(tmp)
 
 
+def test_nfl_selections_sim():
+    """La corrida diaria de NFL arma los partidos del simulador (sin red: se reemplaza la descarga)."""
+    rnd = random.Random(5)
+    gs = [{"id": f"g{i}", "season": 2026, "week": 1 + i // 8, "type": "REG", "date": dt.date(2026, 9, 10) + dt.timedelta(days=i),
+           "time": "13:00", "neutral": False, "home": h, "away": a, "hs": rnd.randint(10, 35), "as": rnd.randint(10, 35),
+           "spread": 3.0, "total": 44.5, "ml_h": 1.7, "ml_a": 2.2, "sp_h": 1.91, "sp_a": 1.91, "over": 1.91, "under": 1.91,
+           "qb_h": "Q1", "qb_a": "Q2", "h_players": [("q" + h, 1)], "a_players": [("q" + a, 1)], "x_h": {}, "x_a": {}}
+          for i, (h, a) in enumerate([rnd.sample(["BUF", "MIA", "KC", "DEN"], 2) for _ in range(100)])]
+    today = gs[-1]["date"] - dt.timedelta(days=3)
+    for g in gs[-3:]:
+        g["hs"] = g["as"] = None
+    real, nfl.games = nfl.games, lambda refresh=False, session=None: gs
+    try:
+        s = nfl.selections(today)
+    finally:
+        nfl.games = real
+    assert len(s["sim"]) == 3 and s["sim"][0]["model"]["type"] == "normal" and "sp:H:-3" in s["sim"][0]["odds"]
+
+
 def sim_fixtures():
     """Partidos de los tres tipos, con sus probabilidades exactas de Python, para comparar con docs/sim.js."""
     ms = synthetic()
