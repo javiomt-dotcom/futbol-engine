@@ -2,7 +2,7 @@
  {
   "sport": "futbol",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "futbol",
@@ -13,7 +13,7 @@
     "away": "Nacional",
     "pick": "Porto o empate",
     "key": "1X",
-    "p": 0.8969,
+    "p": 0.8968,
     "odds": 0.978,
     "status": "pendiente",
     "score": null
@@ -24,29 +24,7 @@
  {
   "sport": "futbol",
   "type": "single",
-  "made": "2026-12-27",
-  "legs": [
-   {
-    "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Worthing",
-    "away": "Aldershot",
-    "pick": "Más de 1.5 goles",
-    "key": "o1.5",
-    "p": 0.8592,
-    "odds": null,
-    "status": "pendiente",
-    "score": null
-   }
-  ],
-  "status": "pendiente"
- },
- {
-  "sport": "futbol",
-  "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "futbol",
@@ -68,51 +46,7 @@
  {
   "sport": "futbol",
   "type": "single",
-  "made": "2026-12-27",
-  "legs": [
-   {
-    "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Fylde",
-    "away": "Gateshead",
-    "pick": "Más de 1.5 goles",
-    "key": "o1.5",
-    "p": 0.8432,
-    "odds": null,
-    "status": "pendiente",
-    "score": null
-   }
-  ],
-  "status": "pendiente"
- },
- {
-  "sport": "futbol",
-  "type": "single",
-  "made": "2026-12-27",
-  "legs": [
-   {
-    "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Halifax",
-    "away": "Scunthorpe",
-    "pick": "Más de 1.5 goles",
-    "key": "o1.5",
-    "p": 0.838,
-    "odds": null,
-    "status": "pendiente",
-    "score": null
-   }
-  ],
-  "status": "pendiente"
- },
- {
-  "sport": "futbol",
-  "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "futbol",
@@ -134,51 +68,7 @@
  {
   "sport": "futbol",
   "type": "single",
-  "made": "2026-12-27",
-  "legs": [
-   {
-    "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Carlisle",
-    "away": "Hartlepool",
-    "pick": "Carlisle o empate",
-    "key": "1X",
-    "p": 0.8195,
-    "odds": 1.058,
-    "status": "pendiente",
-    "score": null
-   }
-  ],
-  "status": "pendiente"
- },
- {
-  "sport": "futbol",
-  "type": "single",
-  "made": "2026-12-27",
-  "legs": [
-   {
-    "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Hornchurch",
-    "away": "Boreham Wood",
-    "pick": "Boreham Wood o empate",
-    "key": "X2",
-    "p": 0.8194,
-    "odds": 1.128,
-    "status": "pendiente",
-    "score": null
-   }
-  ],
-  "status": "pendiente"
- },
- {
-  "sport": "futbol",
-  "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "futbol",
@@ -200,18 +90,18 @@
  {
   "sport": "futbol",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "futbol",
     "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Woking",
-    "away": "Yeovil",
+    "kickoff": "2026-12-28T18:00:00Z",
+    "league": "Portugal",
+    "home": "Maritimo",
+    "away": "Sp Braga",
     "pick": "Más de 1.5 goles",
     "key": "o1.5",
-    "p": 0.8052,
+    "p": 0.7997,
     "odds": null,
     "status": "pendiente",
     "score": null
@@ -221,8 +111,30 @@
  },
  {
   "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-28",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-28",
+    "kickoff": "2026-12-28T18:45:00Z",
+    "league": "Portugal",
+    "home": "Gil Vicente",
+    "away": "Arouca",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7271,
+    "odds": 1.292,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
   "type": "parlay_top",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "futbol",
@@ -233,22 +145,8 @@
     "away": "Nacional",
     "pick": "Porto o empate",
     "key": "1X",
-    "p": 0.8969,
+    "p": 0.8968,
     "odds": 0.978,
-    "status": "pendiente",
-    "score": null
-   },
-   {
-    "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Worthing",
-    "away": "Aldershot",
-    "pick": "Más de 1.5 goles",
-    "key": "o1.5",
-    "p": 0.8592,
-    "odds": null,
     "status": "pendiente",
     "score": null
    },
@@ -265,6 +163,20 @@
     "odds": null,
     "status": "pendiente",
     "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-29",
+    "kickoff": "2026-12-29T19:45:00Z",
+    "league": "National League",
+    "home": "Boston Utd",
+    "away": "Harrogate",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.83,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
    }
   ],
   "status": "pendiente"
@@ -272,22 +184,8 @@
  {
   "sport": "futbol",
   "type": "parlay_mid",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
-   {
-    "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Tamworth",
-    "away": "Kidderminster",
-    "pick": "No hay empate",
-    "key": "12",
-    "p": 0.7492,
-    "odds": 1.248,
-    "status": "pendiente",
-    "score": null
-   },
    {
     "sport": "futbol",
     "date": "2026-12-29",
@@ -297,7 +195,7 @@
     "away": "Harrogate",
     "pick": "Harrogate o empate",
     "key": "X2",
-    "p": 0.7423,
+    "p": 0.7422,
     "odds": 1.229,
     "status": "pendiente",
     "score": null
@@ -305,14 +203,28 @@
    {
     "sport": "futbol",
     "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
-    "league": "National League",
-    "home": "Altrincham",
-    "away": "Barrow",
-    "pick": "Más de 1.5 goles",
-    "key": "o1.5",
-    "p": 0.7419,
-    "odds": null,
+    "kickoff": "2026-12-28T20:45:00Z",
+    "league": "Portugal",
+    "home": "Porto",
+    "away": "Nacional",
+    "pick": "Gana Porto",
+    "key": "1",
+    "p": 0.7351,
+    "odds": 1.09,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-28",
+    "kickoff": "2026-12-28T18:45:00Z",
+    "league": "Portugal",
+    "home": "Gil Vicente",
+    "away": "Arouca",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7271,
+    "odds": 1.292,
     "status": "pendiente",
     "score": null
    }
@@ -322,7 +234,7 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
@@ -335,8 +247,8 @@
     "note": "QB: Kyle McCord vs Josh Allen",
     "pick": "Gana Buffalo",
     "key": "ml:A",
-    "p": 0.8809,
-    "odds": null,
+    "p": 0.8711,
+    "odds": 1.078,
     "status": "pendiente",
     "score": null
    }
@@ -346,31 +258,7 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
-  "legs": [
-   {
-    "sport": "nfl",
-    "id": "2026_17_PHI_SF",
-    "date": "2027-01-03",
-    "kickoff": "2027-01-03T21:25:00Z",
-    "league": "NFL",
-    "home": "San Francisco",
-    "away": "Filadelfia",
-    "note": "QB: Brock Purdy vs Joe Milton III",
-    "pick": "Gana San Francisco",
-    "key": "ml:H",
-    "p": 0.7777,
-    "odds": null,
-    "status": "pendiente",
-    "score": null
-   }
-  ],
-  "status": "pendiente"
- },
- {
-  "sport": "nfl",
-  "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
@@ -383,8 +271,8 @@
     "note": "QB: Trevor Lawrence vs Jayden Daniels",
     "pick": "Gana Jacksonville",
     "key": "ml:H",
-    "p": 0.7752,
-    "odds": null,
+    "p": 0.7806,
+    "odds": 1.303,
     "status": "pendiente",
     "score": null
    }
@@ -394,21 +282,21 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
-    "id": "2026_16_JAX_DAL",
-    "date": "2026-12-27",
-    "kickoff": "2026-12-28T01:20:00Z",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
     "league": "NFL",
-    "home": "Dallas",
-    "away": "Jacksonville",
-    "note": "QB: Dak Prescott vs Trevor Lawrence",
-    "pick": "Gana Jacksonville",
-    "key": "ml:A",
-    "p": 0.7334,
-    "odds": 1.575,
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Gana San Francisco",
+    "key": "ml:H",
+    "p": 0.7635,
+    "odds": 1.043,
     "status": "pendiente",
     "score": null
    }
@@ -418,7 +306,7 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
@@ -431,8 +319,8 @@
     "note": "QB: Jared Goff vs J.J. McCarthy",
     "pick": "Gana Detroit",
     "key": "ml:H",
-    "p": 0.7125,
-    "odds": 1.346,
+    "p": 0.7234,
+    "odds": 1.307,
     "status": "pendiente",
     "score": null
    }
@@ -442,31 +330,7 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
-  "legs": [
-   {
-    "sport": "nfl",
-    "id": "2026_17_SEA_CAR",
-    "date": "2027-01-03",
-    "kickoff": "2027-01-03T18:00:00Z",
-    "league": "NFL",
-    "home": "Carolina",
-    "away": "Seattle",
-    "note": "QB: Bryce Young vs Sam Darnold",
-    "pick": "Gana Seattle",
-    "key": "ml:A",
-    "p": 0.6995,
-    "odds": null,
-    "status": "pendiente",
-    "score": null
-   }
-  ],
-  "status": "pendiente"
- },
- {
-  "sport": "nfl",
-  "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
@@ -479,8 +343,8 @@
     "note": "QB: Justin Herbert vs Patrick Mahomes",
     "pick": "Gana Kansas City",
     "key": "ml:A",
-    "p": 0.697,
-    "odds": null,
+    "p": 0.7104,
+    "odds": 1.291,
     "status": "pendiente",
     "score": null
    }
@@ -490,21 +354,21 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
-    "id": "2026_17_MIN_NYJ",
+    "id": "2026_17_SEA_CAR",
     "date": "2027-01-03",
     "kickoff": "2027-01-03T18:00:00Z",
     "league": "NFL",
-    "home": "NY Jets",
-    "away": "Minnesota",
-    "note": "QB: Geno Smith vs Kirk Cousins",
-    "pick": "Gana Minnesota",
+    "home": "Carolina",
+    "away": "Seattle",
+    "note": "QB: Bryce Young vs Sam Darnold",
+    "pick": "Gana Seattle",
     "key": "ml:A",
-    "p": 0.6842,
-    "odds": null,
+    "p": 0.6707,
+    "odds": 1.592,
     "status": "pendiente",
     "score": null
    }
@@ -514,7 +378,7 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
@@ -527,8 +391,8 @@
     "note": "QB: Joe Burrow vs Jacoby Brissett",
     "pick": "Gana Cincinnati",
     "key": "ml:H",
-    "p": 0.665,
-    "odds": null,
+    "p": 0.6679,
+    "odds": 1.225,
     "status": "pendiente",
     "score": null
    }
@@ -538,21 +402,69 @@
  {
   "sport": "nfl",
   "type": "single",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
-    "id": "2026_17_LA_TB",
+    "id": "2026_17_DEN_NE",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-04T01:20:00Z",
+    "league": "NFL",
+    "home": "New England",
+    "away": "Denver",
+    "note": "QB: Tommy DeVito vs Bo Nix",
+    "pick": "Más de 38.5 puntos",
+    "key": "ou:o:38.5",
+    "p": 0.6485,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-28",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_NYG_DAL",
     "date": "2027-01-03",
     "kickoff": "2027-01-03T18:00:00Z",
     "league": "NFL",
-    "home": "Tampa Bay",
-    "away": "LA Rams",
-    "note": "QB: Baker Mayfield vs Matthew Stafford",
-    "pick": "Gana LA Rams",
+    "home": "Dallas",
+    "away": "NY Giants",
+    "note": "QB: Dak Prescott vs J.J. McCarthy",
+    "pick": "Más de 52.5 puntos",
+    "key": "ou:o:52.5",
+    "p": 0.6215,
+    "odds": 1.909,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-28",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_NO_ATL",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Atlanta",
+    "away": "New Orleans",
+    "note": "QB: Daniel Jones vs Spencer Rattler",
+    "pick": "Gana New Orleans",
     "key": "ml:A",
-    "p": 0.6355,
-    "odds": null,
+    "p": 0.619,
+    "odds": 1.625,
     "status": "pendiente",
     "score": null
    }
@@ -562,7 +474,7 @@
  {
   "sport": "nfl",
   "type": "parlay_top",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "nfl",
@@ -575,24 +487,8 @@
     "note": "QB: Kyle McCord vs Josh Allen",
     "pick": "Gana Buffalo",
     "key": "ml:A",
-    "p": 0.8809,
-    "odds": null,
-    "status": "pendiente",
-    "score": null
-   },
-   {
-    "sport": "nfl",
-    "id": "2026_17_PHI_SF",
-    "date": "2027-01-03",
-    "kickoff": "2027-01-03T21:25:00Z",
-    "league": "NFL",
-    "home": "San Francisco",
-    "away": "Filadelfia",
-    "note": "QB: Brock Purdy vs Joe Milton III",
-    "pick": "Gana San Francisco",
-    "key": "ml:H",
-    "p": 0.7777,
-    "odds": null,
+    "p": 0.8711,
+    "odds": 1.078,
     "status": "pendiente",
     "score": null
    },
@@ -607,8 +503,24 @@
     "note": "QB: Trevor Lawrence vs Jayden Daniels",
     "pick": "Gana Jacksonville",
     "key": "ml:H",
-    "p": 0.7752,
-    "odds": null,
+    "p": 0.7806,
+    "odds": 1.303,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Gana San Francisco",
+    "key": "ml:H",
+    "p": 0.7635,
+    "odds": 1.043,
     "status": "pendiente",
     "score": null
    }
@@ -618,24 +530,8 @@
  {
   "sport": "nfl",
   "type": "parlay_mid",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
-   {
-    "sport": "nfl",
-    "id": "2026_16_JAX_DAL",
-    "date": "2026-12-27",
-    "kickoff": "2026-12-28T01:20:00Z",
-    "league": "NFL",
-    "home": "Dallas",
-    "away": "Jacksonville",
-    "note": "QB: Dak Prescott vs Trevor Lawrence",
-    "pick": "Gana Jacksonville",
-    "key": "ml:A",
-    "p": 0.7334,
-    "odds": 1.575,
-    "status": "pendiente",
-    "score": null
-   },
    {
     "sport": "nfl",
     "id": "2026_16_NYG_DET",
@@ -647,24 +543,40 @@
     "note": "QB: Jared Goff vs J.J. McCarthy",
     "pick": "Gana Detroit",
     "key": "ml:H",
-    "p": 0.7125,
-    "odds": 1.346,
+    "p": 0.7234,
+    "odds": 1.307,
     "status": "pendiente",
     "score": null
    },
    {
     "sport": "nfl",
-    "id": "2026_17_SEA_CAR",
+    "id": "2026_17_PHI_SF",
     "date": "2027-01-03",
-    "kickoff": "2027-01-03T18:00:00Z",
+    "kickoff": "2027-01-03T21:25:00Z",
     "league": "NFL",
-    "home": "Carolina",
-    "away": "Seattle",
-    "note": "QB: Bryce Young vs Sam Darnold",
-    "pick": "Gana Seattle",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Filadelfia +17.5",
+    "key": "sp:A:17.5",
+    "p": 0.7222,
+    "odds": 1.893,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_KC_LAC",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-03T01:00:00Z",
+    "league": "NFL",
+    "home": "LA Chargers",
+    "away": "Kansas City",
+    "note": "QB: Justin Herbert vs Patrick Mahomes",
+    "pick": "Gana Kansas City",
     "key": "ml:A",
-    "p": 0.6995,
-    "odds": null,
+    "p": 0.7104,
+    "odds": 1.291,
     "status": "pendiente",
     "score": null
    }
@@ -674,7 +586,7 @@
  {
   "sport": "todas",
   "type": "parlay_top",
-  "made": "2026-12-27",
+  "made": "2026-12-28",
   "legs": [
    {
     "sport": "futbol",
@@ -685,7 +597,7 @@
     "away": "Nacional",
     "pick": "Porto o empate",
     "key": "1X",
-    "p": 0.8969,
+    "p": 0.8968,
     "odds": 0.978,
     "status": "pendiente",
     "score": null
@@ -701,21 +613,21 @@
     "note": "QB: Kyle McCord vs Josh Allen",
     "pick": "Gana Buffalo",
     "key": "ml:A",
-    "p": 0.8809,
-    "odds": null,
+    "p": 0.8711,
+    "odds": 1.078,
     "status": "pendiente",
     "score": null
    },
    {
     "sport": "futbol",
-    "date": "2026-12-28",
-    "kickoff": "2026-12-28T15:00:00Z",
+    "date": "2026-12-29",
+    "kickoff": "2026-12-29T19:00:00Z",
     "league": "National League",
-    "home": "Worthing",
-    "away": "Aldershot",
+    "home": "Forest Green",
+    "away": "Solihull",
     "pick": "Más de 1.5 goles",
     "key": "o1.5",
-    "p": 0.8592,
+    "p": 0.8544,
     "odds": null,
     "status": "pendiente",
     "score": null
