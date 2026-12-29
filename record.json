@@ -15,14 +15,14 @@
     "key": "1X",
     "p": 0.8968,
     "odds": 0.978,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "3-1"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 0.978,
   "value": false,
-  "pnl": null
+  "pnl": -0.022
  },
  {
   "sport": "futbol",
@@ -115,11 +115,11 @@
     "key": "o1.5",
     "p": 0.7997,
     "odds": null,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "0-2"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": null,
   "value": null,
   "pnl": null
@@ -140,14 +140,14 @@
     "key": "12",
     "p": 0.7271,
     "odds": 1.292,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "1-1"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": 1.292,
   "value": false,
-  "pnl": null
+  "pnl": -1.0
  },
  {
   "sport": "futbol",
@@ -165,8 +165,8 @@
     "key": "1X",
     "p": 0.8968,
     "odds": 0.978,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "3-1"
    },
    {
     "sport": "futbol",
@@ -232,8 +232,8 @@
     "key": "1",
     "p": 0.7351,
     "odds": 1.09,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "3-1"
    },
    {
     "sport": "futbol",
@@ -246,14 +246,14 @@
     "key": "12",
     "p": 0.7271,
     "odds": 1.292,
-    "status": "pendiente",
-    "score": null
+    "status": "perdido",
+    "score": "1-1"
    }
   ],
-  "status": "pendiente",
+  "status": "perdido",
   "odds": 1.731,
   "value": false,
-  "pnl": null
+  "pnl": -1.0
  },
  {
   "sport": "nfl",
@@ -659,8 +659,8 @@
     "key": "1X",
     "p": 0.8968,
     "odds": 0.978,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "3-1"
    },
    {
     "sport": "nfl",
@@ -746,7 +746,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -796,7 +799,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 2.074,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -820,7 +826,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.495,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -872,7 +881,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "todas",
@@ -922,6 +934,143 @@
     "key": "sp:A:17.5",
     "p": 0.7222,
     "odds": 1.862,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 3.0,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_DET_CHI",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "Chicago",
+    "away": "Detroit",
+    "note": "QB: Caleb Williams vs Jared Goff",
+    "pick": "Gana Chicago",
+    "key": "ml:H",
+    "p": 0.6014,
+    "odds": 1.495,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Filadelfia +17.5",
+    "key": "sp:A:17.5",
+    "p": 0.7224,
+    "odds": 1.862,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_KC_LAC",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-03T01:00:00Z",
+    "league": "NFL",
+    "home": "LA Chargers",
+    "away": "Kansas City",
+    "note": "QB: Justin Herbert vs Patrick Mahomes",
+    "pick": "Gana Kansas City",
+    "key": "ml:A",
+    "p": 0.7103,
+    "odds": 1.289,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_SEA_CAR",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Carolina",
+    "away": "Seattle",
+    "note": "QB: Bryce Young vs Sam Darnold",
+    "pick": "Gana Seattle",
+    "key": "ml:A",
+    "p": 0.6706,
+    "odds": 1.595,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_mid",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-29",
+    "kickoff": "2026-12-29T19:45:00Z",
+    "league": "National League",
+    "home": "Boston Utd",
+    "away": "Harrogate",
+    "pick": "Harrogate o empate",
+    "key": "X2",
+    "p": 0.7455,
+    "odds": 1.229,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Filadelfia +17.5",
+    "key": "sp:A:17.5",
+    "p": 0.7224,
+    "odds": 1.862,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_KC_LAC",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-03T01:00:00Z",
+    "league": "NFL",
+    "home": "LA Chargers",
+    "away": "Kansas City",
+    "note": "QB: Justin Herbert vs Patrick Mahomes",
+    "pick": "Gana Kansas City",
+    "key": "ml:A",
+    "p": 0.7103,
+    "odds": 1.289,
     "status": "pendiente",
     "score": null
    }
