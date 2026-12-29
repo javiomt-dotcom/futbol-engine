@@ -1492,7 +1492,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.088,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "nfl",
@@ -1544,6 +1547,293 @@
     "key": "ml:A",
     "p": 0.671,
     "odds": 1.581,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": 3.713,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T20:15:00Z",
+    "league": "Premier League",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8227,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "league": "Premier League",
+    "home": "Coventry",
+    "away": "Brentford",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8203,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "league": "Premier League",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8164,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "league": "Premier League",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "pick": "Arsenal o empate",
+    "key": "X2",
+    "p": 0.8047,
+    "odds": 1.099,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "league": "Premier League",
+    "home": "Man United",
+    "away": "Sunderland",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7991,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7891,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "Rangers",
+    "away": "Dundee",
+    "pick": "Rangers o empate",
+    "key": "1X",
+    "p": 0.8912,
+    "odds": 0.995,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "St Johnstone",
+    "away": "Hearts",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8703,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "Dundee United",
+    "away": "Celtic",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8521,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "Rangers",
+    "away": "Dundee",
+    "pick": "Gana Rangers",
+    "key": "1",
+    "p": 0.7461,
+    "odds": 1.13,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7449,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "league": "Premier League",
+    "home": "Coventry",
+    "away": "Brentford",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7405,
+    "odds": 1.234,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2026-12-29",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "Rangers",
+    "away": "Dundee",
+    "pick": "Rangers o empate",
+    "key": "1X",
+    "p": 0.8912,
+    "odds": 0.995,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_BUF_MIA",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Miami",
+    "away": "Buffalo",
+    "note": "QB: Kyle McCord vs Josh Allen",
+    "pick": "Gana Buffalo",
+    "key": "ml:A",
+    "p": 0.8712,
+    "odds": 1.062,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "league": "Escocia",
+    "home": "St Johnstone",
+    "away": "Hearts",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8703,
+    "odds": null,
     "status": "pendiente",
     "score": null
    }
