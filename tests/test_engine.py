@@ -11,7 +11,7 @@ import numpy as np
 import daily
 import export
 import parlays
-from fx import data, mlb, model, nba, nfl, sim, value
+from fx import data, jornada, mlb, model, nba, nfl, sim, value
 
 
 def synthetic(n=900, seed=1):
@@ -188,6 +188,15 @@ def test_nfl_selections_sim():
     finally:
         nfl.games = real
     assert len(s["sim"]) == 3 and s["sim"][0]["model"]["type"] == "normal" and "sp:H:-3" in s["sim"][0]["odds"]
+    assert "hold" not in s
+    gs[-1]["week"] += 1                                          # el último pasa a la semana siguiente: no sale hasta que termine esta
+    real, nfl.games = nfl.games, lambda refresh=False, session=None: gs
+    try:
+        s = nfl.selections(today)
+    finally:
+        nfl.games = real
+    assert s["matches"] == 2 and len(s["sim"]) == 2 and s["hold"] == f"La semana {gs[-1]['week']} aparece cuando termine la semana {gs[-2]['week']}."
+    assert {x["id"] for x in s["top"]} <= {gs[-3]["id"], gs[-2]["id"]}
 
 
 def test_nba():
@@ -256,6 +265,45 @@ def test_sim_params():
     later = {"kickoff": "2026-01-01T18:00:00Z", "date": "2026-01-01", "league": "L", "home": "B"}
     gone = {"kickoff": "2026-01-01T10:00:00Z", "date": "2026-01-01", "league": "L", "home": "A"}
     assert export.games({"futbol": {"sim": [later, gone]}, "nfl": {}}, now) == [later]
+
+
+def test_jornada_futbol():
+    """La siguiente jornada de cada liga espera a que termine la actual."""
+    d = dt.date(2026, 12, 5)                                      # sábado
+    fx = lambda lg, day, h, a, t="15:00": {"league": lg, "date": d + dt.timedelta(days=day), "time": t, "home": h, "away": a}
+    sat = [fx("E1", 0, "A", "B"), fx("E1", 0, "C", "D")]
+    sun = [fx("E1", 1, "E", "F")]
+    tue = [fx("E1", 3, "B", "C", "19:45"), fx("E1", 3, "F", "A", "19:45"), fx("E1", 3, "D", "E", "19:45")]
+    keep, held = jornada.current(sat + sun + tue)
+    assert keep == sat + sun and held["E1"] == tue                # sábado y domingo; el martes espera
+    keep, held = jornada.current(sun + tue)                       # domingo: el sábado ya pasó, el martes sigue guardado
+    assert keep == sun and len(held["E1"]) == 3
+    keep, held = jornada.current(tue)                             # lunes: ya terminó, sale el martes
+    assert keep == tue and not held
+    mon = [fx("SC0", 2, "G", "H", "20:00")]                       # partido del lunes de la misma jornada (hueco de 2 días, otros equipos)
+    keep, held = jornada.current([fx("SC0", 0, "I", "J"), fx("SC0", 0, "K", "L")] + mon)
+    assert len(keep) == 3 and not held
+    nxt = [fx("SC0", 7, "I", "K"), fx("SC0", 7, "J", "L")]       # una semana después siempre es otra jornada
+    keep, held = jornada.current([fx("SC0", 0, "I", "J")] + nxt + sat)
+    assert len(keep) == 3 and held == {"SC0": nxt}               # y cada liga va por su lado
+    same = [fx("E1", 0, "A", "B"), fx("E1", 1, "A", "C")]         # un equipo que repite es otra jornada aunque no haya hueco
+    assert jornada.split(same)[1] == same[1:]
+    assert jornada.league_list(["LaLiga", "Premier League"]) == "LaLiga y Premier League"
+    assert jornada.league_list(list("abcd")) == "4 ligas"
+
+
+def test_jornada_nfl():
+    """Con el lunes por la noche sin marcador, la semana siguiente no sale; con marcador, sí."""
+    g = lambda i, week, day, hs=None: {"id": f"n{i}", "season": 2026, "week": week, "type": "REG", "date": dt.date(2026, 12, day),
+                                       "hs": hs, "as": None if hs is None else 17}
+    gs = [g(1, 16, 27, 20), g(2, 16, 28), g(3, 17, 31), g(4, 17, 31)]
+    today = dt.date(2026, 12, 29)
+    assert jornada.nfl_week(gs, today) == (2026, 16) and jornada.nfl_name(gs, (2026, 17)) == "la semana 17"
+    gs[1]["hs"], gs[1]["as"] = 24, 20
+    assert jornada.nfl_week(gs, today) == (2026, 17)
+    gs[1]["hs"] = gs[1]["as"] = None                              # un partido sin marcador de hace días no detiene la temporada
+    assert jornada.nfl_week(gs, dt.date(2027, 1, 2)) == (2026, 17)
+    assert jornada.nfl_name([{**gs[2], "type": "WC"}], (2026, 17)) == "la ronda de comodines"
 
 
 if __name__ == "__main__":

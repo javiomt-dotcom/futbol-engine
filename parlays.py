@@ -12,7 +12,7 @@ import numpy as np
 
 from backtest import LAST, TEST_START, predictions, season_of
 from experiment import GROUPS
-from fx import data, model
+from fx import data, jornada, model
 
 SHOT_WEIGHT = 0.5
 HIST_YEARS = 3
@@ -103,9 +103,10 @@ def selections(session=None) -> dict:
         played += [m for m in rows if season_of(m["date"]) == year]
     upcoming = [f for f in data.parse(data._get(f"{data.BASE}/fixtures.csv", session), played=False)
                 if now <= f["date"] <= now + dt.timedelta(days=DAYS)]
+    upcoming, held = jornada.current(upcoming)          # la siguiente jornada de cada liga espera a que termine la actual
     return {"start": now, "end": now + dt.timedelta(days=DAYS), "matches": len(upcoming), "played": played,
             "top": best_per_match(upcoming, fitted), "mid": best_per_match(upcoming, fitted, 0.55, 0.75),
-            "fitted": fitted, "upcoming": upcoming}
+            "fitted": fitted, "upcoming": upcoming, "held": held}
 
 
 def today(session=None):

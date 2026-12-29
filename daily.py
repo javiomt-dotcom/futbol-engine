@@ -13,7 +13,7 @@ import sys
 import requests
 
 from backtest import season_of
-from fx import data, model, value
+from fx import data, jornada, model, value
 
 LOG = "paper_picks.csv"
 RESULT = "backtest_result.json"
@@ -123,7 +123,8 @@ def run(today: dt.date, session=None, log=LOG) -> dict:
     logged = read_log(log)
     graded = grade(logged, played)
     seen = {(r["date"], r["home"], r["away"], r["market"]) for r in logged}
-    new = [c for c in candidates([f for f in data.fixtures(session) if f["date"] >= today], fitted, report)
+    fixtures = jornada.current([f for f in data.fixtures(session) if f["date"] >= today])[0]   # sólo la jornada en curso
+    new = [c for c in candidates(fixtures, fitted, report)
            if (c["date"], c["home"], c["away"], c["market"]) not in seen]
     logged += new
     write_log(logged, log)

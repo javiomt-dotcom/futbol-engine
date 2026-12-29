@@ -8,7 +8,7 @@ import os
 import sys
 
 import parlays
-from fx import champions, mlb, nba, nfl, sim
+from fx import champions, jornada, mlb, nba, nfl, sim
 from terminal import HISTORY, LEAGUE_NAMES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -191,7 +191,7 @@ def payload(sports: dict, now: dt.datetime, record: list[dict] = ()) -> dict:
     since = (now.date() - dt.timedelta(days=RECORD_DAYS)).isoformat()
     return {"generated_at": now.isoformat().replace("+00:00", "Z"), "legs": parlays.LEGS,
             "sports": {k: {"name": NAMES[k], "matches": v.get("matches", 0), "top": v.get("top", []), "mid": v.get("mid", []),
-                           "status": v.get("status")} for k, v in {ALL: combined(sports), **sports}.items()},
+                           "status": v.get("status"), "hold": v.get("hold")} for k, v in {ALL: combined(sports), **sports}.items()},
             "record": [e for e in record if e["made"] >= since], "record_summary": summary(record), "history": history(),
             "games": games(sports, now)}
 
@@ -218,8 +218,12 @@ def futbol_games(fitted: dict, upcoming: list[dict], played: list[dict]) -> list
 
 def futbol(today: dt.date) -> dict:
     s = parlays.selections()
-    return {"matches": s["matches"], "top": [row(x) for x in s["top"]], "mid": [row(x) for x in s["mid"]], "played": s["played"],
-            "sim": futbol_games(s["fitted"], s["upcoming"], s["played"])}
+    out = {"matches": s["matches"], "top": [row(x) for x in s["top"]], "mid": [row(x) for x in s["mid"]], "played": s["played"],
+           "sim": futbol_games(s["fitted"], s["upcoming"], s["played"])}
+    if s.get("held"):
+        names = jornada.league_list([LEAGUE_NAMES.get(lg, lg) for lg in s["held"]])
+        out["hold"] = f"En {names}, la siguiente jornada aparece cuando termine la actual."
+    return out
 
 
 def games(sports: dict, now: dt.datetime) -> list[dict]:
@@ -246,7 +250,8 @@ def main():
             print(f"{key}: no se pudieron cargar los datos ({e!r}); se conserva lo anterior")
             old = before.get(key) or {}
             sports[key] = {"matches": old.get("matches", 0), "top": old.get("top", []), "mid": old.get("mid", []),
-                           "status": old.get("status") if old.get("top") else "No se pudieron cargar los datos. Se reintenta en la próxima actualización."}
+                           "status": old.get("status") if old.get("top") else "No se pudieron cargar los datos. Se reintenta en la próxima actualización.",
+                           "hold": old.get("hold")}
             sports[key]["stale"] = True
             sports[key]["sim"] = [g for g in prev_games if g.get("sport") == key]
         played += sports[key].get("played", [])
