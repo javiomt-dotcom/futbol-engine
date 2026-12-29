@@ -15,7 +15,7 @@ import os
 
 import numpy as np
 
-from fx import data, ratings, sim
+from fx import data, jornada, ratings, sim
 
 URL ="https://github.com/nflverse/nfldata/raw/master/data/games.csv"
 PATH = os.path.join(data.CACHE, "nfl_games.csv")
@@ -143,7 +143,10 @@ def kickoff_utc(date: dt.date, time: str) -> str | None:
 def selections(today: dt.date, session=None) -> dict:
     gs = games(refresh=True, session=session)
     r = fit(gs, today)
-    upcoming = [g for g in gs if g["hs"] is None and today <= g["date"] <= today + dt.timedelta(days=DAYS)]
+    week = jornada.nfl_week(gs, today)                  # la siguiente semana no sale hasta que la actual tenga todos sus marcadores
+    soon = [g for g in gs if g["hs"] is None and today <= g["date"] <= today + dt.timedelta(days=DAYS)]
+    upcoming = [g for g in soon if (g["season"], g["week"]) == week]
+    later = sorted({(g["season"], g["week"]) for g in soon} - {week})
     best = {"top": [], "mid": []}
     for g in upcoming:
         ls = legs(r, g)
@@ -168,8 +171,12 @@ def selections(today: dt.date, session=None) -> dict:
     recent = [g for g in gs if g["season"] >= today.year - 1]
     results = {g["id"]: (g["hs"], g["as"]) for g in recent if g["hs"] is not None}
     prices = {g["id"]: {x["key"]: round(x["odds"], 3) for x in legs(r, g) if x["odds"]} for g in recent}
-    return {"matches": len(upcoming), "top": sorted(best["top"], key=lambda x: -x["p"]),
-            "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results, "prices": prices, "sim": sim_games}
+    out = {"matches": len(upcoming), "top": sorted(best["top"], key=lambda x: -x["p"]),
+           "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results, "prices": prices, "sim": sim_games}
+    if later:
+        nxt, cur = jornada.nfl_name(gs, later[0]), jornada.nfl_name(gs, week)
+        out["hold"] = f"{nxt[0].upper() + nxt[1:]} aparece cuando termine {cur}."
+    return out
 
 
 def hit(key: str, hs: int, as_: int):

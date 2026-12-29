@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-from fx import espn, model, sim
+from fx import espn, jornada, model, sim
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HISTORY = os.path.join(ROOT, "euro_history.json")
@@ -88,6 +88,7 @@ def selections(today: dt.date, session=None) -> dict:
     hist = u["history"] + [e for e in u["live"] if e["hg"] is not None]
     mdl = fit(hist, today)
     upcoming = [e for e in u["live"] if e["hg"] is None and not e["extra_time"] and today <= e["date"] <= today + dt.timedelta(days=DAYS)]
+    upcoming, held = jornada.current(upcoming, when=lambda e: e["kickoff"])    # la siguiente jornada espera a que termine la actual
     best = {"top": [], "mid": []}
     for e in upcoming:
         ls = parlays.legs_of(mdl, e["home"], e["away"])
@@ -104,6 +105,8 @@ def selections(today: dt.date, session=None) -> dict:
                             e["home"], e["away"], mdl, hist, e["odds"], e.get("neutral", False)) for e in upcoming]
     out = {"matches": len(upcoming), "top": sorted(best["top"], key=lambda x: -x["p"]),
            "mid": sorted(best["mid"], key=lambda x: -x["p"]), "results": results, "sim": games}
+    if held:
+        out["hold"] = "La siguiente jornada aparece cuando termine la actual."
     if not upcoming:
         nxt = next_day(today + dt.timedelta(days=DAYS + 1), session)
         out["status"] = f"No hay partidos esta semana. Próxima jornada: {nxt:%d/%m/%Y}." if nxt else "No hay partidos esta semana."

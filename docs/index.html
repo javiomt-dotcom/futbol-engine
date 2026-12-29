@@ -274,7 +274,12 @@ function filters() {
   return `<div class="chips" role="group" aria-label="Deporte">${Object.entries(SPORTS).filter(([k]) => counts[k]).map(([k, v]) =>
       `<button class="chip" data-sport="${k}" aria-pressed="${st.sport === k}">${v}<span>${counts[k]}</span></button>`).join("")}</div>
     <div class="tools"><input id="q" type="search" placeholder="Buscar equipo o liga" value="${esc(st.q)}" aria-label="Buscar">
-      <select id="league" aria-label="Liga"><option value="">Todas las ligas</option>${leagues.map(l => `<option ${l === st.league ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></div>`;
+      <select id="league" aria-label="Liga"><option value="">Todas las ligas</option>${leagues.map(l => `<option ${l === st.league ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></div>${holdNote()}`;
+}
+function holdNote() {      // la siguiente jornada no sale hasta que termine la actual
+  const ss = (data && data.sports) || {}, ks = st.sport === "todas" ? Object.keys(SPORTS) : [st.sport];
+  const hs = ks.filter(k => ss[k] && ss[k].hold).map(k => `<b>${esc(SPORTS[k])}:</b> ${esc(ss[k].hold)}`);
+  return hs.length ? `<div class="panel note"><small class="muted">${hs.join("<br>")}</small></div>` : "";
 }
 function bindFilters(rerender) {
   view.querySelectorAll("[data-sport]").forEach(b => b.onclick = () => { st.sport = b.dataset.sport; st.league = ""; save(); rerender(); });

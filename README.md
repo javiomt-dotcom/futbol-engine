@@ -12,6 +12,7 @@ Calcula probabilidades de las cinco grandes ligas europeas con un modelo Dixon-C
 - `backtest.py`: validación walk-forward; guarda `backtest_result.json`.
 - `daily.py`: califica picks, busca nuevos, los guarda en `paper_picks.csv` y avisa por Telegram.
 - `parlays.py` y `export.py`: las selecciones más probables de cada deporte para la app (`docs/`), y el historial de lo recomendado con su resultado (`record.json`).
+- `fx/jornada.py`: las apuestas de la siguiente jornada no salen hasta que termine la actual. En NFL va por semana (nflverse) y espera a que todos los partidos tengan marcador. En las ligas de fútbol y la Champions la jornada se deduce del calendario: un equipo que repite, o un hueco de días en el que vuelve a jugar alguien de la jornada, marca la siguiente. Aplica a la app, al historial y a Telegram. NBA y MLB no esperan.
 
 ### Simulador de la app
 
