@@ -1866,5 +1866,61 @@
   "odds": null,
   "value": null,
   "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2026-12-30",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_KC_LAC",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-03T01:00:00Z",
+    "league": "NFL",
+    "home": "LA Chargers",
+    "away": "Kansas City",
+    "note": "QB: Justin Herbert vs Patrick Mahomes",
+    "pick": "Gana Kansas City",
+    "key": "ml:A",
+    "p": 0.7103,
+    "odds": 1.248,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Más de 41.5 puntos",
+    "key": "ou:o:41.5",
+    "p": 0.7044,
+    "odds": 1.935,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_SEA_CAR",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Carolina",
+    "away": "Seattle",
+    "note": "QB: Bryce Young vs Sam Darnold",
+    "pick": "Gana Seattle",
+    "key": "ml:A",
+    "p": 0.6707,
+    "odds": 1.543,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]

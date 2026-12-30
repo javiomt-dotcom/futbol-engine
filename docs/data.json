@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:03:26Z",
+ "generated_at": "2026-12-30T23:16:03Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -30,7 +30,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.8711,
-     "odds": 1.072
+     "odds": 1.07
     },
     {
      "sport": "futbol",
@@ -152,7 +152,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.7799,
-     "odds": 1.33
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -166,7 +166,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:H",
      "p": 0.7629,
-     "odds": 1.058
+     "odds": 1.057
     },
     {
      "sport": "futbol",
@@ -228,7 +228,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.246
+     "odds": 1.248
     },
     {
      "sport": "nfl",
@@ -256,7 +256,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6672,
-     "odds": 1.189
+     "odds": 1.173
     },
     {
      "sport": "nfl",
@@ -270,7 +270,7 @@
      "pick": "Más de 38.5 puntos",
      "key": "ou:o:38.5",
      "p": 0.6493,
-     "odds": 1.909
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -284,7 +284,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.619,
-     "odds": 1.69
+     "odds": 1.704
     },
     {
      "sport": "nfl",
@@ -312,7 +312,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6029,
-     "odds": 1.418
+     "odds": 1.426
     },
     {
      "sport": "nfl",
@@ -340,7 +340,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.5948,
-     "odds": 1.368
+     "odds": 1.369
     },
     {
      "sport": "nfl",
@@ -354,7 +354,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5837,
-     "odds": 1.377
+     "odds": 1.38
     },
     {
      "sport": "nfl",
@@ -473,20 +473,6 @@
      "odds": 1.247
     },
     {
-     "sport": "nfl",
-     "id": "2026_17_PHI_SF",
-     "date": "2027-01-03",
-     "kickoff": "2027-01-03T21:25:00Z",
-     "league": "NFL",
-     "home": "San Francisco",
-     "away": "Filadelfia",
-     "note": "QB: Brock Purdy vs Joe Milton III",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.7289,
-     "odds": 1.909
-    },
-    {
      "sport": "futbol",
      "date": "2026-12-30",
      "kickoff": "2026-12-30T19:45:00Z",
@@ -534,7 +520,21 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.246
+     "odds": 1.248
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_17_PHI_SF",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T21:25:00Z",
+     "league": "NFL",
+     "home": "San Francisco",
+     "away": "Filadelfia",
+     "note": "QB: Brock Purdy vs Joe Milton III",
+     "pick": "Más de 41.5 puntos",
+     "key": "ou:o:41.5",
+     "p": 0.7044,
+     "odds": 1.935
     },
     {
      "sport": "futbol",
@@ -574,7 +574,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6672,
-     "odds": 1.189
+     "odds": 1.173
     },
     {
      "sport": "futbol",
@@ -600,7 +600,7 @@
      "pick": "Más de 38.5 puntos",
      "key": "ou:o:38.5",
      "p": 0.6493,
-     "odds": 1.909
+     "odds": 1.877
     },
     {
      "sport": "futbol",
@@ -650,7 +650,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.619,
-     "odds": 1.69
+     "odds": 1.704
     },
     {
      "sport": "nfl",
@@ -692,7 +692,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6029,
-     "odds": 1.418
+     "odds": 1.426
     },
     {
      "sport": "nfl",
@@ -720,7 +720,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.5948,
-     "odds": 1.368
+     "odds": 1.369
     },
     {
      "sport": "nfl",
@@ -734,7 +734,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5837,
-     "odds": 1.377
+     "odds": 1.38
     },
     {
      "sport": "nfl",
@@ -1163,7 +1163,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.8711,
-     "odds": 1.072
+     "odds": 1.07
     },
     {
      "sport": "nfl",
@@ -1177,7 +1177,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.7799,
-     "odds": 1.33
+     "odds": 1.328
     },
     {
      "sport": "nfl",
@@ -1191,7 +1191,7 @@
      "pick": "Gana San Francisco",
      "key": "ml:H",
      "p": 0.7629,
-     "odds": 1.058
+     "odds": 1.057
     },
     {
      "sport": "nfl",
@@ -1205,7 +1205,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.246
+     "odds": 1.248
     },
     {
      "sport": "nfl",
@@ -1233,7 +1233,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6672,
-     "odds": 1.189
+     "odds": 1.173
     },
     {
      "sport": "nfl",
@@ -1247,7 +1247,7 @@
      "pick": "Más de 38.5 puntos",
      "key": "ou:o:38.5",
      "p": 0.6493,
-     "odds": 1.909
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -1261,7 +1261,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.619,
-     "odds": 1.69
+     "odds": 1.704
     },
     {
      "sport": "nfl",
@@ -1289,7 +1289,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6029,
-     "odds": 1.418
+     "odds": 1.426
     },
     {
      "sport": "nfl",
@@ -1317,7 +1317,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.5948,
-     "odds": 1.368
+     "odds": 1.369
     },
     {
      "sport": "nfl",
@@ -1331,7 +1331,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5837,
-     "odds": 1.377
+     "odds": 1.38
     },
     {
      "sport": "nfl",
@@ -1379,20 +1379,6 @@
    "mid": [
     {
      "sport": "nfl",
-     "id": "2026_17_PHI_SF",
-     "date": "2027-01-03",
-     "kickoff": "2027-01-03T21:25:00Z",
-     "league": "NFL",
-     "home": "San Francisco",
-     "away": "Filadelfia",
-     "note": "QB: Brock Purdy vs Joe Milton III",
-     "pick": "Más de 40.5 puntos",
-     "key": "ou:o:40.5",
-     "p": 0.7289,
-     "odds": 1.909
-    },
-    {
-     "sport": "nfl",
      "id": "2026_17_KC_LAC",
      "date": "2027-01-02",
      "kickoff": "2027-01-03T01:00:00Z",
@@ -1403,7 +1389,21 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.246
+     "odds": 1.248
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_17_PHI_SF",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T21:25:00Z",
+     "league": "NFL",
+     "home": "San Francisco",
+     "away": "Filadelfia",
+     "note": "QB: Brock Purdy vs Joe Milton III",
+     "pick": "Más de 41.5 puntos",
+     "key": "ou:o:41.5",
+     "p": 0.7044,
+     "odds": 1.935
     },
     {
      "sport": "nfl",
@@ -1431,7 +1431,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6672,
-     "odds": 1.189
+     "odds": 1.173
     },
     {
      "sport": "nfl",
@@ -1445,7 +1445,7 @@
      "pick": "Más de 38.5 puntos",
      "key": "ou:o:38.5",
      "p": 0.6493,
-     "odds": 1.909
+     "odds": 1.877
     },
     {
      "sport": "nfl",
@@ -1459,7 +1459,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.619,
-     "odds": 1.69
+     "odds": 1.704
     },
     {
      "sport": "nfl",
@@ -1501,7 +1501,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.6029,
-     "odds": 1.418
+     "odds": 1.426
     },
     {
      "sport": "nfl",
@@ -1529,7 +1529,7 @@
      "pick": "Gana Cleveland",
      "key": "ml:H",
      "p": 0.5948,
-     "odds": 1.368
+     "odds": 1.369
     },
     {
      "sport": "nfl",
@@ -1543,7 +1543,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5837,
-     "odds": 1.377
+     "odds": 1.38
     },
     {
      "sport": "nfl",
@@ -3487,6 +3487,62 @@
    "odds": null,
    "value": null,
    "pnl": null
+  },
+  {
+   "sport": "nfl",
+   "type": "parlay_mid",
+   "made": "2026-12-30",
+   "legs": [
+    {
+     "sport": "nfl",
+     "id": "2026_17_KC_LAC",
+     "date": "2027-01-02",
+     "kickoff": "2027-01-03T01:00:00Z",
+     "league": "NFL",
+     "home": "LA Chargers",
+     "away": "Kansas City",
+     "note": "QB: Justin Herbert vs Patrick Mahomes",
+     "pick": "Gana Kansas City",
+     "key": "ml:A",
+     "p": 0.7103,
+     "odds": 1.248,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_17_PHI_SF",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T21:25:00Z",
+     "league": "NFL",
+     "home": "San Francisco",
+     "away": "Filadelfia",
+     "note": "QB: Brock Purdy vs Joe Milton III",
+     "pick": "Más de 41.5 puntos",
+     "key": "ou:o:41.5",
+     "p": 0.7044,
+     "odds": 1.935,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_17_SEA_CAR",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "league": "NFL",
+     "home": "Carolina",
+     "away": "Seattle",
+     "note": "QB: Bryce Young vs Sam Darnold",
+     "pick": "Gana Seattle",
+     "key": "ml:A",
+     "p": 0.6707,
+     "odds": 1.543,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
   }
  ],
  "record_summary": {
@@ -3503,7 +3559,7 @@
    "parlays": {
     "ganado": 0,
     "perdido": 1,
-    "pendiente": 17,
+    "pendiente": 18,
     "bets": 1,
     "profit": -1.0,
     "value_bets": 0,
@@ -3563,7 +3619,7 @@
    "parlays": {
     "ganado": 0,
     "perdido": 0,
-    "pendiente": 4,
+    "pendiente": 5,
     "bets": 0,
     "profit": 0,
     "value_bets": 0,
@@ -3735,622 +3791,6 @@
  },
  "games": [
   {
-   "sport": "futbol",
-   "id": "E0:2026-12-30:Coventry:Brentford",
-   "league": "Premier League",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "home": "Coventry",
-   "away": "Brentford",
-   "model": {
-    "type": "goals",
-    "l": 1.2811,
-    "m": 1.7612,
-    "rho": -0.12,
-    "home_adv": 1.189,
-    "base": 1.411
-   },
-   "teams": {
-    "home": {
-     "att": 0.848,
-     "def": 1.237,
-     "known": true,
-     "form": "GPPEP",
-     "n": 10,
-     "gf": 1.2,
-     "ga": 2.3
-    },
-    "away": {
-     "att": 1.009,
-     "def": 0.9,
-     "known": true,
-     "form": "EEGPE",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 0.9
-    }
-   },
-   "odds": {
-    "1": 4.19,
-    "X": 3.93,
-    "2": 1.75,
-    "o2.5": 1.57,
-    "u2.5": 2.3
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2026-12-30:Crystal Palace:Bournemouth",
-   "league": "Premier League",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "home": "Crystal Palace",
-   "away": "Bournemouth",
-   "model": {
-    "type": "goals",
-    "l": 1.2997,
-    "m": 1.7147,
-    "rho": -0.12,
-    "home_adv": 1.189,
-    "base": 1.411
-   },
-   "teams": {
-    "home": {
-     "att": 0.909,
-     "def": 1.156,
-     "known": true,
-     "form": "PEGEE",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 2.2
-    },
-    "away": {
-     "att": 1.051,
-     "def": 0.852,
-     "known": true,
-     "form": "EPPEP",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 1.0
-    }
-   },
-   "odds": {
-    "1": 3.46,
-    "X": 3.69,
-    "2": 1.98,
-    "o2.5": 1.63,
-    "u2.5": 2.19
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2026-12-30:Fulham:Arsenal",
-   "league": "Premier League",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "home": "Fulham",
-   "away": "Arsenal",
-   "model": {
-    "type": "goals",
-    "l": 0.8639,
-    "m": 1.5484,
-    "rho": -0.12,
-    "home_adv": 1.189,
-    "base": 1.411
-   },
-   "teams": {
-    "home": {
-     "att": 0.847,
-     "def": 0.926,
-     "known": true,
-     "form": "EEPPP",
-     "n": 10,
-     "gf": 0.8,
-     "ga": 1.7
-    },
-    "away": {
-     "att": 1.185,
-     "def": 0.608,
-     "known": true,
-     "form": "EEGGE",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 1.0
-    }
-   },
-   "odds": {
-    "1": 6.32,
-    "X": 4.36,
-    "2": 1.47,
-    "o2.5": 1.72,
-    "u2.5": 2.04
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2026-12-30:Man United:Sunderland",
-   "league": "Premier League",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "home": "Man United",
-   "away": "Sunderland",
-   "model": {
-    "type": "goals",
-    "l": 1.7617,
-    "m": 1.1393,
-    "rho": -0.12,
-    "home_adv": 1.189,
-    "base": 1.411
-   },
-   "teams": {
-    "home": {
-     "att": 1.165,
-     "def": 1.037,
-     "known": true,
-     "form": "PGPPG",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 2.5
-    },
-    "away": {
-     "att": 0.778,
-     "def": 0.901,
-     "known": true,
-     "form": "PGEEG",
-     "n": 10,
-     "gf": 1.0,
-     "ga": 1.1
-    }
-   },
-   "odds": {
-    "1": 1.55,
-    "X": 4.29,
-    "2": 5.36,
-    "o2.5": 1.64,
-    "u2.5": 2.18
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2026-12-30:Newcastle:Nott'm Forest",
-   "league": "Premier League",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "home": "Newcastle",
-   "away": "Nott'm Forest",
-   "model": {
-    "type": "goals",
-    "l": 1.459,
-    "m": 1.1967,
-    "rho": -0.12,
-    "home_adv": 1.189,
-    "base": 1.411
-   },
-   "teams": {
-    "home": {
-     "att": 1.037,
-     "def": 0.94,
-     "known": true,
-     "form": "GPGGP",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 0.9
-    },
-    "away": {
-     "att": 0.902,
-     "def": 0.839,
-     "known": true,
-     "form": "EEEGP",
-     "n": 10,
-     "gf": 1.2,
-     "ga": 1.4
-    }
-   },
-   "odds": {
-    "1": 2.07,
-    "X": 3.49,
-    "2": 3.38,
-    "o2.5": 1.79,
-    "u2.5": 1.95
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2026-12-30:Aberdeen:Motherwell",
-   "league": "Escocia",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:45:00Z",
-   "home": "Aberdeen",
-   "away": "Motherwell",
-   "model": {
-    "type": "goals",
-    "l": 1.2298,
-    "m": 1.4641,
-    "rho": 0.05,
-    "home_adv": 1.11,
-    "base": 1.523
-   },
-   "teams": {
-    "home": {
-     "att": 0.826,
-     "def": 1.038,
-     "known": true,
-     "form": "PPEPG",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 2.1
-    },
-    "away": {
-     "att": 0.926,
-     "def": 0.881,
-     "known": true,
-     "form": "EPPGE",
-     "n": 10,
-     "gf": 1.2,
-     "ga": 1.1
-    }
-   },
-   "odds": {
-    "1": 2.17,
-    "X": 3.54,
-    "2": 2.99,
-    "o2.5": 1.67,
-    "u2.5": 2.11
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2026-12-30:Dundee United:Celtic",
-   "league": "Escocia",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:45:00Z",
-   "home": "Dundee United",
-   "away": "Celtic",
-   "model": {
-    "type": "goals",
-    "l": 1.1834,
-    "m": 2.2404,
-    "rho": 0.05,
-    "home_adv": 1.11,
-    "base": 1.523
-   },
-   "teams": {
-    "home": {
-     "att": 0.977,
-     "def": 1.031,
-     "known": true,
-     "form": "PGPGG",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.8
-    },
-    "away": {
-     "att": 1.427,
-     "def": 0.717,
-     "known": true,
-     "form": "PGGGE",
-     "n": 10,
-     "gf": 2.2,
-     "ga": 1.2
-    }
-   },
-   "odds": {
-    "1": 5.26,
-    "X": 4.68,
-    "2": 1.5,
-    "o2.5": 1.34,
-    "u2.5": 3.08
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2026-12-30:Hibernian:St Mirren",
-   "league": "Escocia",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:45:00Z",
-   "home": "Hibernian",
-   "away": "St Mirren",
-   "model": {
-    "type": "goals",
-    "l": 1.4778,
-    "m": 1.0803,
-    "rho": 0.05,
-    "home_adv": 1.11,
-    "base": 1.523
-   },
-   "teams": {
-    "home": {
-     "att": 0.86,
-     "def": 0.892,
-     "known": true,
-     "form": "PGPEP",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 1.7
-    },
-    "away": {
-     "att": 0.795,
-     "def": 1.017,
-     "known": true,
-     "form": "GPGEP",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 2.3
-    }
-   },
-   "odds": {
-    "1": 1.67,
-    "X": 3.92,
-    "2": 4.49,
-    "o2.5": 1.65,
-    "u2.5": 2.14
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2026-12-30:Kilmarnock:Falkirk",
-   "league": "Escocia",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:45:00Z",
-   "home": "Kilmarnock",
-   "away": "Falkirk",
-   "model": {
-    "type": "goals",
-    "l": 1.4365,
-    "m": 1.5186,
-    "rho": 0.05,
-    "home_adv": 1.11,
-    "base": 1.523
-   },
-   "teams": {
-    "home": {
-     "att": 0.917,
-     "def": 1.135,
-     "known": true,
-     "form": "PGGPP",
-     "n": 10,
-     "gf": 1.5,
-     "ga": 1.9
-    },
-    "away": {
-     "att": 0.878,
-     "def": 0.927,
-     "known": true,
-     "form": "EPEEP",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 1.0
-    }
-   },
-   "odds": {
-    "1": 2.1,
-    "X": 3.6,
-    "2": 3.1,
-    "o2.5": 1.62,
-    "u2.5": 2.19
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2026-12-30:Rangers:Dundee",
-   "league": "Escocia",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:45:00Z",
-   "home": "Rangers",
-   "away": "Dundee",
-   "model": {
-    "type": "goals",
-    "l": 2.6354,
-    "m": 0.9061,
-    "rho": 0.05,
-    "home_adv": 1.11,
-    "base": 1.523
-   },
-   "teams": {
-    "home": {
-     "att": 1.399,
-     "def": 0.735,
-     "known": true,
-     "form": "GGGGG",
-     "n": 10,
-     "gf": 2.8,
-     "ga": 0.9
-    },
-    "away": {
-     "att": 0.81,
-     "def": 1.114,
-     "known": true,
-     "form": "PGPPG",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 2.5
-    }
-   },
-   "odds": {
-    "1": 1.13,
-    "X": 8.34,
-    "2": 14.75,
-    "o2.5": 1.3,
-    "u2.5": 3.31
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2026-12-30:St Johnstone:Hearts",
-   "league": "Escocia",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T19:45:00Z",
-   "home": "St Johnstone",
-   "away": "Hearts",
-   "model": {
-    "type": "goals",
-    "l": 1.141,
-    "m": 2.4519,
-    "rho": 0.05,
-    "home_adv": 1.11,
-    "base": 1.523
-   },
-   "teams": {
-    "home": {
-     "att": 0.909,
-     "def": 1.217,
-     "known": true,
-     "form": "GPPEP",
-     "n": 10,
-     "gf": 2.0,
-     "ga": 2.7
-    },
-    "away": {
-     "att": 1.323,
-     "def": 0.742,
-     "known": true,
-     "form": "GGGPG",
-     "n": 10,
-     "gf": 3.1,
-     "ga": 1.3
-    }
-   },
-   "odds": {
-    "1": 4.89,
-    "X": 4.3,
-    "2": 1.57,
-    "o2.5": 1.49,
-    "u2.5": 2.5
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "P1:2026-12-30:Estoril:Alverca",
-   "league": "Portugal",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T20:15:00Z",
-   "home": "Estoril",
-   "away": "Alverca",
-   "model": {
-    "type": "goals",
-    "l": 1.4015,
-    "m": 1.3816,
-    "rho": 0.03,
-    "home_adv": 1.132,
-    "base": 1.356
-   },
-   "teams": {
-    "home": {
-     "att": 0.943,
-     "def": 1.093,
-     "known": true,
-     "form": "PPEGP",
-     "n": 10,
-     "gf": 0.7,
-     "ga": 1.9
-    },
-    "away": {
-     "att": 0.931,
-     "def": 0.968,
-     "known": true,
-     "form": "EGGPP",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.1
-    }
-   },
-   "odds": {
-    "1": 2.5,
-    "X": 3.32,
-    "2": 2.65,
-    "o2.5": 1.81,
-    "u2.5": 1.92
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2026-12-30:Aston Villa:Liverpool",
-   "league": "Premier League",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T20:15:00Z",
-   "home": "Aston Villa",
-   "away": "Liverpool",
-   "model": {
-    "type": "goals",
-    "l": 1.567,
-    "m": 1.4896,
-    "rho": -0.12,
-    "home_adv": 1.189,
-    "base": 1.411
-   },
-   "teams": {
-    "home": {
-     "att": 1.125,
-     "def": 0.915,
-     "known": true,
-     "form": "GEGGG",
-     "n": 10,
-     "gf": 2.4,
-     "ga": 1.2
-    },
-    "away": {
-     "att": 1.153,
-     "def": 0.83,
-     "known": true,
-     "form": "GPEGE",
-     "n": 10,
-     "gf": 1.5,
-     "ga": 0.9
-    }
-   },
-   "odds": {
-    "1": 2.52,
-    "X": 3.79,
-    "2": 2.47,
-    "o2.5": 1.42,
-    "u2.5": 2.72
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2026-12-30:Ipswich:Chelsea",
-   "league": "Premier League",
-   "date": "2026-12-30",
-   "kickoff": "2026-12-30T20:15:00Z",
-   "home": "Ipswich",
-   "away": "Chelsea",
-   "model": {
-    "type": "goals",
-    "l": 1.2734,
-    "m": 1.9952,
-    "rho": -0.12,
-    "home_adv": 1.189,
-    "base": 1.411
-   },
-   "teams": {
-    "home": {
-     "att": 0.765,
-     "def": 1.207,
-     "known": true,
-     "form": "PPPPE",
-     "n": 10,
-     "gf": 0.7,
-     "ga": 2.0
-    },
-    "away": {
-     "att": 1.172,
-     "def": 0.992,
-     "known": true,
-     "form": "GGEPG",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.7
-    }
-   },
-   "odds": {
-    "1": 4.96,
-    "X": 4.18,
-    "2": 1.61,
-    "o2.5": 1.59,
-    "u2.5": 2.27
-   }
-  },
-  {
    "sport": "nba",
    "id": "401910220",
    "league": "NBA",
@@ -4392,8 +3832,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": 9.5,
-    "total": 217.5
+    "spread": 10.5,
+    "total": 216.5
    }
   },
   {
@@ -4438,7 +3878,7 @@
    },
    "odds": {},
    "lines": {
-    "spread": 8.5,
+    "spread": 7.5,
     "total": 217.5
    }
   },
@@ -4530,8 +3970,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": 3.5,
-    "total": 222.5
+    "spread": 4.5,
+    "total": 221.5
    }
   },
   {
@@ -4576,8 +4016,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": -4.5,
-    "total": 225.5
+    "spread": -5.5,
+    "total": 224.5
    }
   },
   {
@@ -4622,8 +4062,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": -8.5,
-    "total": 223.5
+    "spread": -4.5,
+    "total": 219.5
    }
   },
   {
@@ -5007,15 +4447,15 @@
     }
    },
    "odds": {
-    "ml:H": 1.189,
-    "ml:A": 5.03,
-    "sp:H:-10.5": 1.909,
-    "sp:A:10.5": 1.917,
-    "ou:o:51.5": 1.87,
-    "ou:u:51.5": 1.962
+    "ml:H": 1.173,
+    "ml:A": 5.32,
+    "sp:H:-11.5": 1.935,
+    "sp:A:11.5": 1.893,
+    "ou:o:51.5": 1.862,
+    "ou:u:51.5": 1.971
    },
    "lines": {
-    "spread": 10.5,
+    "spread": 11.5,
     "total": 51.5
    }
   },
@@ -5400,8 +4840,8 @@
     }
    },
    "odds": {
-    "ml:H": 1.33,
-    "ml:A": 3.47,
+    "ml:H": 1.328,
+    "ml:A": 3.48,
     "sp:H:-6.5": 1.909,
     "sp:A:6.5": 1.917,
     "ou:o:43.5": 1.901,
@@ -5621,8 +5061,8 @@
     }
    },
    "odds": {
-    "ml:H": 4.2,
-    "ml:A": 1.246,
+    "ml:H": 4.19,
+    "ml:A": 1.248,
     "sp:H:7.5": 1.885,
     "sp:A:-7.5": 1.943,
     "ou:o:43.5": 1.943,
@@ -5885,16 +5325,16 @@
     }
    },
    "odds": {
-    "ml:H": 2.23,
-    "ml:A": 1.69,
+    "ml:H": 2.2,
+    "ml:A": 1.704,
     "sp:H:2.5": 1.943,
     "sp:A:-2.5": 1.885,
-    "ou:o:44.5": 1.877,
-    "ou:u:44.5": 1.952
+    "ou:o:45.5": 1.943,
+    "ou:u:45.5": 1.885
    },
    "lines": {
     "spread": -2.5,
-    "total": 44.5
+    "total": 45.5
    }
   },
   {
@@ -5983,15 +5423,15 @@
     }
    },
    "odds": {
-    "ml:H": 1.368,
-    "ml:A": 3.23,
-    "sp:H:-5.5": 1.926,
-    "sp:A:5.5": 1.901,
+    "ml:H": 1.369,
+    "ml:A": 3.22,
+    "sp:H:-6": 1.926,
+    "sp:A:6": 1.901,
     "ou:o:40.5": 1.87,
     "ou:u:40.5": 1.962
    },
    "lines": {
-    "spread": 5.5,
+    "spread": 6.0,
     "total": 40.5
    }
   },
@@ -6081,8 +5521,8 @@
     }
    },
    "odds": {
-    "ml:H": 9.3,
-    "ml:A": 1.072,
+    "ml:H": 9.4,
+    "ml:A": 1.07,
     "sp:H:15.5": 1.943,
     "sp:A:-15.5": 1.885,
     "ou:o:43.5": 1.901,
@@ -6277,12 +5717,12 @@
     }
    },
    "odds": {
-    "ml:H": 3.18,
-    "ml:A": 1.377,
+    "ml:H": 3.17,
+    "ml:A": 1.38,
     "sp:H:5.5": 1.935,
     "sp:A:-5.5": 1.893,
-    "ou:o:46.5": 1.909,
-    "ou:u:46.5": 1.909
+    "ou:o:46.5": 1.87,
+    "ou:u:46.5": 1.952
    },
    "lines": {
     "spread": -5.5,
@@ -6326,8 +5766,8 @@
     }
    },
    "odds": {
-    "ml:H": 1.418,
-    "ml:A": 2.98,
+    "ml:H": 1.426,
+    "ml:A": 2.95,
     "sp:H:-5.5": 1.901,
     "sp:A:5.5": 1.926,
     "ou:o:49.5": 1.935,
@@ -6375,16 +5815,16 @@
     }
    },
    "odds": {
-    "ml:H": 1.058,
-    "ml:A": 10.5,
-    "sp:H:-16.5": 1.847,
-    "sp:A:16.5": 1.99,
-    "ou:o:40.5": 1.909,
-    "ou:u:40.5": 1.917
+    "ml:H": 1.057,
+    "ml:A": 10.6,
+    "sp:H:-16.5": 1.877,
+    "sp:A:16.5": 1.943,
+    "ou:o:41.5": 1.935,
+    "ou:u:41.5": 1.893
    },
    "lines": {
     "spread": 16.5,
-    "total": 40.5
+    "total": 41.5
    }
   },
   {
@@ -6424,12 +5864,12 @@
     }
    },
    "odds": {
-    "ml:H": 2.24,
-    "ml:A": 1.68,
+    "ml:H": 2.25,
+    "ml:A": 1.676,
     "sp:H:2.5": 1.962,
     "sp:A:-2.5": 1.87,
-    "ou:o:38.5": 1.909,
-    "ou:u:38.5": 1.909
+    "ou:o:38.5": 1.877,
+    "ou:u:38.5": 1.952
    },
    "lines": {
     "spread": -2.5,
@@ -6473,8 +5913,8 @@
     }
    },
    "odds": {
-    "ml:H": 1.575,
-    "ml:A": 2.47,
+    "ml:H": 1.578,
+    "ml:A": 2.46,
     "sp:H:-3.5": 1.935,
     "sp:A:3.5": 1.893,
     "ou:o:41.5": 1.917,
