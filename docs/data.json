@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:59:56Z",
+ "generated_at": "2026-12-31T19:31:57Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -18,7 +18,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.8709,
-     "odds": 1.068
+     "odds": 1.059
     },
     {
      "sport": "nfl",
@@ -60,7 +60,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7106,
-     "odds": 1.25
+     "odds": 1.248
     },
     {
      "sport": "nfl",
@@ -74,7 +74,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6708,
-     "odds": 1.513
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -88,7 +88,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6674,
-     "odds": 1.159
+     "odds": 1.164
     },
     {
      "sport": "nfl",
@@ -116,7 +116,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.6182,
-     "odds": 1.752
+     "odds": 1.758
     },
     {
      "sport": "nfl",
@@ -158,7 +158,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6008,
-     "odds": 1.51
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -169,10 +169,10 @@
      "home": "Cleveland",
      "away": "Indianapolis",
      "note": "QB: Shedeur Sanders vs Anthony Richardson",
-     "pick": "Gana Cleveland",
-     "key": "ml:H",
-     "p": 0.5947,
-     "odds": 1.36
+     "pick": "Indianapolis +6.5",
+     "key": "sp:A:6.5",
+     "p": 0.5971,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -183,10 +183,10 @@
      "home": "Arizona",
      "away": "Las Vegas",
      "note": "QB: Kedon Slovis vs Fernando Mendoza",
-     "pick": "Arizona +6",
-     "key": "sp:H:6",
-     "p": 0.5929,
-     "odds": 1.893
+     "pick": "Gana Las Vegas",
+     "key": "ml:A",
+     "p": 0.5843,
+     "odds": 1.397
     },
     {
      "sport": "nfl",
@@ -244,7 +244,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7106,
-     "odds": 1.25
+     "odds": 1.248
     },
     {
      "sport": "nfl",
@@ -272,7 +272,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6708,
-     "odds": 1.513
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -286,7 +286,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6674,
-     "odds": 1.159
+     "odds": 1.164
     },
     {
      "sport": "nfl",
@@ -314,7 +314,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.6182,
-     "odds": 1.752
+     "odds": 1.758
     },
     {
      "sport": "nfl",
@@ -370,7 +370,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6008,
-     "odds": 1.51
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -381,10 +381,10 @@
      "home": "Cleveland",
      "away": "Indianapolis",
      "note": "QB: Shedeur Sanders vs Anthony Richardson",
-     "pick": "Gana Cleveland",
-     "key": "ml:H",
-     "p": 0.5947,
-     "odds": 1.36
+     "pick": "Indianapolis +6.5",
+     "key": "sp:A:6.5",
+     "p": 0.5971,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -395,10 +395,10 @@
      "home": "Arizona",
      "away": "Las Vegas",
      "note": "QB: Kedon Slovis vs Fernando Mendoza",
-     "pick": "Arizona +6",
-     "key": "sp:H:6",
-     "p": 0.5929,
-     "odds": 1.893
+     "pick": "Gana Las Vegas",
+     "key": "ml:A",
+     "p": 0.5843,
+     "odds": 1.397
     },
     {
      "sport": "nfl",
@@ -426,7 +426,7 @@
      "pick": "Más de 43.5 puntos",
      "key": "ou:o:43.5",
      "p": 0.5815,
-     "odds": 1.901
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -489,7 +489,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.8709,
-     "odds": 1.068
+     "odds": 1.059
     },
     {
      "sport": "nfl",
@@ -531,7 +531,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7106,
-     "odds": 1.25
+     "odds": 1.248
     },
     {
      "sport": "nfl",
@@ -545,7 +545,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6708,
-     "odds": 1.513
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -559,7 +559,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6674,
-     "odds": 1.159
+     "odds": 1.164
     },
     {
      "sport": "nfl",
@@ -587,7 +587,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.6182,
-     "odds": 1.752
+     "odds": 1.758
     },
     {
      "sport": "nfl",
@@ -629,7 +629,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6008,
-     "odds": 1.51
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -640,10 +640,10 @@
      "home": "Cleveland",
      "away": "Indianapolis",
      "note": "QB: Shedeur Sanders vs Anthony Richardson",
-     "pick": "Gana Cleveland",
-     "key": "ml:H",
-     "p": 0.5947,
-     "odds": 1.36
+     "pick": "Indianapolis +6.5",
+     "key": "sp:A:6.5",
+     "p": 0.5971,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -654,10 +654,10 @@
      "home": "Arizona",
      "away": "Las Vegas",
      "note": "QB: Kedon Slovis vs Fernando Mendoza",
-     "pick": "Arizona +6",
-     "key": "sp:H:6",
-     "p": 0.5929,
-     "odds": 1.893
+     "pick": "Gana Las Vegas",
+     "key": "ml:A",
+     "p": 0.5843,
+     "odds": 1.397
     },
     {
      "sport": "nfl",
@@ -715,7 +715,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7106,
-     "odds": 1.25
+     "odds": 1.248
     },
     {
      "sport": "nfl",
@@ -743,7 +743,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6708,
-     "odds": 1.513
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -757,7 +757,7 @@
      "pick": "Gana Cincinnati",
      "key": "ml:H",
      "p": 0.6674,
-     "odds": 1.159
+     "odds": 1.164
     },
     {
      "sport": "nfl",
@@ -785,7 +785,7 @@
      "pick": "Gana New Orleans",
      "key": "ml:A",
      "p": 0.6182,
-     "odds": 1.752
+     "odds": 1.758
     },
     {
      "sport": "nfl",
@@ -841,7 +841,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6008,
-     "odds": 1.51
+     "odds": 1.513
     },
     {
      "sport": "nfl",
@@ -852,10 +852,10 @@
      "home": "Cleveland",
      "away": "Indianapolis",
      "note": "QB: Shedeur Sanders vs Anthony Richardson",
-     "pick": "Gana Cleveland",
-     "key": "ml:H",
-     "p": 0.5947,
-     "odds": 1.36
+     "pick": "Indianapolis +6.5",
+     "key": "sp:A:6.5",
+     "p": 0.5971,
+     "odds": 1.909
     },
     {
      "sport": "nfl",
@@ -866,10 +866,10 @@
      "home": "Arizona",
      "away": "Las Vegas",
      "note": "QB: Kedon Slovis vs Fernando Mendoza",
-     "pick": "Arizona +6",
-     "key": "sp:H:6",
-     "p": 0.5929,
-     "odds": 1.893
+     "pick": "Gana Las Vegas",
+     "key": "ml:A",
+     "p": 0.5843,
+     "odds": 1.397
     },
     {
      "sport": "nfl",
@@ -897,7 +897,7 @@
      "pick": "Más de 43.5 puntos",
      "key": "ou:o:43.5",
      "p": 0.5815,
-     "odds": 1.901
+     "odds": 1.87
     },
     {
      "sport": "nfl",
@@ -3121,52 +3121,6 @@
  "games": [
   {
    "sport": "nba",
-   "id": "401910226",
-   "league": "NBA",
-   "date": "2026-12-31",
-   "kickoff": "2026-12-31T18:00Z",
-   "home": "Charlotte Hornets",
-   "away": "San Antonio Spurs",
-   "model": {
-    "type": "normal",
-    "h": 103.126,
-    "a": 110.035,
-    "mu": 111.535,
-    "sd_m": 12.5,
-    "sd_t": 18.5
-   },
-   "teams": {
-    "home": {
-     "att": -4.06,
-     "def": 3.53,
-     "known": true,
-     "form": "GGGGG",
-     "n": 10,
-     "gf": 112.2,
-     "ga": 102.2
-    },
-    "away": {
-     "att": 2.03,
-     "def": 5.96,
-     "known": true,
-     "form": "GGGGG",
-     "n": 10,
-     "gf": 111.0,
-     "ga": 100.3
-    }
-   },
-   "rest": {
-    "home_b2b": false,
-    "away_b2b": false
-   },
-   "odds": {},
-   "lines": {
-    "spread": -8.5,
-    "total": 205.5
-   }
-  },
-  {
-   "sport": "nba",
    "id": "401910227",
    "league": "NBA",
    "date": "2026-12-31",
@@ -3299,8 +3253,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": 2.5,
-    "total": 217.5
+    "spread": 1.5,
+    "total": 216.5
    }
   },
   {
@@ -3345,7 +3299,7 @@
    },
    "odds": {},
    "lines": {
-    "spread": -2.5,
+    "spread": -1.5,
     "total": 230.5
    }
   },
@@ -3437,8 +3391,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": -12.5,
-    "total": 226.5
+    "spread": -10.5,
+    "total": 225.5
    }
   },
   {
@@ -3484,7 +3438,7 @@
    "odds": {},
    "lines": {
     "spread": 2.5,
-    "total": 228.5
+    "total": 226.5
    }
   },
   {
@@ -3524,15 +3478,15 @@
     }
    },
    "odds": {
-    "ml:H": 1.159,
-    "ml:A": 5.61,
-    "sp:H:-11.5": 1.935,
-    "sp:A:11.5": 1.893,
-    "ou:o:51.5": 1.877,
-    "ou:u:51.5": 1.952
+    "ml:H": 1.164,
+    "ml:A": 5.53,
+    "sp:H:-10.5": 1.885,
+    "sp:A:10.5": 1.943,
+    "ou:o:51.5": 1.885,
+    "ou:u:51.5": 1.943
    },
    "lines": {
-    "spread": 11.5,
+    "spread": 10.5,
     "total": 51.5
    }
   },
@@ -3579,7 +3533,7 @@
    "odds": {},
    "lines": {
     "spread": -2.5,
-    "total": 214.5
+    "total": 213.5
    }
   },
   {
@@ -4141,16 +4095,16 @@
     }
    },
    "odds": {
-    "ml:H": 4.16,
-    "ml:A": 1.25,
+    "ml:H": 4.18,
+    "ml:A": 1.248,
     "sp:H:7.5": 1.885,
     "sp:A:-7.5": 1.943,
-    "ou:o:43.5": 1.909,
-    "ou:u:43.5": 1.917
+    "ou:o:44.5": 1.98,
+    "ou:u:44.5": 1.855
    },
    "lines": {
     "spread": -7.5,
-    "total": 43.5
+    "total": 44.5
    }
   },
   {
@@ -4405,10 +4359,10 @@
     }
    },
    "odds": {
-    "ml:H": 2.13,
-    "ml:A": 1.752,
-    "sp:H:2.5": 1.909,
-    "sp:A:-2.5": 1.917,
+    "ml:H": 2.12,
+    "ml:A": 1.758,
+    "sp:H:2.5": 1.87,
+    "sp:A:-2.5": 1.962,
     "ou:o:45.5": 1.943,
     "ou:u:45.5": 1.885
    },
@@ -4454,10 +4408,10 @@
     }
    },
    "odds": {
-    "ml:H": 2.63,
-    "ml:A": 1.513,
-    "sp:H:3.5": 1.909,
-    "sp:A:-3.5": 1.917,
+    "ml:H": 2.59,
+    "ml:A": 1.526,
+    "sp:H:3.5": 1.926,
+    "sp:A:-3.5": 1.901,
     "ou:o:45.5": 1.917,
     "ou:u:45.5": 1.909
    },
@@ -4503,15 +4457,15 @@
     }
    },
    "odds": {
-    "ml:H": 1.36,
-    "ml:A": 3.28,
-    "sp:H:-6": 1.909,
-    "sp:A:6": 1.917,
-    "ou:o:41.5": 1.971,
-    "ou:u:41.5": 1.855
+    "ml:H": 1.333,
+    "ml:A": 3.44,
+    "sp:H:-6.5": 1.917,
+    "sp:A:6.5": 1.909,
+    "ou:o:41.5": 1.909,
+    "ou:u:41.5": 1.917
    },
    "lines": {
-    "spread": 6.0,
+    "spread": 6.5,
     "total": 41.5
    }
   },
@@ -4552,15 +4506,15 @@
     }
    },
    "odds": {
-    "ml:H": 1.641,
-    "ml:A": 2.32,
-    "sp:H:-2.5": 1.833,
-    "sp:A:2.5": 2.0,
+    "ml:H": 1.617,
+    "ml:A": 2.37,
+    "sp:H:-3": 1.943,
+    "sp:A:3": 1.885,
     "ou:o:53.5": 1.935,
     "ou:u:53.5": 1.893
    },
    "lines": {
-    "spread": 2.5,
+    "spread": 3.0,
     "total": 53.5
    }
   },
@@ -4601,15 +4555,15 @@
     }
    },
    "odds": {
-    "ml:H": 9.6,
-    "ml:A": 1.068,
-    "sp:H:15.5": 1.943,
-    "sp:A:-15.5": 1.885,
-    "ou:o:43.5": 1.901,
-    "ou:u:43.5": 1.926
+    "ml:H": 10.4,
+    "ml:A": 1.059,
+    "sp:H:16.5": 1.877,
+    "sp:A:-16.5": 1.952,
+    "ou:o:43.5": 1.87,
+    "ou:u:43.5": 1.962
    },
    "lines": {
-    "spread": -15.5,
+    "spread": -16.5,
     "total": 43.5
    }
   },
@@ -4650,15 +4604,15 @@
     }
    },
    "odds": {
-    "ml:H": 2.65,
+    "ml:H": 2.64,
     "ml:A": 1.51,
-    "sp:H:4.5": 1.833,
-    "sp:A:-4.5": 2.0,
+    "sp:H:3.5": 1.962,
+    "sp:A:-3.5": 1.87,
     "ou:o:38.5": 1.943,
     "ou:u:38.5": 1.885
    },
    "lines": {
-    "spread": -4.5,
+    "spread": -3.5,
     "total": 38.5
    }
   },
@@ -4700,7 +4654,7 @@
    },
    "odds": {
     "ml:H": 2.64,
-    "ml:A": 1.51,
+    "ml:A": 1.513,
     "sp:H:3.5": 1.971,
     "sp:A:-3.5": 1.855,
     "ou:o:40.5": 1.952,
@@ -4748,10 +4702,10 @@
     }
    },
    "odds": {
-    "ml:H": 2.14,
-    "ml:A": 1.741,
-    "sp:H:2.5": 1.917,
-    "sp:A:-2.5": 1.909,
+    "ml:H": 2.24,
+    "ml:A": 1.685,
+    "sp:H:2.5": 1.98,
+    "sp:A:-2.5": 1.847,
     "ou:o:38.5": 1.943,
     "ou:u:38.5": 1.885
    },
@@ -4797,15 +4751,15 @@
     }
    },
    "odds": {
-    "ml:H": 3.19,
-    "ml:A": 1.375,
-    "sp:H:6": 1.893,
-    "sp:A:-6": 1.935,
+    "ml:H": 3.08,
+    "ml:A": 1.397,
+    "sp:H:5.5": 1.909,
+    "sp:A:-5.5": 1.917,
     "ou:o:46.5": 1.87,
     "ou:u:46.5": 1.952
    },
    "lines": {
-    "spread": -6.0,
+    "spread": -5.5,
     "total": 46.5
    }
   },
@@ -5288,10 +5242,10 @@
     }
    },
    "odds": {
-    "ml:H": 2.26,
-    "ml:A": 1.671,
-    "sp:H:2.5": 1.962,
-    "sp:A:-2.5": 1.87,
+    "ml:H": 2.2,
+    "ml:A": 1.704,
+    "sp:H:2.5": 1.98,
+    "sp:A:-2.5": 1.855,
     "ou:o:38.5": 1.84,
     "ou:u:38.5": 1.99
    },
@@ -5337,7 +5291,7 @@
     }
    },
    "odds": {
-    "ml:H": 1.578,
+    "ml:H": 1.575,
     "ml:A": 2.46,
     "sp:H:-3.5": 1.935,
     "sp:A:3.5": 1.893,
