@@ -187,3 +187,22 @@ date,league,home,away,market,pick,odds,p,ev,stake,status,pnl
 2026-12-30,E0,Fulham,Arsenal,ou,Menos de 2.5,2.04,0.5643,0.1511,0.01,perdido,-1.000
 2026-12-30,E0,Aston Villa,Liverpool,ou,Menos de 2.5,2.72,0.4186,0.1387,0.01,perdido,-1.000
 2026-12-30,E0,Ipswich,Chelsea,ou,Más de 2.5,1.59,0.679,0.0796,0.01,ganado,0.590
+2027-01-01,E0,Leeds,Everton,ou,Menos de 2.5,1.75,0.6013,0.0523,0.01,pendiente,
+2027-01-02,E0,Nott'm Forest,Fulham,ou,Menos de 2.5,1.79,0.5704,0.021,0.0066,pendiente,
+2027-01-03,E0,Chelsea,Newcastle,ou,Más de 2.5,1.54,0.6724,0.0355,0.01,pendiente,
+2027-01-03,E0,Man City,Tottenham,ou,Menos de 2.5,2.36,0.4932,0.164,0.01,pendiente,
+2027-01-02,F1,Brest,Marseille,ou,Más de 2.5,1.65,0.6201,0.0231,0.0089,pendiente,
+2027-01-02,F1,Lorient,Auxerre,ou,Menos de 2.5,1.75,0.5917,0.0354,0.01,pendiente,
+2027-01-02,F1,Toulouse,Angers,ou,Menos de 2.5,2.27,0.4938,0.121,0.01,pendiente,
+2027-01-02,F1,Troyes,Rennes,ou,Más de 2.5,1.57,0.6952,0.0914,0.01,pendiente,
+2027-01-03,F1,Paris FC,Le Havre,ou,Menos de 2.5,2.43,0.5118,0.2437,0.01,pendiente,
+2027-01-03,F1,Lens,Paris SG,ou,Menos de 2.5,2.73,0.4067,0.1102,0.01,pendiente,
+2027-01-02,I1,Cagliari,Genoa,ou,Menos de 2.5,1.51,0.68,0.0269,0.01,pendiente,
+2027-01-02,I1,Torino,Venezia,ou,Menos de 2.5,1.78,0.5792,0.031,0.0099,pendiente,
+2027-01-02,I1,Monza,Milan,ou,Más de 2.5,1.73,0.6261,0.0832,0.01,pendiente,
+2027-01-03,I1,Inter,Sassuolo,ou,Más de 2.5,1.3,0.8269,0.075,0.01,pendiente,
+2027-01-03,I1,Como,Lecce,ou,Menos de 2.5,2.61,0.5386,0.4057,0.01,pendiente,
+2027-01-03,I1,Parma,Napoli,ou,Menos de 2.5,2.21,0.6518,0.4405,0.01,pendiente,
+2027-01-02,SP1,Espanol,Barcelona,ou,Menos de 2.5,3.67,0.3708,0.3609,0.01,pendiente,
+2027-01-03,SP1,Real Madrid,Getafe,1x2,Empate,11.25,0.101,0.1363,0.0033,pendiente,
+2027-01-03,SP1,Real Madrid,Getafe,ou,Menos de 2.5,3.36,0.5273,0.7716,0.01,pendiente,

@@ -1925,5 +1925,325 @@
   "odds": 3.726,
   "value": true,
   "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "league": "Premier League",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "pick": "Arsenal o empate",
+    "key": "1X",
+    "p": 0.9386,
+    "odds": 1.007,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T17:00:00Z",
+    "league": "Serie A",
+    "home": "Roma",
+    "away": "Frosinone",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9372,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T15:15:00Z",
+    "league": "LaLiga",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "pick": "Real Madrid o empate",
+    "key": "1X",
+    "p": 0.9304,
+    "odds": 0.985,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-01",
+    "kickoff": "2027-01-01T15:00:00Z",
+    "league": "Championship",
+    "home": "Southampton",
+    "away": "Cardiff",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9176,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T11:30:00Z",
+    "league": "Serie A",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9079,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "league": "Premier League",
+    "home": "Liverpool",
+    "away": "Coventry",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8825,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "league": "National League",
+    "home": "Carlisle",
+    "away": "Solihull",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.879,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "league": "Serie A",
+    "home": "Como",
+    "away": "Lecce",
+    "pick": "Como o empate",
+    "key": "1X",
+    "p": 0.8671,
+    "odds": 1.037,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "league": "National League",
+    "home": "Fylde",
+    "away": "Boreham Wood",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8669,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "league": "Premier League",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8667,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "league": "Premier League",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "pick": "Arsenal o empate",
+    "key": "1X",
+    "p": 0.9386,
+    "odds": 1.007,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T17:00:00Z",
+    "league": "Serie A",
+    "home": "Roma",
+    "away": "Frosinone",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9372,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T15:15:00Z",
+    "league": "LaLiga",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "pick": "Real Madrid o empate",
+    "key": "1X",
+    "p": 0.9304,
+    "odds": 0.985,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2026-12-31",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "league": "Premier League",
+    "home": "Nott'm Forest",
+    "away": "Fulham",
+    "pick": "Nott'm Forest o empate",
+    "key": "1X",
+    "p": 0.7498,
+    "odds": 1.222,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-04",
+    "kickoff": "2027-01-04T19:45:00Z",
+    "league": "Ligue 2",
+    "home": "Annecy",
+    "away": "St Etienne",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7498,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T15:30:00Z",
+    "league": "Portugal",
+    "home": "Moreirense",
+    "away": "Academico Viseu",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7496,
+    "odds": 1.309,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
