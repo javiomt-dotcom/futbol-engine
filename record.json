@@ -435,14 +435,14 @@
     "key": "ml:H",
     "p": 0.6679,
     "odds": 1.225,
-    "status": "pendiente",
-    "score": null
+    "status": "ganado",
+    "score": "37-30"
    }
   ],
-  "status": "pendiente",
+  "status": "ganado",
   "odds": 1.225,
   "value": false,
-  "pnl": null
+  "pnl": 0.225
  },
  {
   "sport": "nfl",
@@ -1946,7 +1946,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.007,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -1968,7 +1971,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -1990,7 +1996,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 0.985,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2012,7 +2021,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2034,7 +2046,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2056,7 +2071,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2078,7 +2096,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2100,7 +2121,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": 1.037,
+  "value": false,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2122,7 +2146,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2144,7 +2171,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2194,7 +2224,10 @@
     "score": null
    }
   ],
-  "status": "pendiente"
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
  },
  {
   "sport": "futbol",
@@ -2240,6 +2273,167 @@
     "key": "12",
     "p": 0.7496,
     "odds": 1.309,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente",
+  "odds": null,
+  "value": null,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2027-01-01",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "league": "Escocia",
+    "home": "Hearts",
+    "away": "Kilmarnock",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8642,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "single",
+  "made": "2027-01-01",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_LA_TB",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Tampa Bay",
+    "away": "LA Rams",
+    "note": "QB: Baker Mayfield vs Matthew Stafford",
+    "pick": "Gana LA Rams",
+    "key": "ml:A",
+    "p": 0.6003,
+    "odds": 1.524,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_top",
+  "made": "2027-01-01",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_BUF_MIA",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Miami",
+    "away": "Buffalo",
+    "note": "QB: Kyle McCord vs Josh Allen",
+    "pick": "Gana Buffalo",
+    "key": "ml:A",
+    "p": 0.8704,
+    "odds": 1.054,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_WAS_JAX",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T21:30:00Z",
+    "league": "NFL",
+    "home": "Jacksonville",
+    "away": "Washington",
+    "note": "QB: Trevor Lawrence vs Jayden Daniels",
+    "pick": "Gana Jacksonville",
+    "key": "ml:H",
+    "p": 0.7798,
+    "odds": 1.338,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Más de 38.5 puntos",
+    "key": "ou:o:38.5",
+    "p": 0.7755,
+    "odds": 1.877,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_mid",
+  "made": "2027-01-01",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_KC_LAC",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-03T01:00:00Z",
+    "league": "NFL",
+    "home": "LA Chargers",
+    "away": "Kansas City",
+    "note": "QB: Justin Herbert vs Patrick Mahomes",
+    "pick": "Gana Kansas City",
+    "key": "ml:A",
+    "p": 0.7103,
+    "odds": 1.244,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Filadelfia +15.5",
+    "key": "sp:A:15.5",
+    "p": 0.6711,
+    "odds": 1.935,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_SEA_CAR",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Carolina",
+    "away": "Seattle",
+    "note": "QB: Bryce Young vs Sam Darnold",
+    "pick": "Gana Seattle",
+    "key": "ml:A",
+    "p": 0.6702,
+    "odds": 1.498,
     "status": "pendiente",
     "score": null
    }
