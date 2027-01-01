@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:30:11Z",
+ "generated_at": "2027-01-01T19:28:06Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -102,7 +102,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.8704,
-     "odds": 1.054
+     "odds": 1.057
     },
     {
      "sport": "futbol",
@@ -848,7 +848,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.7798,
-     "odds": 1.338
+     "odds": 1.319
     },
     {
      "sport": "futbol",
@@ -1476,7 +1476,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.244
+     "odds": 1.251
     },
     {
      "sport": "futbol",
@@ -1538,7 +1538,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6702,
-     "odds": 1.498
+     "odds": 1.503
     },
     {
      "sport": "nfl",
@@ -1608,7 +1608,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6003,
-     "odds": 1.524
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -1678,7 +1678,7 @@
      "pick": "Más de 53.5 puntos",
      "key": "ou:o:53.5",
      "p": 0.5506,
-     "odds": 1.935
+     "odds": 2.0
     }
    ],
    "mid": [
@@ -2546,7 +2546,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.244
+     "odds": 1.251
     },
     {
      "sport": "futbol",
@@ -2850,7 +2850,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6702,
-     "odds": 1.498
+     "odds": 1.503
     },
     {
      "sport": "futbol",
@@ -3174,7 +3174,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6003,
-     "odds": 1.524
+     "odds": 1.526
     },
     {
      "sport": "futbol",
@@ -3354,7 +3354,7 @@
      "pick": "Más de 53.5 puntos",
      "key": "ou:o:53.5",
      "p": 0.5506,
-     "odds": 1.935
+     "odds": 2.0
     }
    ],
    "status": null
@@ -6319,7 +6319,7 @@
      "pick": "Gana Buffalo",
      "key": "ml:A",
      "p": 0.8704,
-     "odds": 1.054
+     "odds": 1.057
     },
     {
      "sport": "nfl",
@@ -6333,7 +6333,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.7798,
-     "odds": 1.338
+     "odds": 1.319
     },
     {
      "sport": "nfl",
@@ -6361,7 +6361,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.244
+     "odds": 1.251
     },
     {
      "sport": "nfl",
@@ -6375,7 +6375,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6702,
-     "odds": 1.498
+     "odds": 1.503
     },
     {
      "sport": "nfl",
@@ -6445,7 +6445,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6003,
-     "odds": 1.524
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -6515,7 +6515,7 @@
      "pick": "Más de 53.5 puntos",
      "key": "ou:o:53.5",
      "p": 0.5506,
-     "odds": 1.935
+     "odds": 2.0
     }
    ],
    "mid": [
@@ -6531,7 +6531,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7103,
-     "odds": 1.244
+     "odds": 1.251
     },
     {
      "sport": "nfl",
@@ -6559,7 +6559,7 @@
      "pick": "Gana Seattle",
      "key": "ml:A",
      "p": 0.6702,
-     "odds": 1.498
+     "odds": 1.503
     },
     {
      "sport": "nfl",
@@ -6643,7 +6643,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6003,
-     "odds": 1.524
+     "odds": 1.526
     },
     {
      "sport": "nfl",
@@ -6727,7 +6727,7 @@
      "pick": "Más de 53.5 puntos",
      "key": "ou:o:53.5",
      "p": 0.5506,
-     "odds": 1.935
+     "odds": 2.0
     }
    ],
    "status": null
@@ -9051,7 +9051,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": null,
+   "value": null,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -9075,7 +9078,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 1.524,
+   "value": false,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -9131,7 +9137,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 2.647,
+   "value": true,
+   "pnl": null
   },
   {
    "sport": "nfl",
@@ -9187,7 +9196,10 @@
      "score": null
     }
    ],
-   "status": "pendiente"
+   "status": "pendiente",
+   "odds": 3.606,
+   "value": true,
+   "pnl": null
   }
  ],
  "record_summary": {
@@ -9437,50 +9449,6 @@
  "games": [
   {
    "sport": "futbol",
-   "id": "E1:2027-01-01:Burnley:Sheffield United",
-   "league": "Championship",
-   "date": "2027-01-01",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "home": "Burnley",
-   "away": "Sheffield United",
-   "model": {
-    "type": "goals",
-    "l": 1.3231,
-    "m": 1.5492,
-    "rho": -0.02,
-    "home_adv": 1.185,
-    "base": 1.357
-   },
-   "teams": {
-    "home": {
-     "att": 0.943,
-     "def": 1.129,
-     "known": true,
-     "form": "EPEPG",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 1.9
-    },
-    "away": {
-     "att": 1.011,
-     "def": 0.872,
-     "known": true,
-     "form": "EGPGE",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.1
-    }
-   },
-   "odds": {
-    "1": 3.1,
-    "X": 3.41,
-    "2": 2.22,
-    "o2.5": 1.83,
-    "u2.5": 1.91
-   }
-  },
-  {
-   "sport": "futbol",
    "id": "E0:2027-01-01:Leeds:Everton",
    "league": "Premier League",
    "date": "2027-01-01",
@@ -9566,7 +9534,7 @@
    "odds": {},
    "lines": {
     "spread": -12.5,
-    "total": 218.5
+    "total": 216.5
    }
   },
   {
@@ -9611,8 +9579,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": 7.5,
-    "total": 211.5
+    "spread": 6.5,
+    "total": 212.5
    }
   },
   {
@@ -9658,7 +9626,7 @@
    "odds": {},
    "lines": {
     "spread": 9.5,
-    "total": 219.5
+    "total": 218.5
    }
   },
   {
@@ -9703,8 +9671,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": -12.5,
-    "total": 228.5
+    "spread": -13.5,
+    "total": 229.5
    }
   },
   {
@@ -9750,7 +9718,7 @@
    "odds": {},
    "lines": {
     "spread": 13.5,
-    "total": 221.5
+    "total": 219.5
    }
   },
   {
@@ -9795,8 +9763,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": -8.5,
-    "total": 225.5
+    "spread": -7.5,
+    "total": 224.5
    }
   },
   {
@@ -12431,8 +12399,8 @@
     }
    },
    "odds": {
-    "ml:H": 1.338,
-    "ml:A": 3.42,
+    "ml:H": 1.319,
+    "ml:A": 3.54,
     "sp:H:-6.5": 1.909,
     "sp:A:6.5": 1.917,
     "ou:o:43.5": 1.935,
@@ -12652,16 +12620,16 @@
     }
    },
    "odds": {
-    "ml:H": 4.22,
-    "ml:A": 1.244,
+    "ml:H": 4.16,
+    "ml:A": 1.251,
     "sp:H:7.5": 1.855,
     "sp:A:-7.5": 1.971,
-    "ou:o:43.5": 1.813,
-    "ou:u:43.5": 2.02
+    "ou:o:44.5": 1.98,
+    "ou:u:44.5": 1.847
    },
    "lines": {
     "spread": -7.5,
-    "total": 43.5
+    "total": 44.5
    }
   },
   {
@@ -13845,8 +13813,8 @@
     }
    },
    "odds": {
-    "ml:H": 2.68,
-    "ml:A": 1.498,
+    "ml:H": 2.67,
+    "ml:A": 1.503,
     "sp:H:3.5": 1.926,
     "sp:A:-3.5": 1.901,
     "ou:o:45.5": 1.917,
@@ -13894,8 +13862,8 @@
     }
    },
    "odds": {
-    "ml:H": 1.328,
-    "ml:A": 3.48,
+    "ml:H": 1.329,
+    "ml:A": 3.47,
     "sp:H:-6.5": 1.917,
     "sp:A:6.5": 1.909,
     "ou:o:41.5": 1.909,
@@ -13943,12 +13911,12 @@
     }
    },
    "odds": {
-    "ml:H": 1.613,
-    "ml:A": 2.37,
-    "sp:H:-3": 1.943,
-    "sp:A:3": 1.885,
-    "ou:o:53.5": 1.935,
-    "ou:u:53.5": 1.893
+    "ml:H": 1.633,
+    "ml:A": 2.33,
+    "sp:H:-3": 1.971,
+    "sp:A:3": 1.862,
+    "ou:o:53.5": 2.0,
+    "ou:u:53.5": 1.833
    },
    "lines": {
     "spread": 3.0,
@@ -13992,8 +13960,8 @@
     }
    },
    "odds": {
-    "ml:H": 10.8,
-    "ml:A": 1.054,
+    "ml:H": 10.6,
+    "ml:A": 1.057,
     "sp:H:16.5": 1.877,
     "sp:A:-16.5": 1.952,
     "ou:o:44.5": 1.952,
@@ -14091,7 +14059,7 @@
    },
    "odds": {
     "ml:H": 2.6,
-    "ml:A": 1.524,
+    "ml:A": 1.526,
     "sp:H:3.5": 1.971,
     "sp:A:-3.5": 1.855,
     "ou:o:40.5": 1.952,
@@ -14140,7 +14108,7 @@
    },
    "odds": {
     "ml:H": 2.24,
-    "ml:A": 1.685,
+    "ml:A": 1.68,
     "sp:H:2.5": 1.98,
     "sp:A:-2.5": 1.847,
     "ou:o:38.5": 1.943,
@@ -14458,8 +14426,8 @@
    },
    "odds": {
     "ml:H": 1.429,
-    "ml:A": 2.93,
-    "sp:H:-6": 1.952,
+    "ml:A": 2.94,
+    "sp:H:-6": 1.943,
     "sp:A:6": 1.877,
     "ou:o:49.5": 1.962,
     "ou:u:49.5": 1.87
@@ -15385,16 +15353,16 @@
     }
    },
    "odds": {
-    "ml:H": 1.568,
-    "ml:A": 2.48,
+    "ml:H": 1.556,
+    "ml:A": 2.51,
     "sp:H:-3.5": 1.935,
     "sp:A:3.5": 1.893,
-    "ou:o:40.5": 1.855,
-    "ou:u:40.5": 1.971
+    "ou:o:41.5": 1.952,
+    "ou:u:41.5": 1.87
    },
    "lines": {
     "spread": 3.5,
-    "total": 40.5
+    "total": 41.5
    }
   },
   {
