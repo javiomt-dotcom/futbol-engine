@@ -2451,5 +2451,61 @@
   "odds": 3.606,
   "value": true,
   "pnl": null
+ },
+ {
+  "sport": "nfl",
+  "type": "parlay_top",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "nfl",
+    "id": "2026_17_BUF_MIA",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Miami",
+    "away": "Buffalo",
+    "note": "QB: Kyle McCord vs Josh Allen",
+    "pick": "Gana Buffalo",
+    "key": "ml:A",
+    "p": 0.8703,
+    "odds": 1.062,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_PHI_SF",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25:00Z",
+    "league": "NFL",
+    "home": "San Francisco",
+    "away": "Filadelfia",
+    "note": "QB: Brock Purdy vs Joe Milton III",
+    "pick": "Más de 37.5 puntos",
+    "key": "ou:o:37.5",
+    "p": 0.7965,
+    "odds": 1.877,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_WAS_JAX",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T21:30:00Z",
+    "league": "NFL",
+    "home": "Jacksonville",
+    "away": "Washington",
+    "note": "QB: Trevor Lawrence vs Jayden Daniels",
+    "pick": "Gana Jacksonville",
+    "key": "ml:H",
+    "p": 0.7797,
+    "odds": 1.326,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
  }
 ]
