@@ -2506,6 +2506,293 @@
     "score": null
    }
   ],
+  "status": "pendiente",
+  "odds": 2.643,
+  "value": true,
+  "pnl": null
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "league": "LaLiga",
+    "home": "Espanol",
+    "away": "Barcelona",
+    "pick": "Barcelona o empate",
+    "key": "X2",
+    "p": 0.855,
+    "odds": 1.012,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T13:00:00Z",
+    "league": "LaLiga 2",
+    "home": "Cordoba",
+    "away": "Andorra",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.855,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T17:30:00Z",
+    "league": "LaLiga",
+    "home": "Santander",
+    "away": "Ath Bilbao",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8517,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "league": "Ligue 1",
+    "home": "Toulouse",
+    "away": "Angers",
+    "pick": "Toulouse o empate",
+    "key": "1X",
+    "p": 0.8437,
+    "odds": 1.099,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "league": "Ligue 1",
+    "home": "Troyes",
+    "away": "Rennes",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.8412,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "single",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T16:15:00Z",
+    "league": "Ligue 1",
+    "home": "Paris FC",
+    "away": "Le Havre",
+    "pick": "Paris FC o empate",
+    "key": "1X",
+    "p": 0.8365,
+    "odds": 1.06,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_top",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T15:15:00Z",
+    "league": "LaLiga",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "pick": "Real Madrid o empate",
+    "key": "1X",
+    "p": 0.9302,
+    "odds": 0.985,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T11:30:00Z",
+    "league": "Serie A",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9078,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "league": "Serie A",
+    "home": "Como",
+    "away": "Lecce",
+    "pick": "Como o empate",
+    "key": "1X",
+    "p": 0.8669,
+    "odds": 1.037,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "futbol",
+  "type": "parlay_mid",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-04",
+    "kickoff": "2027-01-04T19:45:00Z",
+    "league": "Ligue 2",
+    "home": "Annecy",
+    "away": "St Etienne",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.7498,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T15:30:00Z",
+    "league": "Portugal",
+    "home": "Moreirense",
+    "away": "Academico Viseu",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7496,
+    "odds": 1.309,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T14:30:00Z",
+    "league": "Escocia",
+    "home": "St Mirren",
+    "away": "Aberdeen",
+    "pick": "No hay empate",
+    "key": "12",
+    "p": 0.7473,
+    "odds": 1.275,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
+  "status": "pendiente"
+ },
+ {
+  "sport": "todas",
+  "type": "parlay_top",
+  "made": "2027-01-02",
+  "legs": [
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T15:15:00Z",
+    "league": "LaLiga",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "pick": "Real Madrid o empate",
+    "key": "1X",
+    "p": 0.9302,
+    "odds": 0.985,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "futbol",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T11:30:00Z",
+    "league": "Serie A",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "pick": "Más de 1.5 goles",
+    "key": "o1.5",
+    "p": 0.9078,
+    "odds": null,
+    "status": "pendiente",
+    "score": null
+   },
+   {
+    "sport": "nfl",
+    "id": "2026_17_BUF_MIA",
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00:00Z",
+    "league": "NFL",
+    "home": "Miami",
+    "away": "Buffalo",
+    "note": "QB: Kyle McCord vs Josh Allen",
+    "pick": "Gana Buffalo",
+    "key": "ml:A",
+    "p": 0.8703,
+    "odds": 1.062,
+    "status": "pendiente",
+    "score": null
+   }
+  ],
   "status": "pendiente"
  }
 ]

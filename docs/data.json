@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:12:35Z",
+ "generated_at": "2027-01-02T17:54:28Z",
  "legs": 3,
  "sports": {
   "todas": {
@@ -694,7 +694,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.7797,
-     "odds": 1.326
+     "odds": 1.331
     },
     {
      "sport": "futbol",
@@ -1092,7 +1092,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7101,
-     "odds": 1.266
+     "odds": 1.261
     },
     {
      "sport": "futbol",
@@ -1196,7 +1196,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:A",
      "p": 0.6127,
-     "odds": 1.543
+     "odds": 1.51
     },
     {
      "sport": "nfl",
@@ -1210,7 +1210,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.603,
-     "odds": 1.435
+     "odds": 1.412
     },
     {
      "sport": "nfl",
@@ -1224,7 +1224,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6002,
-     "odds": 1.526
+     "odds": 1.532
     },
     {
      "sport": "nfl",
@@ -1252,7 +1252,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5858,
-     "odds": 1.426
+     "odds": 1.424
     },
     {
      "sport": "nfl",
@@ -1886,7 +1886,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7101,
-     "odds": 1.266
+     "odds": 1.261
     },
     {
      "sport": "futbol",
@@ -2340,7 +2340,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:A",
      "p": 0.6127,
-     "odds": 1.543
+     "odds": 1.51
     },
     {
      "sport": "nfl",
@@ -2416,7 +2416,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.603,
-     "odds": 1.435
+     "odds": 1.412
     },
     {
      "sport": "futbol",
@@ -2442,7 +2442,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6002,
-     "odds": 1.526
+     "odds": 1.532
     },
     {
      "sport": "futbol",
@@ -2506,7 +2506,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5858,
-     "odds": 1.426
+     "odds": 1.424
     },
     {
      "sport": "nfl",
@@ -4811,7 +4811,7 @@
      "pick": "Gana Jacksonville",
      "key": "ml:H",
      "p": 0.7797,
-     "odds": 1.326
+     "odds": 1.331
     },
     {
      "sport": "nfl",
@@ -4825,7 +4825,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7101,
-     "odds": 1.266
+     "odds": 1.261
     },
     {
      "sport": "nfl",
@@ -4881,7 +4881,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:A",
      "p": 0.6127,
-     "odds": 1.543
+     "odds": 1.51
     },
     {
      "sport": "nfl",
@@ -4895,7 +4895,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.603,
-     "odds": 1.435
+     "odds": 1.412
     },
     {
      "sport": "nfl",
@@ -4909,7 +4909,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6002,
-     "odds": 1.526
+     "odds": 1.532
     },
     {
      "sport": "nfl",
@@ -4937,7 +4937,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5858,
-     "odds": 1.426
+     "odds": 1.424
     },
     {
      "sport": "nfl",
@@ -4995,7 +4995,7 @@
      "pick": "Gana Kansas City",
      "key": "ml:A",
      "p": 0.7101,
-     "odds": 1.266
+     "odds": 1.261
     },
     {
      "sport": "nfl",
@@ -5065,7 +5065,7 @@
      "pick": "Gana Minnesota",
      "key": "ml:A",
      "p": 0.6127,
-     "odds": 1.543
+     "odds": 1.51
     },
     {
      "sport": "nfl",
@@ -5093,7 +5093,7 @@
      "pick": "Gana Chicago",
      "key": "ml:H",
      "p": 0.603,
-     "odds": 1.435
+     "odds": 1.412
     },
     {
      "sport": "nfl",
@@ -5107,7 +5107,7 @@
      "pick": "Gana LA Rams",
      "key": "ml:A",
      "p": 0.6002,
-     "odds": 1.526
+     "odds": 1.532
     },
     {
      "sport": "nfl",
@@ -5135,7 +5135,7 @@
      "pick": "Gana Las Vegas",
      "key": "ml:A",
      "p": 0.5858,
-     "odds": 1.426
+     "odds": 1.424
     },
     {
      "sport": "nfl",
@@ -7719,6 +7719,293 @@
      "score": null
     }
    ],
+   "status": "pendiente",
+   "odds": 2.643,
+   "value": true,
+   "pnl": null
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T20:00:00Z",
+     "league": "LaLiga",
+     "home": "Espanol",
+     "away": "Barcelona",
+     "pick": "Barcelona o empate",
+     "key": "X2",
+     "p": 0.855,
+     "odds": 1.012,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T13:00:00Z",
+     "league": "LaLiga 2",
+     "home": "Cordoba",
+     "away": "Andorra",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.855,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T17:30:00Z",
+     "league": "LaLiga",
+     "home": "Santander",
+     "away": "Ath Bilbao",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8517,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T20:00:00Z",
+     "league": "Ligue 1",
+     "home": "Toulouse",
+     "away": "Angers",
+     "pick": "Toulouse o empate",
+     "key": "1X",
+     "p": 0.8437,
+     "odds": 1.099,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T20:00:00Z",
+     "league": "Ligue 1",
+     "home": "Troyes",
+     "away": "Rennes",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.8412,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "single",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T16:15:00Z",
+     "league": "Ligue 1",
+     "home": "Paris FC",
+     "away": "Le Havre",
+     "pick": "Paris FC o empate",
+     "key": "1X",
+     "p": 0.8365,
+     "odds": 1.06,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_top",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T15:15:00Z",
+     "league": "LaLiga",
+     "home": "Real Madrid",
+     "away": "Getafe",
+     "pick": "Real Madrid o empate",
+     "key": "1X",
+     "p": 0.9302,
+     "odds": 0.985,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T11:30:00Z",
+     "league": "Serie A",
+     "home": "Inter",
+     "away": "Sassuolo",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9078,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T14:00:00Z",
+     "league": "Serie A",
+     "home": "Como",
+     "away": "Lecce",
+     "pick": "Como o empate",
+     "key": "1X",
+     "p": 0.8669,
+     "odds": 1.037,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "futbol",
+   "type": "parlay_mid",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-04",
+     "kickoff": "2027-01-04T19:45:00Z",
+     "league": "Ligue 2",
+     "home": "Annecy",
+     "away": "St Etienne",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.7498,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T15:30:00Z",
+     "league": "Portugal",
+     "home": "Moreirense",
+     "away": "Academico Viseu",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7496,
+     "odds": 1.309,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T14:30:00Z",
+     "league": "Escocia",
+     "home": "St Mirren",
+     "away": "Aberdeen",
+     "pick": "No hay empate",
+     "key": "12",
+     "p": 0.7473,
+     "odds": 1.275,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
+   "status": "pendiente"
+  },
+  {
+   "sport": "todas",
+   "type": "parlay_top",
+   "made": "2027-01-02",
+   "legs": [
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T15:15:00Z",
+     "league": "LaLiga",
+     "home": "Real Madrid",
+     "away": "Getafe",
+     "pick": "Real Madrid o empate",
+     "key": "1X",
+     "p": 0.9302,
+     "odds": 0.985,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "futbol",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T11:30:00Z",
+     "league": "Serie A",
+     "home": "Inter",
+     "away": "Sassuolo",
+     "pick": "Más de 1.5 goles",
+     "key": "o1.5",
+     "p": 0.9078,
+     "odds": null,
+     "status": "pendiente",
+     "score": null
+    },
+    {
+     "sport": "nfl",
+     "id": "2026_17_BUF_MIA",
+     "date": "2027-01-03",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "league": "NFL",
+     "home": "Miami",
+     "away": "Buffalo",
+     "note": "QB: Kyle McCord vs Josh Allen",
+     "pick": "Gana Buffalo",
+     "key": "ml:A",
+     "p": 0.8703,
+     "odds": 1.062,
+     "status": "pendiente",
+     "score": null
+    }
+   ],
    "status": "pendiente"
   }
  ],
@@ -7727,7 +8014,7 @@
    "singles": {
     "ganado": 20,
     "perdido": 4,
-    "pendiente": 22,
+    "pendiente": 28,
     "bets": 8,
     "profit": -2.4,
     "value_bets": 1,
@@ -7736,7 +8023,7 @@
    "parlays": {
     "ganado": 4,
     "perdido": 5,
-    "pendiente": 15,
+    "pendiente": 18,
     "bets": 2,
     "profit": 0.07,
     "value_bets": 0,
@@ -7747,7 +8034,7 @@
    "singles": {
     "ganado": 18,
     "perdido": 4,
-    "pendiente": 11,
+    "pendiente": 17,
     "bets": 6,
     "profit": -2.93,
     "value_bets": 1,
@@ -7756,7 +8043,7 @@
    "parlays": {
     "ganado": 4,
     "perdido": 4,
-    "pendiente": 2,
+    "pendiente": 4,
     "bets": 2,
     "profit": 0.07,
     "value_bets": 0,
@@ -7967,1590 +8254,6 @@
   }
  },
  "games": [
-  {
-   "sport": "futbol",
-   "id": "SC0:2027-01-02:Falkirk:Hibernian",
-   "league": "Escocia",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Falkirk",
-   "away": "Hibernian",
-   "model": {
-    "type": "goals",
-    "l": 1.3302,
-    "m": 1.2005,
-    "rho": 0.03,
-    "home_adv": 1.123,
-    "base": 1.51
-   },
-   "teams": {
-    "home": {
-     "att": 0.875,
-     "def": 0.939,
-     "known": true,
-     "form": "PEEPP",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 1.2
-    },
-    "away": {
-     "att": 0.847,
-     "def": 0.897,
-     "known": true,
-     "form": "GPEPG",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 1.5
-    }
-   },
-   "odds": {
-    "1": 3.02,
-    "X": 3.44,
-    "2": 2.2,
-    "o2.5": 1.75,
-    "u2.5": 2.0
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2027-01-02:Hearts:Kilmarnock",
-   "league": "Escocia",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Hearts",
-   "away": "Kilmarnock",
-   "model": {
-    "type": "goals",
-    "l": 2.4851,
-    "m": 1.0361,
-    "rho": 0.03,
-    "home_adv": 1.123,
-    "base": 1.51
-   },
-   "teams": {
-    "home": {
-     "att": 1.293,
-     "def": 0.739,
-     "known": true,
-     "form": "GGPGE",
-     "n": 10,
-     "gf": 2.9,
-     "ga": 1.3
-    },
-    "away": {
-     "att": 0.929,
-     "def": 1.134,
-     "known": true,
-     "form": "GGPPG",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.7
-    }
-   },
-   "odds": {
-    "1": 1.33,
-    "X": 5.39,
-    "2": 7.25,
-    "o2.5": 1.35,
-    "u2.5": 2.98
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC0:2027-01-02:Motherwell:St Johnstone",
-   "league": "Escocia",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Motherwell",
-   "away": "St Johnstone",
-   "model": {
-    "type": "goals",
-    "l": 1.8178,
-    "m": 1.2001,
-    "rho": 0.03,
-    "home_adv": 1.123,
-    "base": 1.51
-   },
-   "teams": {
-    "home": {
-     "att": 0.915,
-     "def": 0.883,
-     "known": true,
-     "form": "PPGEE",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.0
-    },
-    "away": {
-     "att": 0.9,
-     "def": 1.172,
-     "known": true,
-     "form": "PPEPE",
-     "n": 10,
-     "gf": 2.0,
-     "ga": 2.3
-    }
-   },
-   "odds": {
-    "1": 1.97,
-    "X": 3.5,
-    "2": 3.53,
-    "o2.5": 1.77,
-    "u2.5": 1.97
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC1:2027-01-02:Inverness C:Dunfermline",
-   "league": "Escocia 2",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Inverness C",
-   "away": "Dunfermline",
-   "model": {
-    "type": "goals",
-    "l": 1.0733,
-    "m": 1.0607,
-    "rho": -0.06,
-    "home_adv": 1.228,
-    "base": 1.225
-   },
-   "teams": {
-    "home": {
-     "att": 1.057,
-     "def": 0.845,
-     "known": true,
-     "form": "EGGPG",
-     "n": 10,
-     "gf": 1.5,
-     "ga": 1.2
-    },
-    "away": {
-     "att": 1.025,
-     "def": 0.676,
-     "known": true,
-     "form": "EGGGG",
-     "n": 10,
-     "gf": 1.9,
-     "ga": 0.2
-    }
-   },
-   "odds": {
-    "1": 2.99,
-    "X": 3.14,
-    "2": 2.23,
-    "o2.5": 1.99,
-    "u2.5": 1.73
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC1:2027-01-02:Morton:Livingston",
-   "league": "Escocia 2",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Morton",
-   "away": "Livingston",
-   "model": {
-    "type": "goals",
-    "l": 1.1328,
-    "m": 1.5386,
-    "rho": -0.06,
-    "home_adv": 1.228,
-    "base": 1.225
-   },
-   "teams": {
-    "home": {
-     "att": 0.856,
-     "def": 1.218,
-     "known": true,
-     "form": "PGPPP",
-     "n": 10,
-     "gf": 1.5,
-     "ga": 1.5
-    },
-    "away": {
-     "att": 1.032,
-     "def": 0.88,
-     "known": true,
-     "form": "GGPPG",
-     "n": 10,
-     "gf": 1.7,
-     "ga": 0.9
-    }
-   },
-   "odds": {
-    "1": 5.18,
-    "X": 3.82,
-    "2": 1.54,
-    "o2.5": 1.74,
-    "u2.5": 1.97
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC1:2027-01-02:Queens Park:Ayr",
-   "league": "Escocia 2",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Queens Park",
-   "away": "Ayr",
-   "model": {
-    "type": "goals",
-    "l": 1.0102,
-    "m": 1.3547,
-    "rho": -0.06,
-    "home_adv": 1.228,
-    "base": 1.225
-   },
-   "teams": {
-    "home": {
-     "att": 0.687,
-     "def": 1.254,
-     "known": true,
-     "form": "PPPEP",
-     "n": 10,
-     "gf": 0.6,
-     "ga": 2.3
-    },
-    "away": {
-     "att": 0.882,
-     "def": 0.978,
-     "known": true,
-     "form": "EPGPG",
-     "n": 10,
-     "gf": 1.2,
-     "ga": 1.2
-    }
-   },
-   "odds": {
-    "1": 4.2,
-    "X": 3.55,
-    "2": 1.72,
-    "o2.5": 1.84,
-    "u2.5": 1.86
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC1:2027-01-02:Raith Rvs:Arbroath",
-   "league": "Escocia 2",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Raith Rvs",
-   "away": "Arbroath",
-   "model": {
-    "type": "goals",
-    "l": 1.4835,
-    "m": 0.8655,
-    "rho": -0.06,
-    "home_adv": 1.228,
-    "base": 1.225
-   },
-   "teams": {
-    "home": {
-     "att": 0.942,
-     "def": 0.919,
-     "known": true,
-     "form": "PPPEP",
-     "n": 10,
-     "gf": 1.0,
-     "ga": 1.6
-    },
-    "away": {
-     "att": 0.769,
-     "def": 1.047,
-     "known": true,
-     "form": "PGPGP",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.6
-    }
-   },
-   "odds": {
-    "1": 1.6,
-    "X": 3.58,
-    "2": 4.97,
-    "o2.5": 1.99,
-    "u2.5": 1.73
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SC1:2027-01-02:Stenhousemuir:Partick",
-   "league": "Escocia 2",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Stenhousemuir",
-   "away": "Partick",
-   "model": {
-    "type": "goals",
-    "l": 1.0168,
-    "m": 1.5833,
-    "rho": -0.06,
-    "home_adv": 1.228,
-    "base": 1.225
-   },
-   "teams": {
-    "home": {
-     "att": 0.936,
-     "def": 1.128,
-     "known": true,
-     "form": "PGPGP",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 2.3
-    },
-    "away": {
-     "att": 1.146,
-     "def": 0.723,
-     "known": true,
-     "form": "GEGGG",
-     "n": 10,
-     "gf": 2.2,
-     "ga": 1.0
-    }
-   },
-   "odds": {
-    "1": 5.81,
-    "X": 4.11,
-    "2": 1.46,
-    "o2.5": 1.7,
-    "u2.5": 2.03
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E2:2027-01-02:Cambridge:Mansfield",
-   "league": "League One",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Cambridge",
-   "away": "Mansfield",
-   "model": {
-    "type": "goals",
-    "l": 1.4277,
-    "m": 1.2371,
-    "rho": -0.06,
-    "home_adv": 1.169,
-    "base": 1.359
-   },
-   "teams": {
-    "home": {
-     "att": 0.929,
-     "def": 0.994,
-     "known": true,
-     "form": "GPGPG",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.7
-    },
-    "away": {
-     "att": 0.916,
-     "def": 0.968,
-     "known": true,
-     "form": "PEEPP",
-     "n": 10,
-     "gf": 0.5,
-     "ga": 1.8
-    }
-   },
-   "odds": {
-    "1": 2.19,
-    "X": 3.38,
-    "2": 3.1,
-    "o2.5": 1.83,
-    "u2.5": 1.9
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E2:2027-01-02:Plymouth:Luton",
-   "league": "League One",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Plymouth",
-   "away": "Luton",
-   "model": {
-    "type": "goals",
-    "l": 1.5205,
-    "m": 1.6526,
-    "rho": -0.06,
-    "home_adv": 1.169,
-    "base": 1.359
-   },
-   "teams": {
-    "home": {
-     "att": 1.059,
-     "def": 1.0,
-     "known": true,
-     "form": "EPEGP",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.5
-    },
-    "away": {
-     "att": 1.217,
-     "def": 0.904,
-     "known": true,
-     "form": "GPEGG",
-     "n": 10,
-     "gf": 2.2,
-     "ga": 1.0
-    }
-   },
-   "odds": {
-    "1": 3.46,
-    "X": 3.78,
-    "2": 1.91,
-    "o2.5": 1.55,
-    "u2.5": 2.33
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E2:2027-01-02:Stockport:Burton",
-   "league": "League One",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Stockport",
-   "away": "Burton",
-   "model": {
-    "type": "goals",
-    "l": 1.9248,
-    "m": 0.9021,
-    "rho": -0.06,
-    "home_adv": 1.169,
-    "base": 1.359
-   },
-   "teams": {
-    "home": {
-     "att": 1.142,
-     "def": 0.798,
-     "known": true,
-     "form": "GEGGE",
-     "n": 10,
-     "gf": 1.7,
-     "ga": 0.7
-    },
-    "away": {
-     "att": 0.832,
-     "def": 1.061,
-     "known": true,
-     "form": "EPGEP",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 2.2
-    }
-   },
-   "odds": {
-    "1": 1.25,
-    "X": 5.88,
-    "2": 9.39,
-    "o2.5": 1.45,
-    "u2.5": 2.61
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E3:2027-01-02:Gillingham:Exeter",
-   "league": "League Two",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Gillingham",
-   "away": "Exeter",
-   "model": {
-    "type": "goals",
-    "l": 1.0982,
-    "m": 0.9939,
-    "rho": -0.05,
-    "home_adv": 1.236,
-    "base": 1.313
-   },
-   "teams": {
-    "home": {
-     "att": 0.934,
-     "def": 1.044,
-     "known": true,
-     "form": "GPGEG",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.7
-    },
-    "away": {
-     "att": 0.725,
-     "def": 0.725,
-     "known": true,
-     "form": "PGEPG",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.1
-    }
-   },
-   "odds": {
-    "1": 2.21,
-    "X": 3.29,
-    "2": 3.09,
-    "o2.5": 1.99,
-    "u2.5": 1.74
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E3:2027-01-02:Northampton:Bristol Rvs",
-   "league": "League Two",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Northampton",
-   "away": "Bristol Rvs",
-   "model": {
-    "type": "goals",
-    "l": 1.1484,
-    "m": 0.9048,
-    "rho": -0.05,
-    "home_adv": 1.236,
-    "base": 1.313
-   },
-   "teams": {
-    "home": {
-     "att": 0.747,
-     "def": 0.828,
-     "known": true,
-     "form": "PPEPG",
-     "n": 10,
-     "gf": 0.8,
-     "ga": 1.5
-    },
-    "away": {
-     "att": 0.832,
-     "def": 0.948,
-     "known": true,
-     "form": "EPPPP",
-     "n": 10,
-     "gf": 0.6,
-     "ga": 1.4
-    }
-   },
-   "odds": {
-    "1": 2.6,
-    "X": 3.14,
-    "2": 2.63,
-    "o2.5": 2.15,
-    "u2.5": 1.63
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Altrincham:Yeovil",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Altrincham",
-   "away": "Yeovil",
-   "model": {
-    "type": "goals",
-    "l": 1.4644,
-    "m": 1.3245,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 0.873,
-     "def": 0.908,
-     "known": true,
-     "form": "EPGGE",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 1.5
-    },
-    "away": {
-     "att": 0.951,
-     "def": 0.947,
-     "known": true,
-     "form": "PEGGP",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 1.5
-    }
-   },
-   "odds": {
-    "1": 2.07,
-    "X": 3.51,
-    "2": 2.96,
-    "o2.5": 1.63,
-    "u2.5": 2.14
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Boston Utd:Eastleigh",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Boston Utd",
-   "away": "Eastleigh",
-   "model": {
-    "type": "goals",
-    "l": 1.6011,
-    "m": 1.2998,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 0.84,
-     "def": 1.048,
-     "known": true,
-     "form": "PPPPP",
-     "n": 10,
-     "gf": 0.6,
-     "ga": 2.1
-    },
-    "away": {
-     "att": 0.809,
-     "def": 1.075,
-     "known": true,
-     "form": "PGPGE",
-     "n": 10,
-     "gf": 1.5,
-     "ga": 1.5
-    }
-   },
-   "odds": {
-    "1": 2.19,
-    "X": 3.42,
-    "2": 2.84,
-    "o2.5": 1.65,
-    "u2.5": 2.1
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Carlisle:Solihull",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Carlisle",
-   "away": "Solihull",
-   "model": {
-    "type": "goals",
-    "l": 2.5243,
-    "m": 1.1466,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 1.266,
-     "def": 0.807,
-     "known": true,
-     "form": "GGGGP",
-     "n": 10,
-     "gf": 2.5,
-     "ga": 1.1
-    },
-    "away": {
-     "att": 0.927,
-     "def": 1.125,
-     "known": true,
-     "form": "GGPGP",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.7
-    }
-   },
-   "odds": {
-    "1": 1.41,
-    "X": 4.59,
-    "2": 5.74,
-    "o2.5": 1.39,
-    "u2.5": 2.76
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Forest Green:Barrow",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Forest Green",
-   "away": "Barrow",
-   "model": {
-    "type": "goals",
-    "l": 1.6777,
-    "m": 1.3332,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 1.164,
-     "def": 0.877,
-     "known": true,
-     "form": "GEEGG",
-     "n": 10,
-     "gf": 2.6,
-     "ga": 1.2
-    },
-    "away": {
-     "att": 0.992,
-     "def": 0.813,
-     "known": true,
-     "form": "GGGEE",
-     "n": 10,
-     "gf": 1.7,
-     "ga": 0.9
-    }
-   },
-   "odds": {
-    "1": 2.04,
-    "X": 3.52,
-    "2": 3.03,
-    "o2.5": 1.59,
-    "u2.5": 2.21
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Fylde:Boreham Wood",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Fylde",
-   "away": "Boreham Wood",
-   "model": {
-    "type": "goals",
-    "l": 1.4483,
-    "m": 2.1046,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 1.047,
-     "def": 1.04,
-     "known": true,
-     "form": "PPGGG",
-     "n": 10,
-     "gf": 1.9,
-     "ga": 1.8
-    },
-    "away": {
-     "att": 1.32,
-     "def": 0.781,
-     "known": true,
-     "form": "GEPEG",
-     "n": 10,
-     "gf": 2.5,
-     "ga": 1.5
-    }
-   },
-   "odds": {
-    "1": 3.94,
-    "X": 4.17,
-    "2": 1.65,
-    "o2.5": 1.33,
-    "u2.5": 3.09
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Halifax:Southend",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Halifax",
-   "away": "Southend",
-   "model": {
-    "type": "goals",
-    "l": 1.5975,
-    "m": 1.6757,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 1.093,
-     "def": 0.865,
-     "known": true,
-     "form": "PEGGP",
-     "n": 10,
-     "gf": 2.0,
-     "ga": 1.2
-    },
-    "away": {
-     "att": 1.265,
-     "def": 0.825,
-     "known": true,
-     "form": "EGPGG",
-     "n": 10,
-     "gf": 2.0,
-     "ga": 1.4
-    }
-   },
-   "odds": {
-    "1": 2.44,
-    "X": 3.68,
-    "2": 2.36,
-    "o2.5": 1.47,
-    "u2.5": 2.5
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Hornchurch:Hartlepool",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Hornchurch",
-   "away": "Hartlepool",
-   "model": {
-    "type": "goals",
-    "l": 1.1144,
-    "m": 1.372,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 0.698,
-     "def": 1.049,
-     "known": true,
-     "form": "PPEPP",
-     "n": 10,
-     "gf": 0.9,
-     "ga": 1.9
-    },
-    "away": {
-     "att": 0.853,
-     "def": 0.901,
-     "known": true,
-     "form": "GEEGG",
-     "n": 10,
-     "gf": 1.9,
-     "ga": 1.2
-    }
-   },
-   "odds": {
-    "1": 2.56,
-    "X": 3.27,
-    "2": 2.47,
-    "o2.5": 1.83,
-    "u2.5": 1.86
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Sutton:Harrogate",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Sutton",
-   "away": "Harrogate",
-   "model": {
-    "type": "goals",
-    "l": 1.0543,
-    "m": 1.9003,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 0.732,
-     "def": 0.997,
-     "known": true,
-     "form": "PEPPP",
-     "n": 10,
-     "gf": 0.9,
-     "ga": 1.5
-    },
-    "away": {
-     "att": 1.243,
-     "def": 0.812,
-     "known": true,
-     "form": "EPEPG",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 1.6
-    }
-   },
-   "odds": {
-    "1": 3.18,
-    "X": 3.35,
-    "2": 2.04,
-    "o2.5": 1.81,
-    "u2.5": 1.9
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Tamworth:Gateshead",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Tamworth",
-   "away": "Gateshead",
-   "model": {
-    "type": "goals",
-    "l": 1.9312,
-    "m": 1.2126,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 0.929,
-     "def": 1.122,
-     "known": true,
-     "form": "EPEPP",
-     "n": 10,
-     "gf": 1.0,
-     "ga": 2.4
-    },
-    "away": {
-     "att": 0.705,
-     "def": 1.173,
-     "known": true,
-     "form": "GEPPP",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.9
-    }
-   },
-   "odds": {
-    "1": 1.61,
-    "X": 4.01,
-    "2": 4.3,
-    "o2.5": 1.48,
-    "u2.5": 2.47
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Woking:Scunthorpe",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Woking",
-   "away": "Scunthorpe",
-   "model": {
-    "type": "goals",
-    "l": 1.8757,
-    "m": 1.3499,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 1.024,
-     "def": 0.903,
-     "known": true,
-     "form": "PGGGG",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 1.9
-    },
-    "away": {
-     "att": 0.976,
-     "def": 1.034,
-     "known": true,
-     "form": "GPEPG",
-     "n": 10,
-     "gf": 1.5,
-     "ga": 2.2
-    }
-   },
-   "odds": {
-    "1": 1.9,
-    "X": 3.68,
-    "2": 3.3,
-    "o2.5": 1.45,
-    "u2.5": 2.56
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "EC:2027-01-02:Worthing:Kidderminster",
-   "league": "National League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Worthing",
-   "away": "Kidderminster",
-   "model": {
-    "type": "goals",
-    "l": 1.7276,
-    "m": 1.3135,
-    "rho": 0.03,
-    "home_adv": 1.156,
-    "base": 1.533
-   },
-   "teams": {
-    "home": {
-     "att": 1.135,
-     "def": 1.022,
-     "known": true,
-     "form": "GPGPG",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.7
-    },
-    "away": {
-     "att": 0.839,
-     "def": 0.859,
-     "known": true,
-     "form": "GPGPG",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.8
-    }
-   },
-   "odds": {
-    "1": 1.86,
-    "X": 3.58,
-    "2": 3.53,
-    "o2.5": 1.61,
-    "u2.5": 2.17
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2027-01-02:Arsenal:Ipswich",
-   "league": "Premier League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Arsenal",
-   "away": "Ipswich",
-   "model": {
-    "type": "goals",
-    "l": 2.5342,
-    "m": 0.623,
-    "rho": -0.13,
-    "home_adv": 1.16,
-    "base": 1.42
-   },
-   "teams": {
-    "home": {
-     "att": 1.208,
-     "def": 0.604,
-     "known": true,
-     "form": "EGGEG",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 1.1
-    },
-    "away": {
-     "att": 0.727,
-     "def": 1.274,
-     "known": true,
-     "form": "PPPEP",
-     "n": 10,
-     "gf": 0.6,
-     "ga": 2.3
-    }
-   },
-   "odds": {
-    "1": 1.16,
-    "X": 7.61,
-    "2": 14.19,
-    "o2.5": 1.41,
-    "u2.5": 2.79
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2027-01-02:Brentford:Crystal Palace",
-   "league": "Premier League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Brentford",
-   "away": "Crystal Palace",
-   "model": {
-    "type": "goals",
-    "l": 1.9764,
-    "m": 1.1323,
-    "rho": -0.13,
-    "home_adv": 1.16,
-    "base": 1.42
-   },
-   "teams": {
-    "home": {
-     "att": 1.035,
-     "def": 0.902,
-     "known": true,
-     "form": "EGPEG",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 0.9
-    },
-    "away": {
-     "att": 0.884,
-     "def": 1.159,
-     "known": true,
-     "form": "EGEEP",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 2.2
-    }
-   },
-   "odds": {
-    "1": 1.58,
-    "X": 4.29,
-    "2": 5.06,
-    "o2.5": 1.54,
-    "u2.5": 2.36
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2027-01-02:Liverpool:Coventry",
-   "league": "Premier League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Liverpool",
-   "away": "Coventry",
-   "model": {
-    "type": "goals",
-    "l": 2.5654,
-    "m": 1.0206,
-    "rho": -0.13,
-    "home_adv": 1.16,
-    "base": 1.42
-   },
-   "teams": {
-    "home": {
-     "att": 1.219,
-     "def": 0.844,
-     "known": true,
-     "form": "PEGEG",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 1.1
-    },
-    "away": {
-     "att": 0.851,
-     "def": 1.277,
-     "known": true,
-     "form": "PPEPP",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 2.5
-    }
-   },
-   "odds": {
-    "1": 1.22,
-    "X": 6.6,
-    "2": 10.23,
-    "o2.5": 1.33,
-    "u2.5": 3.21
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2027-01-02:Nott'm Forest:Fulham",
-   "league": "Premier League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Nott'm Forest",
-   "away": "Fulham",
-   "model": {
-    "type": "goals",
-    "l": 1.4552,
-    "m": 1.0265,
-    "rho": -0.13,
-    "home_adv": 1.16,
-    "base": 1.42
-   },
-   "teams": {
-    "home": {
-     "att": 0.938,
-     "def": 0.855,
-     "known": true,
-     "form": "EEGPE",
-     "n": 10,
-     "gf": 1.3,
-     "ga": 1.5
-    },
-    "away": {
-     "att": 0.845,
-     "def": 0.941,
-     "known": true,
-     "form": "EPPPP",
-     "n": 10,
-     "gf": 0.8,
-     "ga": 1.9
-    }
-   },
-   "odds": {
-    "1": 1.88,
-    "X": 3.49,
-    "2": 4.06,
-    "o2.5": 1.95,
-    "u2.5": 1.79
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2027-01-02:Sunderland:Hull",
-   "league": "Premier League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Sunderland",
-   "away": "Hull",
-   "model": {
-    "type": "goals",
-    "l": 1.2427,
-    "m": 1.1409,
-    "rho": -0.13,
-    "home_adv": 1.16,
-    "base": 1.42
-   },
-   "teams": {
-    "home": {
-     "att": 0.752,
-     "def": 0.896,
-     "known": true,
-     "form": "GEEGP",
-     "n": 10,
-     "gf": 1.0,
-     "ga": 1.3
-    },
-    "away": {
-     "att": 0.897,
-     "def": 1.003,
-     "known": true,
-     "form": "GGPEP",
-     "n": 10,
-     "gf": 1.4,
-     "ga": 1.4
-    }
-   },
-   "odds": {
-    "1": 1.99,
-    "X": 3.28,
-    "2": 3.84,
-    "o2.5": 2.18,
-    "u2.5": 1.64
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SP1:2027-01-02:Levante:Valencia",
-   "league": "LaLiga",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:15:00Z",
-   "home": "Levante",
-   "away": "Valencia",
-   "model": {
-    "type": "goals",
-    "l": 1.3886,
-    "m": 1.1482,
-    "rho": -0.07,
-    "home_adv": 1.242,
-    "base": 1.433
-   },
-   "teams": {
-    "home": {
-     "att": 0.867,
-     "def": 1.059,
-     "known": true,
-     "form": "EPPEP",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.6
-    },
-    "away": {
-     "att": 0.757,
-     "def": 0.9,
-     "known": true,
-     "form": "GEGEP",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.2
-    }
-   },
-   "odds": {
-    "1": 2.57,
-    "X": 3.28,
-    "2": 2.69,
-    "o2.5": 1.94,
-    "u2.5": 1.8
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SP2:2027-01-02:Girona:Sabadell",
-   "league": "LaLiga 2",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T15:15:00Z",
-   "home": "Girona",
-   "away": "Sabadell",
-   "model": {
-    "type": "goals",
-    "l": 1.2434,
-    "m": 0.8491,
-    "rho": -0.02,
-    "home_adv": 1.271,
-    "base": 1.313
-   },
-   "teams": {
-    "home": {
-     "att": 1.028,
-     "def": 0.866,
-     "known": true,
-     "form": "GPGEP",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.1
-    },
-    "away": {
-     "att": 0.747,
-     "def": 0.725,
-     "known": true,
-     "form": "EEEEG",
-     "n": 10,
-     "gf": 0.7,
-     "ga": 1.0
-    }
-   },
-   "odds": {
-    "1": 1.84,
-    "X": 3.39,
-    "2": 3.97,
-    "o2.5": 2.08,
-    "u2.5": 1.67
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "F1:2027-01-02:Brest:Marseille",
-   "league": "Ligue 1",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T16:00:00Z",
-   "home": "Brest",
-   "away": "Marseille",
-   "model": {
-    "type": "goals",
-    "l": 1.5624,
-    "m": 1.5686,
-    "rho": 0.0,
-    "home_adv": 1.207,
-    "base": 1.451
-   },
-   "teams": {
-    "home": {
-     "att": 0.962,
-     "def": 0.912,
-     "known": true,
-     "form": "GGGPP",
-     "n": 10,
-     "gf": 1.7,
-     "ga": 1.1
-    },
-    "away": {
-     "att": 1.186,
-     "def": 0.927,
-     "known": true,
-     "form": "GPGGG",
-     "n": 10,
-     "gf": 2.3,
-     "ga": 1.2
-    }
-   },
-   "odds": {
-    "1": 2.68,
-    "X": 3.54,
-    "2": 2.43,
-    "o2.5": 1.65,
-    "u2.5": 2.16
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "I1:2027-01-02:Roma:Frosinone",
-   "league": "Serie A",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T17:00:00Z",
-   "home": "Roma",
-   "away": "Frosinone",
-   "model": {
-    "type": "goals",
-    "l": 2.7698,
-    "m": 1.7462,
-    "rho": 0.05,
-    "home_adv": 1.141,
-    "base": 1.397
-   },
-   "teams": {
-    "home": {
-     "att": 1.305,
-     "def": 0.823,
-     "known": true,
-     "form": "GGPPP",
-     "n": 10,
-     "gf": 2.7,
-     "ga": 1.4
-    },
-    "away": {
-     "att": 1.519,
-     "def": 1.332,
-     "known": true,
-     "form": "PGEGP",
-     "n": 10,
-     "gf": 2.8,
-     "ga": 2.5
-    }
-   },
-   "odds": {
-    "1": 1.43,
-    "X": 5.31,
-    "2": 5.57,
-    "o2.5": 1.2,
-    "u2.5": 4.3
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SP1:2027-01-02:Sociedad:Osasuna",
-   "league": "LaLiga",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T17:30:00Z",
-   "home": "Sociedad",
-   "away": "Osasuna",
-   "model": {
-    "type": "goals",
-    "l": 1.8059,
-    "m": 1.2541,
-    "rho": -0.07,
-    "home_adv": 1.242,
-    "base": 1.433
-   },
-   "teams": {
-    "home": {
-     "att": 1.031,
-     "def": 1.073,
-     "known": true,
-     "form": "PPPGP",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 2.2
-    },
-    "away": {
-     "att": 0.815,
-     "def": 0.984,
-     "known": true,
-     "form": "GEGPP",
-     "n": 10,
-     "gf": 1.1,
-     "ga": 1.9
-    }
-   },
-   "odds": {
-    "1": 1.62,
-    "X": 4.13,
-    "2": 4.87,
-    "o2.5": 1.59,
-    "u2.5": 2.25
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "SP2:2027-01-02:Valladolid:Burgos",
-   "league": "LaLiga 2",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T17:30:00Z",
-   "home": "Valladolid",
-   "away": "Burgos",
-   "model": {
-    "type": "goals",
-    "l": 1.309,
-    "m": 1.0912,
-    "rho": -0.02,
-    "home_adv": 1.271,
-    "base": 1.313
-   },
-   "teams": {
-    "home": {
-     "att": 0.973,
-     "def": 0.96,
-     "known": true,
-     "form": "EGPGG",
-     "n": 10,
-     "gf": 1.8,
-     "ga": 1.6
-    },
-    "away": {
-     "att": 0.866,
-     "def": 0.807,
-     "known": true,
-     "form": "GPGPG",
-     "n": 10,
-     "gf": 1.6,
-     "ga": 1.5
-    }
-   },
-   "odds": {
-    "1": 1.81,
-    "X": 3.41,
-    "2": 4.03,
-    "o2.5": 1.99,
-    "u2.5": 1.74
-   }
-  },
-  {
-   "sport": "futbol",
-   "id": "E0:2027-01-02:Bournemouth:Aston Villa",
-   "league": "Premier League",
-   "date": "2027-01-02",
-   "kickoff": "2027-01-02T17:30:00Z",
-   "home": "Bournemouth",
-   "away": "Aston Villa",
-   "model": {
-    "type": "goals",
-    "l": 1.6943,
-    "m": 1.3449,
-    "rho": -0.13,
-    "home_adv": 1.16,
-    "base": 1.42
-   },
-   "teams": {
-    "home": {
-     "att": 1.058,
-     "def": 0.828,
-     "known": true,
-     "form": "PPEPG",
-     "n": 10,
-     "gf": 1.2,
-     "ga": 1.0
-    },
-    "away": {
-     "att": 1.145,
-     "def": 0.972,
-     "known": true,
-     "form": "EGGGP",
-     "n": 10,
-     "gf": 2.4,
-     "ga": 1.6
-    }
-   },
-   "odds": {
-    "1": 2.26,
-    "X": 3.63,
-    "2": 2.88,
-    "o2.5": 1.58,
-    "u2.5": 2.3
-   }
-  },
   {
    "sport": "futbol",
    "id": "F2:2027-01-02:Clermont:Pau FC",
@@ -9857,8 +8560,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": -2.5,
-    "total": 217.5
+    "spread": -1.5,
+    "total": 216.5
    }
   },
   {
@@ -10250,16 +8953,16 @@
     }
    },
    "odds": {
-    "ml:H": 1.326,
-    "ml:A": 3.5,
+    "ml:H": 1.331,
+    "ml:A": 3.46,
     "sp:H:-6.5": 1.909,
     "sp:A:6.5": 1.917,
-    "ou:o:43.5": 1.935,
-    "ou:u:43.5": 1.893
+    "ou:o:42.5": 1.84,
+    "ou:u:42.5": 1.99
    },
    "lines": {
     "spread": 6.5,
-    "total": 43.5
+    "total": 42.5
    }
   },
   {
@@ -10304,8 +9007,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": 4.5,
-    "total": 226.5
+    "spread": 3.5,
+    "total": 225.5
    }
   },
   {
@@ -10396,8 +9099,8 @@
    },
    "odds": {},
    "lines": {
-    "spread": -7.5,
-    "total": 230.5
+    "spread": -6.5,
+    "total": 231.5
    }
   },
   {
@@ -10483,10 +9186,10 @@
     }
    },
    "odds": {
-    "ml:H": 3.99,
-    "ml:A": 1.266,
-    "sp:H:7": 1.935,
-    "sp:A:-7": 1.893,
+    "ml:H": 4.05,
+    "ml:A": 1.261,
+    "sp:H:7": 1.943,
+    "sp:A:-7": 1.885,
     "ou:o:43.5": 1.82,
     "ou:u:43.5": 2.02
    },
@@ -10538,7 +9241,7 @@
    "odds": {},
    "lines": {
     "spread": -7.5,
-    "total": 231.5
+    "total": 230.5
    }
   },
   {
@@ -10584,7 +9287,7 @@
    "odds": {},
    "lines": {
     "spread": 12.5,
-    "total": 229.5
+    "total": 227.5
    }
   },
   {
@@ -10630,7 +9333,7 @@
    "odds": {},
    "lines": {
     "spread": 7.5,
-    "total": 225.5
+    "total": 227.5
    }
   },
   {
@@ -10675,7 +9378,7 @@
    },
    "odds": {},
    "lines": {
-    "spread": 13.5,
+    "spread": 12.5,
     "total": 225.5
    }
   },
@@ -10722,7 +9425,7 @@
    "odds": {},
    "lines": {
     "spread": -1.5,
-    "total": 222.5
+    "total": 223.5
    }
   },
   {
@@ -11693,8 +10396,8 @@
    "odds": {
     "ml:H": 2.66,
     "ml:A": 1.505,
-    "sp:H:3.5": 1.926,
-    "sp:A:-3.5": 1.901,
+    "sp:H:3.5": 1.971,
+    "sp:A:-3.5": 1.862,
     "ou:o:45.5": 1.917,
     "ou:u:45.5": 1.909
    },
@@ -11740,12 +10443,12 @@
     }
    },
    "odds": {
-    "ml:H": 1.344,
-    "ml:A": 3.37,
+    "ml:H": 1.337,
+    "ml:A": 3.42,
     "sp:H:-6.5": 1.917,
     "sp:A:6.5": 1.909,
-    "ou:o:41.5": 1.909,
-    "ou:u:41.5": 1.917
+    "ou:o:41.5": 1.877,
+    "ou:u:41.5": 1.952
    },
    "lines": {
     "spread": 6.5,
@@ -11790,7 +10493,7 @@
    },
    "odds": {
     "ml:H": 1.633,
-    "ml:A": 2.34,
+    "ml:A": 2.33,
     "sp:H:-3": 1.971,
     "sp:A:3": 1.862,
     "ou:o:53.5": 2.0,
@@ -11887,12 +10590,12 @@
     }
    },
    "odds": {
-    "ml:H": 2.54,
-    "ml:A": 1.543,
+    "ml:H": 2.64,
+    "ml:A": 1.51,
     "sp:H:3.5": 1.935,
     "sp:A:-3.5": 1.893,
-    "ou:o:38.5": 1.943,
-    "ou:u:38.5": 1.885
+    "ou:o:38.5": 1.962,
+    "ou:u:38.5": 1.87
    },
    "lines": {
     "spread": -3.5,
@@ -11936,8 +10639,8 @@
     }
    },
    "odds": {
-    "ml:H": 2.59,
-    "ml:A": 1.526,
+    "ml:H": 2.57,
+    "ml:A": 1.532,
     "sp:H:3.5": 1.971,
     "sp:A:-3.5": 1.855,
     "ou:o:40.5": 1.952,
@@ -12254,16 +10957,16 @@
     }
    },
    "odds": {
-    "ml:H": 2.95,
-    "ml:A": 1.426,
+    "ml:H": 2.96,
+    "ml:A": 1.424,
     "sp:H:4.5": 1.952,
     "sp:A:-4.5": 1.877,
-    "ou:o:46.5": 1.909,
-    "ou:u:46.5": 1.917
+    "ou:o:45.5": 1.885,
+    "ou:u:45.5": 1.943
    },
    "lines": {
     "spread": -4.5,
-    "total": 46.5
+    "total": 45.5
    }
   },
   {
@@ -12303,9 +11006,9 @@
     }
    },
    "odds": {
-    "ml:H": 1.435,
-    "ml:A": 2.91,
-    "sp:H:-6": 1.98,
+    "ml:H": 1.412,
+    "ml:A": 3.01,
+    "sp:H:-6": 1.971,
     "sp:A:6": 1.855,
     "ou:o:48.5": 1.877,
     "ou:u:48.5": 1.952
@@ -12352,8 +11055,8 @@
     }
    },
    "odds": {
-    "ml:H": 1.066,
-    "ml:A": 9.8,
+    "ml:H": 1.067,
+    "ml:A": 9.7,
     "sp:H:-15.5": 1.87,
     "sp:A:15.5": 1.962,
     "ou:o:37.5": 1.877,
